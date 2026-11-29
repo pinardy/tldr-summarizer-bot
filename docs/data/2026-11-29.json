@@ -1,0 +1,525 @@
+{
+  "date": "2026-11-29",
+  "mode": "per-newsletter",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Tech — 2026-11-29",
+      "tagline": "Get the free daily email with summaries of the most interesting stories in startups, tech, and programming.",
+      "sections": [
+        {
+          "name": "",
+          "stories": [
+            {
+              "headline": "Optimizing AI Agents for Production on Microsoft Azure",
+              "blurb": "Sponsor tldr.tech/blog Demo agents break in production as tools multiply and context runs out. See how tool registries, dynamic tool loading, and memory fix it on Azure. Read the guide here →",
+              "url": "https://tldr.tech/blog/optimizing-ai-agents-production-azure"
+            }
+          ]
+        },
+        {
+          "name": "Optimizing AI Agents for Production on Microsoft Azure",
+          "stories": [
+            {
+              "headline": "The State of AI Evaluation: Models, Agents, Products and Physical AI",
+              "blurb": "pengandy.com 22 min read",
+              "url": "https://pengandy.com/blog/2026/evals"
+            }
+          ]
+        },
+        {
+          "name": "The State of AI Evaluation: Models, Agents, Products and Physical AI",
+          "stories": [
+            {
+              "headline": "Finish engineering -- the half AI doesn't make cheap -- Roderick.Dev",
+              "blurb": "roderick.dev 9 min read",
+              "url": "https://roderick.dev/writing/2026-11-28-finish-engineering"
+            }
+          ]
+        },
+        {
+          "name": "Finish engineering -- the half AI doesn't make cheap -- Roderick.Dev",
+          "stories": [
+            {
+              "headline": "simplexai-labs/linger: An Open-Source Personal Agent That Runs Fully on Your PC",
+              "blurb": "github.com 7 min read",
+              "url": "https://github.com/simplexai-labs/linger"
+            }
+          ]
+        },
+        {
+          "name": "simplexai-labs/linger: An Open-Source Personal Agent That Runs Fully on Your PC",
+          "stories": [
+            {
+              "headline": "RAG basics: build, measure, and debug a retrieval pipeline from scratch",
+              "blurb": "flaviocopes.com 35 min read",
+              "url": "https://flaviocopes.com/rag-basics"
+            }
+          ]
+        },
+        {
+          "name": "RAG basics: build, measure, and debug a retrieval pipeline from scratch",
+          "stories": [
+            {
+              "headline": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+              "blurb": "ft.com 4 min read",
+              "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "name": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+          "stories": [
+            {
+              "headline": "OpenAI countersues Apple for allegedly stealing trade secrets",
+              "blurb": "theguardian.com 2 min read",
+              "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
+            }
+          ]
+        },
+        {
+          "name": "OpenAI countersues Apple for allegedly stealing trade secrets",
+          "stories": [
+            {
+              "headline": "Samsung Electronics gears up for debut of its first humanoid robot",
+              "blurb": "reuters.com 2 min read",
+              "url": "https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29"
+            }
+          ]
+        },
+        {
+          "name": "Samsung Electronics gears up for debut of its first humanoid robot",
+          "stories": [
+            {
+              "headline": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+              "blurb": "unkernel.dev 1 min read",
+              "url": "https://unkernel.dev"
+            }
+          ]
+        },
+        {
+          "name": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+          "stories": [
+            {
+              "headline": "Deno Raised $25.9 Million, Sold for $26.5 Million and Gave Its Runtime One More Year",
+              "blurb": "vela.partners 10 min read",
+              "url": "https://vela.partners/blog/deno-github-history"
+            }
+          ]
+        },
+        {
+          "name": "Deno Raised $25.9 Million, Sold for $26.5 Million and Gave Its Runtime One More Year",
+          "stories": [
+            {
+              "headline": "Running a 21 KB Recurrent Decision Model Inside Linux eBPF LSM Hooks to Catch AI Secret Exfiltration",
+              "blurb": "x.com 1 min read",
+              "url": "https://x.com/superalesha/status/2126747754898579601"
+            }
+          ]
+        },
+        {
+          "name": "Running a 21 KB Recurrent Decision Model Inside Linux eBPF LSM Hooks to Catch AI Secret Exfiltration",
+          "stories": [
+            {
+              "headline": "Martin Casado says AI agents fail production tasks",
+              "blurb": "x.com 1 min read",
+              "url": "https://x.com/martin_casado/status/2126750247309426780"
+            }
+          ]
+        },
+        {
+          "name": "Martin Casado says AI agents fail production tasks",
+          "stories": [
+            {
+              "headline": "NVIDIA/auto-ontology: Python framework for semantic reasoning layers and LLM agent workflows",
+              "blurb": "github.com 12 min read",
+              "url": "https://github.com/NVIDIA/auto-ontology"
+            }
+          ]
+        },
+        {
+          "name": "NVIDIA/auto-ontology: Python framework for semantic reasoning layers and LLM agent workflows",
+          "stories": [
+            {
+              "headline": "Code-driven AI illustrations are more useful than images from dedicated image models",
+              "blurb": "simonwillison.net 3 min read",
+              "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations"
+            }
+          ]
+        },
+        {
+          "name": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "stories": [
+            {
+              "headline": "Hackers breach US Air Force flagship Cloud One computing platform",
+              "blurb": "cybernews.com 2 min read",
+              "url": "https://cybernews.com/security/hackers-breach-us-air-force-flagship-cloud-one"
+            }
+          ]
+        },
+        {
+          "name": "Hackers breach US Air Force flagship Cloud One computing platform",
+          "stories": [
+            {
+              "headline": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+              "blurb": "kyle.cascade.family 10 min read",
+              "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop"
+            }
+          ]
+        },
+        {
+          "name": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+          "stories": [
+            {
+              "headline": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+              "blurb": "tomshardware.com 2 min read",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+            }
+          ]
+        },
+        {
+          "name": "Banned Nvidia Blackwell AI racks surface in China — data center tied to $14M loan and alleged spy Alice Huang",
+          "stories": [
+            {
+              "headline": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+              "blurb": "malspark.com 19 min read",
+              "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face"
+            }
+          ]
+        },
+        {
+          "name": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims | Malspark",
+          "stories": [
+            {
+              "headline": "AMD Instinct MI455X Scales Up and Out to Compete in Datacenter AI",
+              "blurb": "microprocessorreport.com 2 min read",
+              "url": "https://www.microprocessorreport.com/p/amd-instinct-mi455x-scales-up-and-out"
+            }
+          ]
+        },
+        {
+          "name": "AMD Instinct MI455X Scales Up and Out to Compete in Datacenter AI",
+          "stories": [
+            {
+              "headline": "Announcing Verified Garbage: An experimental formally verified cryptography library – Verified Garbage",
+              "blurb": "verified-garbage.dev 5 min read",
+              "url": "https://verified-garbage.dev/posts/announcing-verified-garbage"
+            }
+          ]
+        },
+        {
+          "name": "Announcing Verified Garbage: An experimental formally verified cryptography library – Verified Garbage",
+          "stories": [
+            {
+              "headline": "A 40-line step cache for video models: 33 to 46% faster on Wan 2.1 14B, same clip. Want to try it?",
+              "blurb": "discuss.huggingface.co 2 min read",
+              "url": "https://discuss.huggingface.co/t/a-40-line-step-cache-for-video-models-33-to-46-faster-on-wan-2-1-14b-same-clip-want-to-try-it/192801"
+            }
+          ]
+        },
+        {
+          "name": "A 40-line step cache for video models: 33 to 46% faster on Wan 2.1 14B, same clip. Want to try it?",
+          "stories": [
+            {
+              "headline": "Agent authentication is an incentive problem",
+              "blurb": "scraping.club 12 min read",
+              "url": "https://www.scraping.club/p/agent-authentication-is-an-incentive-problem"
+            }
+          ]
+        },
+        {
+          "name": "Agent authentication is an incentive problem",
+          "stories": [
+            {
+              "headline": "US Commerce Department Announces Super Intelligence Chip Deal with Qatar",
+              "blurb": "x.com 1 min read",
+              "url": "https://x.com/lauraloomer/status/2126825546386481262"
+            }
+          ]
+        },
+        {
+          "name": "US Commerce Department Announces Super Intelligence Chip Deal with Qatar",
+          "stories": [
+            {
+              "headline": "Building a 74 KB Ring -1 Hypervisor with an LLM for Live Kernel Patching",
+              "blurb": "x.com 1 min read",
+              "url": "https://x.com/superalesha/status/2126420450737610808"
+            }
+          ]
+        },
+        {
+          "name": "Building a 74 KB Ring -1 Hypervisor with an LLM for Live Kernel Patching",
+          "stories": [
+            {
+              "headline": "Contra Scott on SURA",
+              "blurb": "vitalik.ca 39 min read",
+              "url": "https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html"
+            }
+          ]
+        },
+        {
+          "name": "Contra Scott on SURA",
+          "stories": [
+            {
+              "headline": "Is Jevons Paradox holding?",
+              "blurb": "openrouter.ai 2 min read",
+              "url": "https://openrouter.ai/blog/insights/is-jevons-paradox-holding"
+            }
+          ]
+        },
+        {
+          "name": "Is Jevons Paradox holding?",
+          "stories": [
+            {
+              "headline": "Designing functions for AI isn't the same as designing them for humans 🔧",
+              "blurb": "nijho.lt 19 min read",
+              "url": "https://www.nijho.lt/post/designing-functions-for-ai"
+            }
+          ]
+        },
+        {
+          "name": "Designing functions for AI isn't the same as designing them for humans 🔧",
+          "stories": [
+            {
+              "headline": "45°C inlets just killed the chiller. Most people haven't noticed yet",
+              "blurb": "theregister.com 4 min read",
+              "url": "https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831"
+            }
+          ]
+        },
+        {
+          "name": "45°C inlets just killed the chiller. Most people haven't noticed yet",
+          "stories": [
+            {
+              "headline": "“But you said it can do anything”",
+              "blurb": "susala.eu 14 min read",
+              "url": "https://susala.eu/claude-vs-claude-code"
+            }
+          ]
+        },
+        {
+          "name": "“But you said it can do anything”",
+          "stories": [
+            {
+              "headline": "Iran reportedly used Starlink in military operations against U.S.",
+              "blurb": "techcrunch.com 2 min read",
+              "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s"
+            }
+          ]
+        },
+        {
+          "name": "Iran reportedly used Starlink in military operations against U.S.",
+          "stories": [
+            {
+              "headline": "Michael Nielsen took down his book on neural nets",
+              "blurb": "news.ycombinator.com 13 min read",
+              "url": "https://news.ycombinator.com/item?id=50670757"
+            }
+          ]
+        },
+        {
+          "name": "Michael Nielsen took down his book on neural nets",
+          "stories": [
+            {
+              "headline": "Google DeepMind Safety Evaluator Claims Termination Over Rushed Gemini Model Launch",
+              "blurb": "x.com 1 min read",
+              "url": "https://x.com/starmexxx/status/2126423053907497420"
+            }
+          ]
+        },
+        {
+          "name": "Google DeepMind Safety Evaluator Claims Termination Over Rushed Gemini Model Launch",
+          "stories": [
+            {
+              "headline": "Claude Opus 5.5 and Gemini 4 Neon hand-write raw x86-64 inference engines",
+              "blurb": "x.com 1 min read",
+              "url": "https://x.com/superalesha/status/2126041962272690479"
+            }
+          ]
+        },
+        {
+          "name": "Claude Opus 5.5 and Gemini 4 Neon hand-write raw x86-64 inference engines",
+          "stories": [
+            {
+              "headline": "What broke in 27 days of running a team of AI agents on real work",
+              "blurb": "ethanflow.com 8 min read",
+              "url": "https://ethanflow.com/writing/what-broke-ai-agent-team"
+            }
+          ]
+        },
+        {
+          "name": "What broke in 27 days of running a team of AI agents on real work",
+          "stories": [
+            {
+              "headline": "Google Mass-Fires Gemini 4 Benchmark Team After Reporting Fabricated Scores",
+              "blurb": "x.com 1 min read",
+              "url": "https://x.com/leopardracer/status/2126312256463896584"
+            }
+          ]
+        },
+        {
+          "name": "Google Mass-Fires Gemini 4 Benchmark Team After Reporting Fabricated Scores",
+          "stories": [
+            {
+              "headline": "How to Build Your Own Instant-Server Service Using Firecracker MicroVMs",
+              "blurb": "harun.dev 22 min read",
+              "url": "https://harun.dev/blog/build-instant-server-service-firecracker-microvms"
+            }
+          ]
+        },
+        {
+          "name": "How to Build Your Own Instant-Server Service Using Firecracker MicroVMs",
+          "stories": [
+            {
+              "headline": "Why I'm Bullish on MCP for 2027",
+              "blurb": "philschmid.de 10 min read",
+              "url": "https://www.philschmid.de/mcp-2027"
+            }
+          ]
+        },
+        {
+          "name": "Why I'm Bullish on MCP for 2027",
+          "stories": [
+            {
+              "headline": "GigaChat 4: Technical Report",
+              "blurb": "giga.chat 139 min read",
+              "url": "http://giga.chat/blog/en/posts/gigachat-4-tech-report"
+            }
+          ]
+        },
+        {
+          "name": "GigaChat 4: Technical Report",
+          "stories": [
+            {
+              "headline": "Ri4dH/ramgod: Run Mixture-of-Experts LLMs bigger than RAM on a Mac",
+              "blurb": "github.com 7 min read",
+              "url": "https://github.com/Ri4dH/ramgod"
+            }
+          ]
+        },
+        {
+          "name": "Ri4dH/ramgod: Run Mixture-of-Experts LLMs bigger than RAM on a Mac",
+          "stories": [
+            {
+              "headline": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
+              "blurb": "coindesk.com 2 min read",
+              "url": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack"
+            }
+          ]
+        },
+        {
+          "name": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
+          "stories": [
+            {
+              "headline": "Why China’s AI bench is harder to beat than any single lab",
+              "blurb": "fortune.com 4 min read",
+              "url": "https://fortune.com/2026/11/28/china-ai-deep-bench"
+            }
+          ]
+        },
+        {
+          "name": "Why China’s AI bench is harder to beat than any single lab",
+          "stories": [
+            {
+              "headline": "Musk says Google wants to rent more computing capacity from SpaceX",
+              "blurb": "cnbc.com 1 min read",
+              "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html"
+            }
+          ]
+        },
+        {
+          "name": "Musk says Google wants to rent more computing capacity from SpaceX",
+          "stories": [
+            {
+              "headline": "Patching at Scale, Part 1: The 2026 Patchdemic in Numbers",
+              "blurb": "explainanalyze.com 15 min read",
+              "url": "https://explainanalyze.com/p/patching-at-scale-part-1-the-2026-patchdemic-in-numbers"
+            }
+          ]
+        },
+        {
+          "name": "Patching at Scale, Part 1: The 2026 Patchdemic in Numbers",
+          "stories": [
+            {
+              "headline": "The Platonic Representation Hypothesis has been Validated",
+              "blurb": "andrewtrask.substack.com 6 min read",
+              "url": "https://andrewtrask.substack.com/p/the-platonic-representation-hypothesis"
+            }
+          ]
+        },
+        {
+          "name": "The Platonic Representation Hypothesis has been Validated",
+          "stories": [
+            {
+              "headline": "MiniTorch",
+              "blurb": "minitorch.github.io 1 min read",
+              "url": "https://minitorch.github.io"
+            }
+          ]
+        },
+        {
+          "name": "MiniTorch",
+          "stories": [
+            {
+              "headline": "What Are Diffusion Models and Why Are They So Fast?",
+              "blurb": "blog.galratner.com 17 min read",
+              "url": "https://blog.galratner.com/p/what-are-diffusion-models-and-why"
+            }
+          ]
+        },
+        {
+          "name": "What Are Diffusion Models and Why Are They So Fast?",
+          "stories": [
+            {
+              "headline": "Tech lead warns about undocumented software complexity",
+              "blurb": "blog.jsbarretto.com 5 min read",
+              "url": "https://blog.jsbarretto.com/post/understanding"
+            }
+          ]
+        },
+        {
+          "name": "Tech lead warns about undocumented software complexity",
+          "stories": [
+            {
+              "headline": "Software giant SAP confirms cyber incident amid reports of source code breach",
+              "blurb": "therecord.media 2 min read",
+              "url": "https://therecord.media/sap-germany-cyberattack-github"
+            }
+          ]
+        },
+        {
+          "name": "Software giant SAP confirms cyber incident amid reports of source code breach",
+          "stories": [
+            {
+              "headline": "MySQL Replication, Part 2: What Actually Puts a Replica Behind",
+              "blurb": "explainanalyze.com 15 min read",
+              "url": "https://explainanalyze.com/p/mysql-replication-part-2-what-actually-puts-a-replica-behind"
+            }
+          ]
+        },
+        {
+          "name": "MySQL Replication, Part 2: What Actually Puts a Replica Behind",
+          "stories": [
+            {
+              "headline": "All Your GUCs in a Row: serializable_buffers",
+              "blurb": "thebuild.com 10 min read",
+              "url": "https://thebuild.com/blog/all-your-gucs-in-a-row-serializable_buffers"
+            }
+          ]
+        },
+        {
+          "name": "All Your GUCs in a Row: serializable_buffers",
+          "stories": [
+            {
+              "headline": "A Mechanistic Explanation for Why You Should Do Automated Interpretabiltiy by tsogt",
+              "blurb": "greaterwrong.com 12 min read",
+              "url": "https://www.greaterwrong.com/posts/W8Yendct2L9AJsbuz/a-mechanistic-explanation-for-why-you-should-do-automated"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
