@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-30",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Infrastructure",
+          "stories": [
+            {
+              "headline": "OpenAI Countersues Apple Over Trade Secrets",
+              "blurb": "OpenAI has launched legal action against Apple alleging trade secret theft, escalating legal tensions between the tech giants over AI intellectual property.",
+              "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
+            },
+            {
+              "headline": "Amazon Expands Proprietary AI Chip Push Against Nvidia",
+              "blurb": "Amazon is accelerating custom chip development to challenge Nvidia's dominance in data center AI training and inference workloads.",
+              "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia"
+            },
+            {
+              "headline": "Riverlane Reaches $1.2B Valuation for Quantum Computing",
+              "blurb": "Quantum error correction firm Riverlane secured $140 million in new funding to commercialize scalable quantum technology.",
+              "url": "https://siliconangle.com/2026/11/30/riverlane-joins-the-quantum-unicorn-club-with-140m-in-funding-at-a-1-2b-valuation"
+            },
+            {
+              "headline": "AWS Unveils AI-Driven Quick Productivity Suite",
+              "blurb": "AWS announced Quick Docs, Sheets, and Slides, bringing integrated generative AI capabilities directly into core workplace applications.",
+              "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+            }
+          ]
+        },
+        {
+          "name": "Cybersecurity & Defense",
+          "stories": [
+            {
+              "headline": "US Air Force Cloud One System Breached by Hackers",
+              "blurb": "Intruders successfully breached the US Air Force's flagship Cloud One computing platform, sparking high-level defense security investigations.",
+              "url": "https://cybernews.com/security/hackers-breach-us-air-force-flagship-cloud-one"
+            },
+            {
+              "headline": "Malware-Laden GGUF Models on Hugging Face Impact 2,400+ Users",
+              "blurb": "Attackers uploaded weaponized GGUF model files to Hugging Face, concealing malware that compromised thousands of developer environments.",
+              "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face"
+            },
+            {
+              "headline": "Banned Nvidia Blackwell AI Racks Discovered in China",
+              "blurb": "Contraband Nvidia Blackwell hardware was found operating inside a Chinese data center linked to an ongoing espionage investigation.",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang"
+            },
+            {
+              "headline": "Bel-Zero Previews End-to-End Encrypted AI Chatbot",
+              "blurb": "Researchers unveiled Bel-Zero, a research preview demonstrating zero-knowledge end-to-end encryption for privacy-focused LLM interactions.",
+              "url": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview"
+            }
+          ]
+        },
+        {
+          "name": "Dev Tools & Systems",
+          "stories": [
+            {
+              "headline": "Unkernel Compiles Linux Kernel Directly to WebAssembly",
+              "blurb": "Unkernel allows a real Linux kernel to run inside WebAssembly environments, unlocking low-level OS capabilities natively inside web browsers.",
+              "url": "https://unkernel.dev"
+            },
+            {
+              "headline": "The Financial Odyssey of Deno's $26.5M Sale",
+              "blurb": "A deep dive into Deno's corporate history details how the runtime startup raised $25.9M before being acquired for $26.5M to extend its operational roadmap.",
+              "url": "https://vela.partners/blog/deno-github-history"
+            },
+            {
+              "headline": "Automated Ephemeral Postgres Databases for Pull Requests",
+              "blurb": "A practical DevOps guide demonstrates provisioning dedicated temporary Postgres instances per pull request to safely isolate database migration tests.",
+              "url": "https://devops-daily.com/posts/postgres-database-per-pull-request-preview"
+            },
+            {
+              "headline": "LLM-Assisted 74 KB Ring -1 Hypervisor for Live Kernel Patching",
+              "blurb": "Engineers leveraged AI to build a micro 74 KB Ring -1 hypervisor capable of hot-patching operating system kernels without requiring reboots.",
+              "url": "https://x.com/superalesha/status/2126420450737610808"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
