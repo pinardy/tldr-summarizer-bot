@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-01",
+  "mode": "combined",
+  "categories": [
+    "tech",
+    "ai",
+    "it",
+    "dev",
+    "infosec",
+    "devops",
+    "design",
+    "data"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech, AI, IT, Web Dev, InfoSec, DevOps, Design, Data",
+      "sections": [
+        {
+          "name": "AI & Model Engineering",
+          "stories": [
+            {
+              "headline": "Anthropic Paces Frontier Development by Delaying Model Training",
+              "blurb": "Anthropic CEO Dario Amodei announced a six-week pause on training their next frontier Claude model to focus on alignment research and safety evaluation.",
+              "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+            },
+            {
+              "headline": "NVIDIA Open-Sources 30-Billion Parameter Nemotron Image Model",
+              "blurb": "NVIDIA has released model weights and code for Nemotron-Labs-Image-30B, an autoregressive visual model that generates images token-by-token while activating only 3 billion parameters per step.",
+              "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+            },
+            {
+              "headline": "Benchmarking Shows Code Generation Outperforms Tool Calls at Scale",
+              "blurb": "New benchmark results show that having AI agents execute generated code in a sandbox uses up to 120 times fewer tokens and runs 18 times faster than traditional tool-calling setups once workflows exceed 16 tools.",
+              "url": "https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover/"
+            },
+            {
+              "headline": "PostgresAI Benchmark Demonstrates Safe AI Database Operations",
+              "blurb": "A study evaluating AI agents executing production PostgreSQL changes found that dry-running operations on live database clones and adding an automated secondary reviewer prevented 12 out of 13 destructive schema changes.",
+              "url": "https://postgres.ai/blog/20261123-pgaibench"
+            }
+          ]
+        },
+        {
+          "name": "Security & Vulnerabilities",
+          "stories": [
+            {
+              "headline": "SAP Restricts GitHub Access Following Source Code Repository Breach",
+              "blurb": "SAP paused build pipelines and rotated code-signing keys after attackers compromised employee auth tokens to access internal GitHub repositories.",
+              "url": "https://therecord.media/sap-germany-cyberattack-github"
+            },
+            {
+              "headline": "Attackers Embed Windows Trojan Inside Hugging Face GGUF Model Files",
+              "blurb": "Security researchers uncovered five open-source AI models containing embedded RAT payloads disguised inside weight tensors, impacting over 2,400 downloads.",
+              "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+            },
+            {
+              "headline": "Black Friday Skimmers Bypass CSP Restrictions via WebRTC Relays",
+              "blurb": "E-commerce sites for major retail brands were targeted by credit card skimmers using WebRTC data channels to exfiltrate payment credentials past Content Security Policy rules.",
+              "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer"
+            },
+            {
+              "headline": "V8 Engine Optimization Breaks Constant-Time JavaScript Cryptography",
+              "blurb": "Researchers discovered that Chrome's V8 engine introduces secret-dependent branching during boolean conversions, leaking sensitive cryptographic state in constant-time libraries.",
+              "url": "https://soatok.blog/2026/09/12/the-v8-javascript-runtime-undermined-my-constant-time-javascript-library/"
+            }
+          ]
+        },
+        {
+          "name": "Systems & Infrastructure",
+          "stories": [
+            {
+              "headline": "Telecom Operators Face 18-Month Lead Times Due to AI Infrastructure Surge",
+              "blurb": "Soaring demand from AI data centers has doubled component prices and pushed optical networking equipment lead times to 18 months, straining broader internet infrastructure.",
+              "url": "https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366"
+            },
+            {
+              "headline": "LinkedIn Details Database Pin Pattern for Zero-Downtime DB Migrations",
+              "blurb": "LinkedIn successfully migrated its core business platform from Oracle to MySQL without downtime by using short-lived TTL routing pins to guarantee read-after-write consistency while data replicated.",
+              "url": "https://www.linkedin.com/blog/engineering/infrastructure/the-database-pin-zero-downtime-database-migrations-with-strong-read-after-write-consistency"
+            },
+            {
+              "headline": "Honeycomb Cuts Query Costs 56% by Shifting from Lambda Functions to Managed Instances",
+              "blurb": "Honeycomb dramatically reduced execution costs for its steady, network-bound query workloads by transitioning compute from standard AWS Lambda functions to Lambda Managed Instances.",
+              "url": "https://www.honeycomb.io/blog/outgrowing-lambda-functions-not-lambda"
+            },
+            {
+              "headline": "Hive Accelerates GraphQL Schema Exploration 200x via Binary Snapshots",
+              "blurb": "The GraphQL Hive team reduced schema explorer load times from 1.86 seconds to 8.7 milliseconds by replacing runtime schema parsing with pre-built binary snapshots.",
+              "url": "https://the-guild.dev/graphql/hive/blog/hive-console-schema-explorer-binary-snapshots"
+            }
+          ]
+        },
+        {
+          "name": "UX & Design Systems",
+          "stories": [
+            {
+              "headline": "Framework Introduced for Running Automated Evals on AI Product Designs",
+              "blurb": "Design leaders are recommending structured, testable rubrics to grade AI-generated user interfaces on tone, clarity, and trust as non-deterministic outputs outpace manual design critiques.",
+              "url": "https://falkster.com/blog/evals-for-designers"
+            },
+            {
+              "headline": "LLM Code Generation Emerges as Preferred Tool for Precise Technical Vector Graphics",
+              "blurb": "Designers and developers are increasingly prompting LLMs to output raw SVG code rather than using image diffusion models, securing pixel-perfect typography, editability, and structural consistency.",
+              "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+            },
+            {
+              "headline": "Interface Design Shifts Toward Ontologies as AI Agents Take Over Rendering",
+              "blurb": "As generative AI increasingly synthesizes dynamic interfaces on the fly, design systems are expanding beyond UI component kits into semantic data structures that govern component context and intent.",
+              "url": "https://uxdesign.cc/the-end-of-the-interface-is-the-beginning-of-design-69752781d066"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
