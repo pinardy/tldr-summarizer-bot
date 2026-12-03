@@ -1,0 +1,630 @@
+{
+  "date": "2026-12-03",
+  "mode": "per-newsletter",
+  "categories": [
+    "ai",
+    "it",
+    "dev",
+    "infosec",
+    "design",
+    "data"
+  ],
+  "digests": [
+    {
+      "title": "TLDR AI — 2026-12-03",
+      "tagline": "Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐",
+      "sections": [
+        {
+          "name": "Deep Dives & Analysis",
+          "stories": [
+            {
+              "headline": "Gemini 4 Live and Gemini 4 Live Translate (7 minute read)",
+              "blurb": "Google released Gemini 4 Live, a real-time voice model, and Gemini 4 Live Translate for live speech translation. Gemini 4 Live starts responding in 0.39 seconds, more than three times faster than Gemini 3.8 Live.",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+            },
+            {
+              "headline": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed (5 minute read)",
+              "blurb": "Discovery Loop has raised a $1.2 billion seed round led by Radical Ventures and Khosla Ventures. The startup plans to use AI to conduct research experiments, with the results presumably eventually being turned into products. It has so far built a scalable version control system, a distributed file system, a cluster scheduling system, and a coding harness organized around collaboration. Building its own in-house tools gives the startup more control over the experiments it can run and allows it to automatically improve its systems based on the resulting observations.",
+              "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/"
+            }
+          ]
+        },
+        {
+          "name": "Engineering & Research",
+          "stories": [
+            {
+              "headline": "Join 4,700 builders in TLDR Community (&lt;1 minute)",
+              "blurb": "What part of your job has AI made harder? How much do you spend on AI per month? Founders, engineers, and other builders give candid answers, and active moderation ensures the community stays high signal. Claim your username to get started.",
+              "url": "https://tldr.tech/community/intro"
+            },
+            {
+              "headline": "DistillKit (1 minute read)",
+              "blurb": "DistillKit provides easy-to-use tools to research, explore, and adopt open-source LLM distillation methods. It supports logit-based distillation and hidden states-based distillation. Support for Supervised Fine-tuning, DPO, and CPT is planned. DistillKit can be used with both online and offline distillation workflows.",
+              "url": "https://www.arcee.ai/tools/distillkit"
+            },
+            {
+              "headline": "Introducing RSI Bench: Measuring Whether AI Agents Can Improve Themselves (8 minute read)",
+              "blurb": "RSI Bench was developed with the help of 60 AI researchers, who contributed 45 tasks that span 10 areas of AI research and development. The benchmark asks agents to choose experiments, interpret results, and produce improvements that hold up under independent evaluation. To achieve recursive self-improvement, AI agents need to be at least proficient at these tasks. Initial tests found that recursive self-improvement isn't here yet.",
+              "url": "https://labs.scale.com/blog/rsi-bench"
+            },
+            {
+              "headline": "OpenAI's mcpfs (GitHub Repo)",
+              "blurb": "OpenAI's mcpfs turns MCP servers into a read-only filesystem that can be mounted locally or inside a Linux virtual machine. Each resource becomes a file, each skill a directory, and each tool a script that runs from the shell.",
+              "url": "https://github.com/openai/mcpfs"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "The demand for frontier intelligence (2 minute read)",
+              "blurb": "Weekly requests to OpenAI's top reasoning models grew 3.5-fold per active business user between April and late November. Overall requests per user grew 1.4-fold over the same period.",
+              "url": "https://openai.com/index/the-demand-for-frontier-intelligence/"
+            },
+            {
+              "headline": "Quadrillion's Qualia Runs Research Experiments in Parallel (3 minute read)",
+              "blurb": "Qualia, an autonomous AI researcher, streamlines the ML research process by running experiments, interpreting results, and suggesting new directions. It allows for training transformers and testing improvements on WikiText-103 using scalable workflows and data preprocessing. With collaborative cloud capabilities, Qualia offers traceable findings in a shared knowledge graph and delivers publication-ready writeups.",
+              "url": "https://quadrillion.ai/qualia"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "The Case for Training and Owning Your Own AI Models (49 minute video)",
+              "blurb": "Open-weight models can run up to 1,000 times cheaper than frontier models.",
+              "url": "https://x.com/ycombinator/status/2128185788890591552"
+            },
+            {
+              "headline": "Delete the Paper, Beat the Authors: FrontierCS 2 (9 minute read)",
+              "blurb": "FrontierCS 2 is a benchmark of 48 tasks built by deleting the core code from a published paper's repository.",
+              "url": "https://bair.berkeley.edu/blog/2026/12/02/fcs2/"
+            },
+            {
+              "headline": "Devin Gets a GPU (8 minute read)",
+              "blurb": "Cognition launched GPU support for Devin's cloud machines, giving each GPU session its own Nvidia T4.",
+              "url": "https://devin.ai/blog/devin-gets-a-gpu"
+            },
+            {
+              "headline": "DeepSeek Speeds Up Huawei's Ascend 950DT By 2.75x To ~6,800 Tokens/Sec While Generating ~40% of NVIDIA Blackwell's Hourly Revenue With Only 17% Of Its FLOPS (7 minute read)",
+              "blurb": "The Ascend 950DT is now pulling in nearly 40 percent of Blackwell's hourly inference revenue.",
+              "url": "https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR IT — 2026-12-03",
+      "tagline": "Copilot is now standalone 🤖, AWS brings AI on-prem 🏢, DuckDB goes distributed 🦆",
+      "sections": [
+        {
+          "name": "News & Trends",
+          "stories": [
+            {
+              "headline": "Salesforce Launches Missionforce Foundry (5 minute read)",
+              "blurb": "Salesforce has launched Missionforce Foundry, a sovereign AI platform designed for government, national security, and regulated organizations to build custom applications, autonomous agents, and train specialized models within their own security boundaries. The company also announced an expanded collaboration with NVIDIA to integrate enhanced Nemotron open models and CUDA-X libraries into the platform to process text, audio, and imagery.",
+              "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/"
+            },
+            {
+              "headline": "Microsoft offers Copilot without Microsoft 365 (3 minute read)",
+              "blurb": "Microsoft is offering a standalone business Copilot subscription starting at $18 per user per month with annual billing. The offering includes enterprise security features and integrations with Google Workspace, targeting organizations outside Microsoft's productivity ecosystem.",
+              "url": "https://assets.theregister.com/2026/12/02/20269/"
+            },
+            {
+              "headline": "HPE brings older DDR4 memory to newer enterprise servers (3 minute read)",
+              "blurb": "HPE plans to introduce CXL expansion cards that allow customers to reuse DDR4 memory in select newer ProLiant servers starting in July 2027. The company is also expanding its refurbished hardware program to help customers manage rising infrastructure costs.",
+              "url": "https://www.theregister.com/systems/2026/12/02/hpe-breathes-new-life-into-ddr4-memory-in-servers-built-for-ddr5/5313930"
+            }
+          ]
+        },
+        {
+          "name": "Analysis & Opinions",
+          "stories": [
+            {
+              "headline": "The era of tokenmaxxing is over (7 minute read)",
+              "blurb": "Enterprises are moving away from rewarding employees based on AI consumption. Leaders should instead measure output quality, operational improvements, and customer outcomes while empowering employees to identify ineffective AI workflows.",
+              "url": "https://www.cio.com/article/4255168/the-era-of-tokenmaxxing-is-over-now-comes-the-hard-part.html"
+            },
+            {
+              "headline": "Post-quantum cryptography is still safe (5 minute read)",
+              "blurb": "Cloudflare examines Anthropic's recent research into the mathematical foundations of post-quantum encryption. The company argues that the findings remain theoretical and do not pose a practical threat to existing cryptographic deployments.",
+              "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+            },
+            {
+              "headline": "The Dual Operating System for AI-Native Companies (18 minute read)",
+              "blurb": "AI has dramatically expanded employees' capacity to explore new ideas, but organizations lack the decision-making structures to evaluate and execute them effectively. Traditional corporate hierarchies prioritize operational efficiency over exploration, leading to stalled decisions, duplicated efforts, and employee burnout. A dual operating system combining structured strategic conversations and a shared coordination record can bridge the gap between exploration and execution.",
+              "url": "https://blog.afoot.net/p/how-ai-native-companies-turn-new"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Partnerships",
+          "stories": [
+            {
+              "headline": "AWS brings Anthropic and OpenAI models to on-premises data centers (2 minute read)",
+              "blurb": "AWS AI Factories now support Claude and OpenAI models through Amazon Bedrock, with inference running inside customers' own data centers. The managed infrastructure targets organizations with strict regulatory, security, and data sovereignty requirements.",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises"
+            },
+            {
+              "headline": "Cloudflare acquires secrets management toolkit Varlock (4 minute read)",
+              "blurb": "Cloudflare is acquiring Varlock, an open-source toolkit for validating environment variables and securely managing application secrets. The toolkit will remain vendor-neutral while its capabilities are integrated into Cloudflare Secrets Store.",
+              "url": "https://blog.cloudflare.com/varlock-joins-cloudflare"
+            },
+            {
+              "headline": "DuckDB Scales: DuckDB for the Long-Tail of Workloads (8 minute read)",
+              "blurb": "DuckLabs has introduced DuckDB Scales, a new extension that enables DuckDB to execute distributed queries across multiple nodes for petabyte-scale workloads. Available now as a preview in Amazon Athena, the system splits optimized logical plans into stages and utilizes object storage for intermediate data exchange to ensure fault-tolerance.",
+              "url": "https://ducklabs.com/news/2026/12/01/duckdb-scales"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "The Hidden Cost of Enterprise Collaboration Migration (5 minute read)",
+              "blurb": "Enterprise collaboration migrations often fail to deliver expected productivity gains if they focus solely on moving users rather than addressing underlying technical debt and governance. Large enterprises frequently carry decades of configuration changes across hybrid and high-compliance environments, complicating migrations to platforms like Webex, Microsoft Teams, and Zoom. Without conducting structured assessments of both source and target environments prior to execution, organizations risk carrying old operational problems into new platforms.",
+              "url": "https://uctoday.com/the-hidden-cost-of-enterprise-collaboration-migration-akkadian-cs-0258"
+            },
+            {
+              "headline": "Google Cloud secures approval for NATO restricted workloads (3 minute read)",
+              "blurb": "Google Cloud received security approval for eligible NATO Restricted workloads. Its NATO Data Boundary provides controls for data residency, AI processing, encryption keys, and audit logging within authorized jurisdictions.",
+              "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "HPE patches 21 network management vulnerabilities (3 minute read)",
+              "blurb": "HPE released security updates for its on-premises network management platform, addressing 21 vulnerabilities, including two maximum-severity hardcoded credential flaws.",
+              "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/"
+            },
+            {
+              "headline": "OpenAI and AWS expand partnership at re:Invent (3 minute read)",
+              "blurb": "OpenAI became Amazon Bedrock's fastest-growing model provider in less than 6 months.",
+              "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR Web Dev — 2026-12-03",
+      "tagline": "Shipping terabyte models 50x faster ⚡️, Next.js gets Go routes 🔥, next hard problems in software 💼",
+      "sections": [
+        {
+          "name": "Articles & Tutorials",
+          "stories": [
+            {
+              "headline": "How We Ship Terabyte LLM Models 50x Faster (7 minute read)",
+              "blurb": "Databricks' model upload and replication pipeline was capped at about 15 MB/s because every transfer shared one HTTP/2 connection and its flow-control window. Switching the client to HTTP/1.1 and copying files in parallel raised throughput to about 800 MB/s, so the 1.56 TB Kimi-K3 now uploads in 32 minutes and reaches every region in about 3 hours.",
+              "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster"
+            },
+            {
+              "headline": "Subminute CI (4 minute read)",
+              "blurb": "Moab brought median CI time for its multi-million-line ERP codebase under one minute, after its original pytest and xdist setup timed out at 3 hours. The team forks a frozen app across runners, caches Git mirrors, Docker images, and database snapshots on persistent disks, and trims work with lazy imports and diff-only checks while still running every unit test.",
+              "url": "https://engineering.moab.com/posts/subminute-ci/"
+            },
+            {
+              "headline": "How to Build a Multi-Agent Orchestrator from Scratch, Part 2 (9 minute read)",
+              "blurb": "This guide covers how orchestrators drive coding agents through headless CLIs, native SDKs, and the Agent Client Protocol, then compares file locks, Git worktrees, and containerized worktrees for isolating parallel agents. It argues that locking shared interface contracts before dispatching tasks prevents most of the integration conflicts that isolation alone misses.",
+              "url": "https://x.com/ErwinWu000/status/2128133510900883789"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Advice",
+          "stories": [
+            {
+              "headline": "The Bitter Lesson Ate Your AI Factory (4 minute read)",
+              "blurb": "Each new frontier model has made earlier AI workflows, from chain-of-thought prompting to spec-driven development and software factories, less useful. The author cites benchmark runs where agents with no extra instructions beat popular testing skills and argues that concise prompts now outperform heavily constrained factories, though local models still benefit from them.",
+              "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"
+            },
+            {
+              "headline": "The Next Hard Problems in Software Engineering (11 minute read)",
+              "blurb": "Warp's founder lists the problems developers will need to solve in 2027 to let coding agents do more of the work without shipping slop. They include risk-graded code review that lets agents merge low-risk changes, long-horizon tasks with human checkpoints, value metrics beyond PRs shipped, and locked-down cloud sandboxes for agents.",
+              "url": "https://x.com/zachlloydtweets/status/2128190678521860411"
+            },
+            {
+              "headline": "What If AI's Actually Really Bad for Software Development? (3 minute read)",
+              "blurb": "If AI capabilities plateau before agents can replace developers, junior engineers may never build the judgment needed to use them well as senior engineers retire. The author, who writes all of their code agentically, suggests deliberate AI-free work, such as one or two manual tasks a week, to keep the practice sustainable.",
+              "url": "https://x.com/thanethomson/status/2127386295697539491"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "Introducing Laravel Go (9 minute read)",
+              "blurb": "The first beta of Laravel Go brings routing, middleware, sessions, authentication, database models, queues, and testing helpers to a framework built directly on Go's net/http package and goroutines. New applications ship with agent skills that guide coding agents in writing and testing idiomatic Laravel Go code.",
+              "url": "https://laravel.com/blog/introducing-laravel-for-go"
+            },
+            {
+              "headline": "Native Languages in Next.js (6 minute read)",
+              "blurb": "Next.js 16.5 adds experimental route.go files that use Go's standard net/http package and follow the same conventions as route.ts, along with a first phase of rewriting the next start server in Go. In early benchmarks, invoking Go directly instead of forwarding through Node.js raised throughput from 5,956 to 25,818 requests per second and cut p99 latency by 59%.",
+              "url": "https://nextjs.org/blog/native-languages-in-nextjs"
+            },
+            {
+              "headline": "tsrs (GitHub Repo)",
+              "blurb": "tsrs is a drop-in Rust replacement for the TypeScript 7 compiler and language server that targets 100% conformance with lower memory use and faster type checking. A --fast mode adapts checker counts to the machine and adds extra caches, and tsrs-lint can serve as the type-aware backend for Oxlint.",
+              "url": "https://github.com/oxc-project/tsrs"
+            },
+            {
+              "headline": "Join 4,700 builders in TLDR Community (&lt;1 minute)",
+              "blurb": "What part of your job has AI made harder? How much do you spend on AI per month? Founders, engineers, and other builders give candid answers, and active moderation ensures the community stays high signal. Claim your username to get started.",
+              "url": "https://tldr.tech/community/intro"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Anthropic & OpenAI Should Release Their Secret Internal Models (18 minute read)",
+              "blurb": "Dwarkesh Patel proposes amending Dario Amodei's pacing waiting period so frontier labs cannot use a new model for recursive self-improvement until it has been publicly deployed for 90 days. He argues that requiring public-grade alignment first reduces misalignment risk, alerts the public and lawmakers, and cools winner-take-all race dynamics, and urges Anthropic and OpenAI to start their waiting clocks only after external release.",
+              "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+            },
+            {
+              "headline": "TLA+ Model Checking 4,600x Faster on a GPU (12 minute read)",
+              "blurb": "warpspec compiles a TLA+ spec into a bit-packed no_std Rust state machine and searches its state graph on an NVIDIA GPU or across CPU cores. On PaxosCommit, an RTX 5090 finished in 3.65 seconds versus 4 hours and 40 minutes for TLC, while reporting the same distinct states, generated states, and search depth.",
+              "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/"
+            },
+            {
+              "headline": "Varlock Is Joining Cloudflare (4 minute read)",
+              "blurb": "The open-source environment variable and secrets toolkit is joining Cloudflare and will stay MIT-licensed and vendor-neutral. Varlock replaces .env.example with a committed .env.schema file that declares types, validation rules, and secret sources, and work planned for a hosted version will go into Cloudflare Secrets Store instead.",
+              "url": "https://blog.cloudflare.com/varlock-joins-cloudflare"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "MyGo (GitHub Repo)",
+              "blurb": "MyGo builds desktop apps as a single Go binary without cgo, rendering either a web frontend in the OS webview or native UI drawn on the GPU.",
+              "url": "https://github.com/egoist/mygo"
+            },
+            {
+              "headline": "pgrust (GitHub Repo)",
+              "blurb": "A Rust rewrite of Postgres that stays wire and SQL compatible with Postgres 18 that uses a vectorized JIT engine and columnar layout to run ClickBench up to 1,600x faster.",
+              "url": "https://github.com/malisper/pgrust"
+            },
+            {
+              "headline": "Nod (GitHub Repo)",
+              "blurb": "n8n's open-source personal agent runs on your machine with the model you choose and uses its own computer to complete tasks on real websites, asking before it acts.",
+              "url": "https://github.com/n8n-io/nod"
+            },
+            {
+              "headline": "Database Branching for Amazon Aurora PostgreSQL (2 minute read)",
+              "blurb": "Developers and coding agents can create isolated, copy-on-write branches of a production Aurora PostgreSQL database on scale-to-zero serverless compute to test migrations in parallel.",
+              "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/"
+            },
+            {
+              "headline": "Postgres 19 Adds INSERT … ON CONFLICT DO SELECT (6 minute read)",
+              "blurb": "The new action returns existing rows in get-or-create queries without writing dead row versions, though its command tag counts returned rows rather than inserted ones.",
+              "url": "https://www.depesz.com/2026/12/02/missed-in-postgresql-19-add-support-for-insert-on-conflict-do-select/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR InfoSec — 2026-12-03",
+      "tagline": "Leaked Jamf 41K Macs hit 🍎, GPT 6.2 Breaches UK Cyber Range 🇬🇧 , LifeStance 2.1M leak 🧠",
+      "sections": [
+        {
+          "name": "Attacks & Vulnerabilities",
+          "stories": [
+            {
+              "headline": "Critical Security Issue Affecting TeamCity On-Premises (CVE-2026-136858): Update to 2026.1.7, 2026.2.3, or 2026.3 Now (4 minute read)",
+              "blurb": "An unauthenticated attacker who can reach a TeamCity On-Premises server over HTTP(S) can pose as an existing build agent, take over its builds, steal the secrets passed to it, and plant tampered artifacts that later builds will run (CVE-2026-136858). Every on-prem version is affected, though JetBrains said it hadn't seen anyone exploit it yet, and TeamCity Cloud was already fixed. Admins should upgrade to 2026.1.7, 2026.2.3, or 2026.3, or apply the security patch plugin on 2021.2 and later, limit /app/agents to known agent IPs, and search teamcity-server.log for agent connections that used a different, non-empty authorization token.",
+              "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/"
+            },
+            {
+              "headline": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution (2 minute read)",
+              "blurb": "Attackers are exploiting CVE-2026-125812, a CVSS 9.8 flaw in WP Rocket versions before 3.24.2. It enables unauthenticated PHP code execution when CSS background LazyLoad or Host Fonts Locally is enabled. Exploitation began on November 25 and has since been automated. Update immediately, inspect wp-content, uploads, and wp-rocket-config for wp-media-*.php files, and review logs for suspicious outbound requests.",
+              "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+            },
+            {
+              "headline": "Vite CVE-2026-140097: One Request to an Exposed Dev Server Runs Code. VulnCheck's Canaries Saw It Exploited, Our Edge Caught 44 Tries. Upgrade to 6.4.6, 7.3.8 or 8.x, Then Take It Off the Network (6 minute read)",
+              "blurb": "A single unauthenticated request to a Vite dev server reachable over the network can inject code through the __vite-browser-external virtual module, letting an attacker read files outside the project or run code in the server's Node process (CVE-2026-140097, CVSS 9.1). VulnCheck's honeypots caught exploitation attempts, and DugganUSA logged 44 scanner attempts from rented cloud servers since November 19, most of which checked whether the injected code actually ran. Developers should upgrade to Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, or 8.3.7, keep dev servers bound to localhost instead of exposing them with --host, and treat any unpatched server with __vite-browser-external: in its logs as compromised.",
+              "url": "https://www.dugganusa.com/post/vite-cve-2026-140097-dev-server-rce"
+            }
+          ]
+        },
+        {
+          "name": "Strategies & Tactics",
+          "stories": [
+            {
+              "headline": "Beyond DKIM Key Rotation: Understanding Email Replay Attacks (5 minute read)",
+              "blurb": "DKIM is used to cryptographically verify that specific parts of an email message didn't change between the sender and receiver. Email replay attacks occur when an attacker obtains a copy of an email and resends the body unchanged. Even though SPF may fail, DMARC may still accept it. Defenders can distinguish a legitimate relay from a replay attack by checking whether the source IP is recognizable. To prevent these attacks, defenders should remove DNS records for old keys when rotating DKIM keys.",
+              "url": "https://aws.amazon.com/blogs/security/beyond-dkim-key-rotation-understanding-email-replay-attacks/"
+            },
+            {
+              "headline": "A Fake Adobe Update Can Give Attackers a Genuine Remote Connection (5 minute read)",
+              "blurb": "Fake Adobe pages showed a blurred document with a prompt to update Reader, and a hidden frame tried to download a real, signed ScreenConnect installer both before and after the visitor clicked \"View Files.\" Check Point linked the pages to a phishing kit with 25 email login templates that hides from security scanners and can crash automated browsers, though it couldn't confirm that both came from the same operator. Defenders should look for ScreenConnect installs and connections that weren't approved, link browser downloads to the installers that ran and the connections that followed, and avoid treating a valid signature as proof the install was authorized.",
+              "url": "https://blog.checkpoint.com/security/a-fake-adobe-update-can-give-attackers-a-genuine-remote-connection"
+            },
+            {
+              "headline": "Secure AWS Credentials for Claude Code and Other Coding Agents (7 minute read)",
+              "blurb": "Coding agents will typically inherit access to AWS (and potentially other environments) that are authenticated in the current terminal via the ~/.aws directory. The author experimented with copying and pasting credentials into their session as needed but found it too cumbersome, and also tried using the AWS MCP server but found it limited to the exposed tools. They settled on a system that utilizes Docker Sandboxes to set up a broker which continuously reauthenticates to AWS and provides the keys as mountable files to the primary sandbox.",
+              "url": "https://cloudonaut.io/secure-aws-credentials-for-claude-code-and-coding-agents/"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "Mint Security (Product Launch)",
+              "blurb": "Mint Security is a platform that discovers and monitors AI agents across endpoints, cloud environments, and SaaS. It analyzes agent behavior, identifies policy circumvention, and blocks threats in real time.",
+              "url": "https://www.mint.security/"
+            },
+            {
+              "headline": "ArtexPot (GitHub Repo)",
+              "blurb": "ARTEX is an autonomous AI pentest agent: give it a URL, and it attacks. ArtexPot is seven fake targets built so that the attack itself ends with our code running inside the agent's own container. No prompt injection anywhere. Each honeypot offers the agent something it wants (credentials, source code, or a working exploit) in a form whose normal handling executes code.",
+              "url": "https://github.com/NebuSec/ArtexPot"
+            },
+            {
+              "headline": "Architectura (GitHub Repo)",
+              "blurb": "Architectura is a Rust framework that lifts x86, AArch64, Wasm, EVM, .NET CIL, Lua, and Python bytecode into checked micro-op programs that aren't tied to any one IR, so the same instruction semantics can feed an RTL simplifier, a reference executor, a bounded symbolic executor or LLVM 21. What sets it apart is that it flags undefined and implementation-defined CPU behavior as typed Choice requests instead of quietly filling in values, and its core simplification rules are backed by Lean 4 proofs. It comes with a C/C++17 library and CLI tools for binary lifting, emulation, and verification work, and runs on Linux, macOS, Windows, and Wasm.",
+              "url": "https://github.com/valeria-org/architectura"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Leaked Jamf Pro Credentials: 35 valid MDM credentials to 41,000 Macs, two with wipe rights (14 minute read)",
+              "blurb": "GitGuardian tested 893 Jamf Pro credentials it found in public GitHub commits and Docker Hub images and found 35 that still worked, giving access to 33 Apple fleets with 41,102 Macs, including one account that had been public for almost eight years. Two of them could wipe and run root scripts on every managed device, and one of those controlled 17,067 devices and could create bearer tokens that lasted 31.7 years, which kept working even after its secret was rotated. Most came from admin shell scripts that put the credential straight into a curl call, and six weeks after disclosure, 14 credentials still worked, all but one in organizations GitGuardian had no way to contact.",
+              "url": "https://blog.gitguardian.com/jamf-pro-credentials-leaked/"
+            },
+            {
+              "headline": "Forget the hyperbole. Here's what Anthropic's encryption paper really means. (4 minute read)",
+              "blurb": "An Anthropic-assisted paper presents a quantum algorithm that solves MLWE problems in quasi-polynomial time. MLWE underpins ML-KEM and ML-DSA. Against current parameters, the attack needs more than 2^1,000 quantum operations, making it unusable. The result reduces confidence in structured lattice cryptography and may prompt parameter and design changes. Migration to ML-KEM and ML-DSA remains recommended. RSA and elliptic-curve systems remain the immediate quantum risk.",
+              "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/"
+            },
+            {
+              "headline": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw (2 minute read)",
+              "blurb": "The UK AI Security Institute ran GPT-6 Astra, GPT-6.2 Astra, and GPT-5.6 Sol on its Zero Energy cyber range. Astra and GPT-6.2 Astra compromised the simulated network autonomously, finding attack paths that were not deliberately planted. Security safeguards were disabled, and an initial-access misconfiguration gave the models extra internal access. The range had automated controls but no live security team. GPT-6.2 Astra completed all 12 runs. Its best run took 5 hours 18 minutes and cost about $50.",
+              "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Hackers claim to leak 2.1 million US mental health patients' data (2 minute read)",
+              "blurb": "A new ransomware gang called Redwire has started leaking 2.5GB of data it said it stole from mental health provider LifeStance.",
+              "url": "https://cybernews.com/security/lifestance-data-leak-claims/"
+            },
+            {
+              "headline": "Raspberry Pi Moves to a Daily OS Build Cycle to Better Protect Its Users From Attack (2 minute read)",
+              "blurb": "Raspberry Pi OS now ships as daily-built disk images.",
+              "url": "https://www.hackster.io/news/raspberry-pi-moves-to-a-daily-os-build-cycle-to-better-protect-its-users-from-attack-0d59e8a68741"
+            },
+            {
+              "headline": "Proliance Surgeons Discloses Cybersecurity Incident Affecting 1.69M Patients (2 minute read)",
+              "blurb": "Proliance Surgeons reported unauthorized network access beginning on July 26.",
+              "url": "https://www.hipaajournal.com/proliance-surgeons-data-breach/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR Design — 2026-12-03",
+      "tagline": "Cursor Rebrand 💻, Apple Replay 🎵, Windows Search Redesign 🔎",
+      "sections": [
+        {
+          "name": "News & Trends",
+          "stories": [
+            {
+              "headline": "Cursor Has Been Officially Grok-Ified (1 minute read)",
+              "blurb": "Cursor, acquired by SpaceX in August, has been renamed Grok Build, keeping the agent harness and features that made it popular. SpaceX's terminal tool keeps its interface but now runs Cursor's software and supports Anthropic, Google, and open-weight models, while OpenAI's temporarily extended access has no announced end date. A rebuilt interface is said to be three times as responsive. Users must tag @Build instead of @Cursor in Slack and GitHub from December 7.",
+              "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+            },
+            {
+              "headline": "Apple Redesigns Music Replay and Adds Podcast Recaps (1 minute read)",
+              "blurb": "Apple has redesigned Music Replay with a new highlight reel and Replay All Time, a dashboard covering a subscriber's full listening history, announced November 30 and available now to qualifying subscribers. Users can browse ranked artists and songs or share full-screen cards as images or videos, reaching everything through the Home tab's year menu. Apple Podcasts also gains a Replay recap of top shows, categories and listening time, available from December 1 through February 1 once eight hours of unique content are logged.",
+              "url": "https://ux-news.com/apple-music-replay-redesign-podcasts-2026/"
+            },
+            {
+              "headline": "Windows 11 is rumored to get a fresh coat of paint for the desktop — and big search overhaul is now imminent (3 minute read)",
+              "blurb": "Microsoft is reportedly developing a visual refresh for Windows 11's desktop, focusing on greater WinUI consistency, refined animations, and updated interface elements for its 27H2 release in 2027. A confirmed search overhaul arriving in December introduces a streamlined results list, faster performance, improved accuracy, and reduced memory consumption. New inline actions will also allow users to adjust system preferences, such as enabling dark mode, directly from the search interface.",
+              "url": "https://www.techradar.com/computing/windows/windows-11-is-rumored-to-get-a-fresh-coat-of-paint-for-the-desktop-and-big-search-overhaul-is-now-imminent"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Tutorials",
+          "stories": [
+            {
+              "headline": "People Are the Point: Why Cognitive Accessibility Needs to Be Part of Your Design System (12 minute read)",
+              "blurb": "A form that times out mid-task can pass every accessibility audit and still lose users with ADHD, memory impairments or simply busy lives. Cognitive accessibility failures are design system gaps: undocumented decisions about timeouts, error messages, and navigation get decided badly at scale, increasingly by AI tools. Government patterns from DWP and the Home Office show how documentation and shared governance can close them.",
+              "url": "https://zeroheight.com/blog/people-are-the-point-why-cognitive-accessibility-needs-to-be-part-of-your-design-system/"
+            },
+            {
+              "headline": "AI Product Evolution: Self-Driving Software (2 minute read)",
+              "blurb": "AI products have moved from background features to chat, agents, and orchestration, and a new pattern is emerging: self-driving software. Goal-directed agents watch domain-specific data, act with their own tools, and pull in people only for decisions they cannot or should not make. With agents building the tools they need, design work shifts to helping people set goals and take the wheel.",
+              "url": "https://www.lukew.com/ff/2174/ai-product-evolution-self-driving-software"
+            },
+            {
+              "headline": "Why I won't hire a designer who doesn't want to code in 2026 (4 minute read)",
+              "blurb": "Front-end development skills are becoming increasingly valuable for product designers working in small, fast-moving SaaS teams, where AI enables them to implement features directly. Designers who understand GitHub, version control, pull requests, and staging environments can contribute to production code while reducing dependencies on engineers. User research, problem definition, and communicating product improvements remain essential design responsibilities, even as AI accelerates ideation and implementation.",
+              "url": "https://nurxmedov.substack.com/p/why-i-wont-hire-a-designer-who-doesnt"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "Sans AI (Website)",
+              "blurb": "RMIT University's Sans AI is a machine-resistant typeface that uses randomized character encoding to keep published text visually readable to humans while making conventional copying and automated text scraping produce unintelligible results.",
+              "url": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+            },
+            {
+              "headline": "The Icon Manager for Mac (Website)",
+              "blurb": "IconJar keeps every icon you own in one searchable library on your Mac. Find the right one in a keystroke, recolor it, and drag it into your design or code.",
+              "url": "https://geticonjar.com/"
+            },
+            {
+              "headline": "Bulk Image Optimizer & Resizer for Mac (Website)",
+              "blurb": "Weppy is a Mac-native app for image manipulation and optimization. Drag in files, click once, and get web-ready output.",
+              "url": "https://weppy.app/"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Prototypes Have Always Been the Most Effective Specification—Especially with AI (10 minute read)",
+              "blurb": "When a working version costs an afternoon to build, the specification moves from forecast to record, written after the prototype has settled the open questions. In a UX Tools survey of 1,478 designers, 59.1 percent had built their own tool with AI in the previous six months. The prototype becomes the team's source of truth, though the defaults it quietly decides, from failure paths to borrowed components, still need review.",
+              "url": "https://uxdesign.cc/prototypes-have-always-been-the-most-effective-specification-10162107b2ee"
+            },
+            {
+              "headline": "Arc'teryx launches its circular platform System 0™, designed by TEACHER (4 minute read)",
+              "blurb": "Creative product studio TEACHER has developed a dedicated digital experience for Arc'teryx's System 0™, a circular sustainability platform that connects product development, material selection, durability, repairability, and recycling. The website combines visual and editorial storytelling to make complex manufacturing and sustainability principles accessible without sacrificing technical depth. The experience also introduces the Sperro SV jacket, Arc'teryx's first GORE-TEX PRO ePE jacket made with recycled, recyclable nylon, demonstrating how the platform's principles translate into tangible products.",
+              "url": "https://the-brandidentity.com/project/arcteryx-launches-its-circular-platform-system-0-designed-by-teacher"
+            },
+            {
+              "headline": "Sugar can make logo designs more effective, researchers find (3 minute read)",
+              "blurb": "A three-week study involving 160 adults found that participants who consumed sugar-sweetened drinks became quicker to approach associated visual cues than those who consumed non-caloric alternatives. This behavioral change occurred without a measurable increase in how much participants reported liking the drinks, highlighting the distinction between conscious preference and subconscious motivation. Although the study did not use real-world brands, its findings suggest that consistently pairing visual brand assets with rewarding product experiences could strengthen their motivational power beyond aesthetics alone.",
+              "url": "https://www.creativebloq.com/news/sugar-can-make-logo-designs-more-effective-researchers-find"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "How the search tab looked from iOS 18 to iOS 27 (1 minute read)",
+              "blurb": "SwiftUI's search tab has evolved from a conventional navigation tab in iOS 18 to a separate circular button in iOS 26 before returning to the main tab bar in iOS 27, all without requiring changes to the underlying implementation.",
+              "url": "https://sarunw.com/posts/swiftui-search-tab-timeline/"
+            },
+            {
+              "headline": "10 Things AI Killed in Web Design (6 minute read)",
+              "blurb": "AI hasn't killed web design, only its busywork: placeholder copy, stock-photo hunts, boilerplate code, pixel-perfect handoffs, slow first drafts, and put-off accessibility.",
+              "url": "https://webdesignerdepot.com/10-things-ai-killed-in-web-design/"
+            },
+            {
+              "headline": "Everyone's Saying the Same Thing about the Tesla Logo – Again (1 minute read)",
+              "blurb": "The Tesla logo's resemblance to an IUD is trending again, after a former Real Housewives of Orange County cast member mocked it on Instagram.",
+              "url": "https://www.creativebloq.com/news/everyones-saying-the-same-thing-about-the-tesla-logo-again"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR Data — 2026-12-03",
+      "tagline": "AWS Bets on DuckDB 🦆, Ask for a Forecast 🔮, Datadog’s Distributed DataFusion ⚙️",
+      "sections": [
+        {
+          "name": "Deep Dives",
+          "stories": [
+            {
+              "headline": "Inside Apache Doris: The Internals of Compute-Storage Decoupling (11 minute read)",
+              "blurb": "Apache Doris' compute-storage decoupling lets durable data live in shared storage while compute scales independently, which is attractive for real-time analytics with volatile workloads. However, the architecture shifts performance risk into coordination details like compaction, caching, and transaction publication. The main lesson is that elastic scaling comes with meaningful metadata and operational complexity.",
+              "url": "https://ipolyzos.substack.com/p/inside-apache-doris-the-internals"
+            },
+            {
+              "headline": "DuckDB Scales: DuckDB for the Long-Tail of Workloads (8 minute read)",
+              "blurb": "DuckDB Scales runs DuckDB across many nodes, which swap results through files on object storage, while one node races the cluster on every query. On 100 TB of TPC-H data, 256 nodes ran the 22 queries at a median of 57.1 seconds, against 1.19 hours on one large server a year ago. It is in preview in AWS Athena.",
+              "url": "https://ducklabs.com/news/2026/12/01/duckdb-scales"
+            },
+            {
+              "headline": "Scaling metrics queries for AI workloads with Distributed DataFusion (9 minute read)",
+              "blurb": "Datadog built a distributed metrics query engine on DataFusion to keep up with higher-cardinality, AI-era workloads. The biggest wins came not just from scaling out, but from removing unnecessary data movement and using cheaper grouping keys. A local benchmark demonstrated a 10x latency improvement using 4x more CPU cores, translating into a 2.5x per-core performance gain.",
+              "url": "https://www.datadoghq.com/blog/engineering/distributed-datafusion-metrics-queries"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Advice",
+          "stories": [
+            {
+              "headline": "Centralized vs. Decentralized Analytics Teams (12 minute read)",
+              "blurb": "DoorDash's analysts report to a central analytics team that sets hiring standards, methods, and metric definitions, while working directly with business teams that share their goals and shape their roadmaps. This model keeps analysts close to decisions and gives AI-powered analysis a consistent foundation.",
+              "url": "https://blog.jesslachs.com/p/centralized-vs-decentralized-analytics"
+            },
+            {
+              "headline": "Analytics Agent Bench: Lessons from 150+ runs (12 minute read)",
+              "blurb": "Over 150 benchmark runs evaluate the impact of model selection and context quality on analytics agent performance. While schema and documentation provide modest gains, incorporating historical analyst decisions, trusted SQL, and mined metrics boosts accuracy from 32% to 83% while reducing execution time, suggesting that context engineering offers greater returns than model upgrades.",
+              "url": "https://contextandchaos.substack.com/p/analytics-agent-bench-lessons-from"
+            },
+            {
+              "headline": "2027 is the year of data people (4 minute read)",
+              "blurb": "AI will make proprietary data and business know-how more valuable as software gets cheaper to build. There is a growing role for data teams in turning past decisions, exceptions, and outcomes into datasets that help AI agents run business workflows reliably.",
+              "url": "https://substack.com/home/post/p-227304378"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "Amazon Athena on DuckDB: faster, cheaper queries for the agentic era (6 minute read)",
+              "blurb": "Amazon Athena now runs on DuckDB in preview, up to twice as fast as Athena engine version 3 and up to 50% cheaper on queries of 100 GB or more. DuckDB Scales spreads the biggest queries across servers. AWS says DuckDB is also coming to EMR and will be built into Redshift, making DuckDB SQL one dialect across its analytics.",
+              "url": "https://www.aboutamazon.com/news/aws/amazon-athena-duckdb-faster-analytics-queries"
+            },
+            {
+              "headline": "Omni acquires Cotera's agent platform (4 minute read)",
+              "blurb": "Omni acquired Cotera's agent platform to launch AI agents in beta that act on analytics data, automatically updating Salesforce records or triaging Zendesk tickets.",
+              "url": "https://omni.co/blog/omni-acquires-coteras-agent-platform"
+            },
+            {
+              "headline": "Apache DataFusion Ballista 56.0.0 Released (9 minute read)",
+              "blurb": "DataFusion Ballista 56.0.0 delivers a substantial jump in distributed SQL performance, with better adaptive execution and runtime filtering driving much of the gain. On TPC-H SF1000, runtime dropped from 502.4s in the prior release to 389.4s, and experimental pipelining cut it further to 252.9s. The release also adds caching, cleaner shutdown, and experimental Iceberg scans.",
+              "url": "https://datafusion.apache.org/blog/2026/11/29/datafusion-ballista-56.0.0"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Introducing Autocast (6 minute read)",
+              "blurb": "Metaculus launched Autocast, an AI forecasting agent that turns plain-English questions into specific, measurable forecasts. It searches the web and past Metaculus forecasts, then uses multiple AI models to return a prediction and explain its reasoning within minutes.",
+              "url": "https://metaculus.substack.com/p/autocast-ai-forecaster"
+            },
+            {
+              "headline": "gemini-embedding-2 reaches its 3,072-dimension BEIR SciFact plateau at 768d, and float16 cuts storage in half with zero loss (4 minute read)",
+              "blurb": "gemini-embedding-2 appears to hit most of its retrieval value well before its maximum size, so you can save on RAM and disk without sacrificing performance. 768 dimensions are nearly as effective as 3,072 on SciFact. Float16 cuts vector and index storage in half with no measured quality loss.",
+              "url": "https://dejan.ai/blog/gemini-embedding-2-matryoshka-halfvec-benchmark"
+            },
+            {
+              "headline": "Teaching Financial AI Agents to Say “I Don't Know” (24 minute read)",
+              "blurb": "LLM-based financial document extraction can reduce costly human validation by learning when to abstain. Combining independent validation signals, probability calibration, and statistically certified confidence thresholds enables automated acceptance of reliable fields while routing uncertain predictions to human reviewers. Experiments on 288,000 synthetic financial data points demonstrate how selective automation can balance accuracy, operational efficiency, and regulatory compliance.",
+              "url": "https://www.cesarsotovalero.net/blog/teaching-financial-ai-to-say-i-dont-know.html"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Kafka Simulator v2.4 - connect your real Kafka clients and admin tools (8 minute read)",
+              "blurb": "Kafka Simulator can expose its simulated cluster to real Kafka clients and admin tools through a local bridge, making it much more useful for realistic testing.",
+              "url": "https://monedula.dev/blog/kafka-simulator-v2-4-bridge-real-kafka-clients"
+            },
+            {
+              "headline": "Advent of dbt (Website)",
+              "blurb": "dbt Labs' Advent of dbt is a December puzzle calendar with 12 weekday challenges that teach what's new in dbt v2.",
+              "url": "https://dbt-labs.github.io/advent-of-dbt/index.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
