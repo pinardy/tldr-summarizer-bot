@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-04",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Machine Learning",
+          "stories": [
+            {
+              "headline": "Cognition Reaches $78B Valuation",
+              "blurb": "AI coding startup Cognition reached a $78 billion valuation just three months after hitting $48 billion, reflecting massive investor demand for autonomous developer tools.",
+              "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b"
+            },
+            {
+              "headline": "Baseten Secures $3B for AI Inference Cloud",
+              "blurb": "AI model inference platform Baseten raised $3 billion at a $30 billion valuation to expand its infrastructure for serving frontier models.",
+              "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation"
+            },
+            {
+              "headline": "Google Releases Open MedGemma 2 Model",
+              "blurb": "Google unveiled MedGemma 2, its latest open-weights model optimized for specialized medical reasoning and healthcare software developers.",
+              "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
+            },
+            {
+              "headline": "Anthropic Shifts Focus to Real-Time Model Monitoring",
+              "blurb": "Anthropic’s interpretability team announced a strategic shift toward real-time white-box neural monitoring to intercept dangerous model behaviors during inference.",
+              "url": "https://transformer-circuits.pub/2026/priorities-update/index.html"
+            }
+          ]
+        },
+        {
+          "name": "Security & Cryptography",
+          "stories": [
+            {
+              "headline": "NSA Urges AI Labs to Stop Targeted Cryptanalysis",
+              "blurb": "The NSA called on AI research labs to halt attempts to break modern public-key cryptography using advanced model capabilities.",
+              "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
+            },
+            {
+              "headline": "Cloudflare Targets Full Post-Quantum Transition by 2027",
+              "blurb": "Cloudflare announced Project Quantum Leap, aiming to migrate its entire global edge network to post-quantum cryptography standards by 2027.",
+              "url": "https://blog.cloudflare.com/project-quantum-leap"
+            },
+            {
+              "headline": "Let's Encrypt Prepares ML-DSA Post-Quantum Certificates",
+              "blurb": "Let’s Encrypt released its roadmap to issue post-quantum ML-DSA Merkle tree certificates by early 2027 to safeguard public web infrastructure.",
+              "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms.html"
+            },
+            {
+              "headline": "Google Explores AI Agent Guardrails Beyond System Prompts",
+              "blurb": "Google Security published technical guidance detailing why system-prompt guardrails fail to prevent confused deputy privilege escalation attacks in autonomous AI agents.",
+              "url": null
+            }
+          ]
+        },
+        {
+          "name": "Software Engineering & Infrastructure",
+          "stories": [
+            {
+              "headline": "Google Demonstrates Autonomous Codebase Optimization",
+              "blurb": "Google introduced autonomous codebase optimization using Antigravity and Gemini, showing multi-agent AI teams that refactor and maintain entire software repositories.",
+              "url": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork"
+            },
+            {
+              "headline": "Anthropic Releases Terraform Provider for Claude Agents",
+              "blurb": "Anthropic launched the public beta of its official Terraform provider, allowing teams to manage Claude Managed Agents and workspaces as infrastructure as code.",
+              "url": "https://x.com/claudedevs/status/2128621163396088106"
+            },
+            {
+              "headline": "Cloudflare Enables Self-Hosted Durable Objects in workerd",
+              "blurb": "Cloudflare introduced experimental clustering support in workerd, allowing developers to self-host stateful Workers and Durable Objects on their own hardware.",
+              "url": "https://developers.cloudflare.com/changelog/post/2026-12-03-workerd-self-hosted-durable-objects"
+            },
+            {
+              "headline": "Video.js Halts Unsolicited External Pull Requests",
+              "blurb": "Open-source video player Video.js announced it will stop accepting external pull requests due to maintainer burnout and low-quality automated code submissions.",
+              "url": "https://videojs.org/blog/closing-external-pull-requests"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
