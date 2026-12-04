@@ -2,85 +2,110 @@
   "date": "2026-12-04",
   "mode": "combined",
   "categories": [
-    "tech"
+    "ai",
+    "it",
+    "dev",
+    "infosec",
+    "devops",
+    "design"
   ],
   "digests": [
     {
       "title": "TLDR Daily Digest",
-      "tagline": "Tech",
+      "tagline": "AI, IT, Web Dev, InfoSec, DevOps, Design",
       "sections": [
         {
-          "name": "AI & Machine Learning",
+          "name": "AI & Frontier Models",
           "stories": [
             {
-              "headline": "Cognition Reaches $78B Valuation",
-              "blurb": "AI coding startup Cognition reached a $78 billion valuation just three months after hitting $48 billion, reflecting massive investor demand for autonomous developer tools.",
-              "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b"
+              "headline": "Cognition Valuation Reaches $78 Billion",
+              "blurb": "Cognition raised over $3 billion at a $78 billion valuation after growing its annualized revenue run rate past $1.4 billion.",
+              "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
             },
             {
-              "headline": "Baseten Secures $3B for AI Inference Cloud",
-              "blurb": "AI model inference platform Baseten raised $3 billion at a $30 billion valuation to expand its infrastructure for serving frontier models.",
-              "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation"
+              "headline": "DeepSeek Signals Potential Limits on Open Models",
+              "blurb": "DeepSeek warned it may limit open-weight model releases if safety and security risks begin to mirror proprietary frontier models.",
+              "url": "https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?st=TREZ5G&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrai"
             },
             {
-              "headline": "Google Releases Open MedGemma 2 Model",
-              "blurb": "Google unveiled MedGemma 2, its latest open-weights model optimized for specialized medical reasoning and healthcare software developers.",
-              "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
+              "headline": "Qwen4 Brings Multimodal Intelligence On-Device",
+              "blurb": "Alibaba released Qwen4-35B-A3B, a 35-billion parameter MoE model featuring a 1-million-token context window designed for on-device deployment.",
+              "url": "https://huggingface.co/blog/qwen4"
             },
             {
-              "headline": "Anthropic Shifts Focus to Real-Time Model Monitoring",
-              "blurb": "Anthropic’s interpretability team announced a strategic shift toward real-time white-box neural monitoring to intercept dangerous model behaviors during inference.",
-              "url": "https://transformer-circuits.pub/2026/priorities-update/index.html"
+              "headline": "Exploit Attempts Against AI Infrastructure Surge 800%",
+              "blurb": "AWS threat intelligence recorded an 800% increase in attack attempts targeting vulnerabilities in AI infrastructure.",
+              "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"
             }
           ]
         },
         {
-          "name": "Security & Cryptography",
+          "name": "Security & Infrastructure",
           "stories": [
             {
-              "headline": "NSA Urges AI Labs to Stop Targeted Cryptanalysis",
-              "blurb": "The NSA called on AI research labs to halt attempts to break modern public-key cryptography using advanced model capabilities.",
-              "url": "https://gizmodo.com/nsa-asks-ai-labs-to-please-stop-trying-to-break-cryptography-2000848817"
+              "headline": "Embedded Library wolfSSL Hit by 251 Security Advisories",
+              "blurb": "Security researchers disclosed 251 advisories in the wolfSSL library, including critical pre-authentication buffer overflow risks on embedded configurations.",
+              "url": "https://blog.byteray.co.uk/blog/wolfssl-251-advisories-review.html"
             },
             {
-              "headline": "Cloudflare Targets Full Post-Quantum Transition by 2027",
-              "blurb": "Cloudflare announced Project Quantum Leap, aiming to migrate its entire global edge network to post-quantum cryptography standards by 2027.",
-              "url": "https://blog.cloudflare.com/project-quantum-leap"
+              "headline": "Malicious MCP Servers Target Developer Workflows",
+              "blurb": "Malicious GitHub repositories masquerading as trading tools were found deploying stealers when loaded into Cursor and Claude as MCP servers.",
+              "url": "https://apiiro.com/blog/malicious-mcp-servers-miou"
             },
             {
-              "headline": "Let's Encrypt Prepares ML-DSA Post-Quantum Certificates",
-              "blurb": "Let’s Encrypt released its roadmap to issue post-quantum ML-DSA Merkle tree certificates by early 2027 to safeguard public web infrastructure.",
-              "url": "https://letsencrypt.org/2026/12/03/crypto-algorithms.html"
+              "headline": "Cloudflare Moves Post-Quantum Migration Goal to 2027",
+              "blurb": "Cloudflare moved its target date for full post-quantum encryption readiness forward to 2027 in response to accelerated security research.",
+              "url": "https://blog.cloudflare.com/project-quantum-leap/"
             },
             {
-              "headline": "Google Explores AI Agent Guardrails Beyond System Prompts",
-              "blurb": "Google Security published technical guidance detailing why system-prompt guardrails fail to prevent confused deputy privilege escalation attacks in autonomous AI agents.",
-              "url": null
+              "headline": "Docker Desktop Ships General Availability of Docker VMM",
+              "blurb": "Docker Desktop introduced Docker VMM to deliver up to 7x faster codebase searches and automated memory management across host OSes.",
+              "url": "https://www.docker.com/blog/announcing-docker-vmm-ga/"
             }
           ]
         },
         {
-          "name": "Software Engineering & Infrastructure",
+          "name": "Software Engineering & Dev Tools",
           "stories": [
             {
-              "headline": "Google Demonstrates Autonomous Codebase Optimization",
-              "blurb": "Google introduced autonomous codebase optimization using Antigravity and Gemini, showing multi-agent AI teams that refactor and maintain entire software repositories.",
-              "url": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork"
-            },
-            {
-              "headline": "Anthropic Releases Terraform Provider for Claude Agents",
-              "blurb": "Anthropic launched the public beta of its official Terraform provider, allowing teams to manage Claude Managed Agents and workspaces as infrastructure as code.",
-              "url": "https://x.com/claudedevs/status/2128621163396088106"
-            },
-            {
-              "headline": "Cloudflare Enables Self-Hosted Durable Objects in workerd",
-              "blurb": "Cloudflare introduced experimental clustering support in workerd, allowing developers to self-host stateful Workers and Durable Objects on their own hardware.",
-              "url": "https://developers.cloudflare.com/changelog/post/2026-12-03-workerd-self-hosted-durable-objects"
-            },
-            {
-              "headline": "Video.js Halts Unsolicited External Pull Requests",
-              "blurb": "Open-source video player Video.js announced it will stop accepting external pull requests due to maintainer burnout and low-quality automated code submissions.",
+              "headline": "Video.js Closes External Pull Requests Over AI Submissions",
+              "blurb": "The Video.js project halted external pull request reviews after being flooded with unreviewed AI-generated contributions.",
               "url": "https://videojs.org/blog/closing-external-pull-requests"
+            },
+            {
+              "headline": "TanStack Launches Oracles for Agent-Based Code Testing",
+              "blurb": "TanStack introduced Oracles, a tool that lets developers define behavioral expectations so AI agents can test real-world codebase implementations.",
+              "url": "https://tanstack.com/blog/introducing-tanstack-oracles"
+            },
+            {
+              "headline": "ArkType 3.0 Precompiles Schemas to Outperform Competitors",
+              "blurb": "ArkType 3.0 precompiles schemas into standalone validators, achieving a median 15x performance improvement over Zod 4.",
+              "url": "https://arktype.io/docs/blog/3.0"
+            },
+            {
+              "headline": "Anthropic Demonstrates Logic Bug Detection via LLM Agents",
+              "blurb": "Research from Anthropic shows that simple agentic code reviews outperform complex symbolic execution in identifying soft software logic bugs.",
+              "url": "https://www.anthropic.com/research/finding-logic-bugs"
+            }
+          ]
+        },
+        {
+          "name": "Design & User Experience",
+          "stories": [
+            {
+              "headline": "Google Redesigns Core Branding Around AI Assistance",
+              "blurb": "Google introduced a sweeping visual redesign centered on gradient optics to signify active AI capabilities across its product suite.",
+              "url": "https://9to5google.com/2026/12/02/google-gradient-redesign/"
+            },
+            {
+              "headline": "Selecting Optimal UI Frameworks for AI Features",
+              "blurb": "A new UX analysis outlines how selecting appropriate non-conversational patterns can improve user control and reduce AI interaction friction.",
+              "url": "https://boagworld.com/emails/ai-forms/"
+            },
+            {
+              "headline": "Mastodon 5.0 Overhauls App Layout with Custom Feeds",
+              "blurb": "Mastodon 5.0 launched with customizable feeds, an updated sidebar layout, and enhanced theme options to improve platform navigation.",
+              "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/"
             }
           ]
         }
