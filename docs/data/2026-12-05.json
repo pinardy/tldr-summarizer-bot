@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-05",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Frontier Models",
+          "stories": [
+            {
+              "headline": "OpenAI Focuses Strategy on IPO and $50B Revenue Target",
+              "blurb": "OpenAI has made revenue its central operational goal as its annualized revenue reaches approximately $50 billion ahead of a planned public listing.",
+              "url": "https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo"
+            },
+            {
+              "headline": "Google Releases Gemini 4 Live and Gemini 4 Live Translate",
+              "blurb": "Google expanded its model offerings with Gemini 4 Live to support real-time audio interpretation and low-latency interaction across devices.",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate"
+            },
+            {
+              "headline": "Anthropic Outlines Framework for Frontier Capability Pacing",
+              "blurb": "Anthropic released new methodology for measuring advanced AI capabilities to establish safety checkpoints before deploying frontier models.",
+              "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+            },
+            {
+              "headline": "Real-World AI Debugging Benchmark Exposes Shared Weakness Across Models",
+              "blurb": "A comprehensive test of nine frontier AI models showed Gemini 4 Neon leading in automated debugging performance while revealing that every tested model failed on the exact same logic trap.",
+              "url": "https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap"
+            }
+          ]
+        },
+        {
+          "name": "Security & Cryptography",
+          "stories": [
+            {
+              "headline": "NSA Issues Urgent Guidance for Quantum-Safe Cryptographic Migration",
+              "blurb": "The NSA advised organizations to immediately transition to post-quantum algorithms to prevent future decryption risks against current public-key infrastructure.",
+              "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know"
+            },
+            {
+              "headline": "Cloudflare Launches Project Quantum Leap for 2027 Target",
+              "blurb": "Cloudflare announced plans to ensure its entire edge infrastructure is completely post-quantum compliant by 2027.",
+              "url": "https://blog.cloudflare.com/project-quantum-leap"
+            },
+            {
+              "headline": "Chrome to Deprecate ECDSA P-256 Root Certificates by 2027",
+              "blurb": "Google Chrome will cease trusting ECDSA P-256 certificate authority keys in early 2027 to enforce stronger security posture standards across the web.",
+              "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome"
+            },
+            {
+              "headline": "Ed25519 Bug Allowed Undated Sigstore Certificates",
+              "blurb": "Security researchers uncovered a small-order scalar flaw in Ed25519 verification that allowed Sigstore code-signing certificates to effectively avoid expiration limits.",
+              "url": "https://www.chainguard.dev/unchained/no-not-rsa-2048-the-small-order-ed25519-bug-that-made-sigstore-certificates-last-forever"
+            },
+            {
+              "headline": "F5 to Acquire Enterprise AI Guardrail Startup Zenity for $700M",
+              "blurb": "F5 entered a definitive agreement to purchase Zenity to integrate low-code governance and runtime agent security into its product ecosystem.",
+              "url": "https://www.f5.com/zenity"
+            }
+          ]
+        },
+        {
+          "name": "Hardware & Infrastructure",
+          "stories": [
+            {
+              "headline": "TSMC Pledges Additional $100B to Arizona Manufacturing Campus",
+              "blurb": "TSMC committed an additional $100 billion to expand its Arizona semiconductor fabrication facility to keep pace with global demand for AI accelerators.",
+              "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips"
+            },
+            {
+              "headline": "Nvidia Delays Quarterly Earnings Filing Amid Executive Audit",
+              "blurb": "Nvidia postponed its Form 10-Q filing while conducting an internal audit regarding sales leadership and financial disclosures.",
+              "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+            },
+            {
+              "headline": "Inference Startup Baseten Raises $3B at $30B Valuation",
+              "blurb": "Model deployment platform Baseten secured $3 billion in new capital to meet accelerating enterprise demand for dedicated AI inference infrastructure.",
+              "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation"
+            }
+          ]
+        },
+        {
+          "name": "Software Engineering & Architecture",
+          "stories": [
+            {
+              "headline": "GGUFC Compiles LLMs Directly to C to Boot Without an OS",
+              "blurb": "A new experimental toolchain compiles GGUF-formatted models directly into C source code, allowing language models to run on bare-metal hardware without an underlying operating system.",
+              "url": "https://www.fratepietro.com/2026/ggufc-compile-llm-to-c-boot-without-os"
+            },
+            {
+              "headline": "Architectural Deep Dive: Model Context Protocol vs Direct APIs",
+              "blurb": "A developer breakdown analyzes performance, overhead, and maintenance trade-offs between implementing Model Context Protocol and using direct REST API integrations for AI tools.",
+              "url": "https://flaviocopes.com/mcp-vs-direct-api"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
