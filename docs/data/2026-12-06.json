@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-06",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Frontier Models",
+          "stories": [
+            {
+              "headline": "OpenAI Solves Poincaré Conjecture with AI",
+              "blurb": "OpenAI announced that an AI system successfully proved the Poincaré conjecture, marking a major milestone in automated reasoning and pure mathematics.",
+              "url": "https://www.nature.com/articles/d41586-026-03994-0"
+            },
+            {
+              "headline": "OpenAI Annualized Revenue Hits $50 Billion",
+              "blurb": "OpenAI's annualized revenue has reportedly reached $50 billion as demand for enterprise AI deployment accelerates rapidly.",
+              "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b"
+            },
+            {
+              "headline": "Anthropic Framework Evaluates Frontier AI Capabilities",
+              "blurb": "Anthropic published new research on measuring model capabilities to establish safety thresholds and pace frontier AI development.",
+              "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+            },
+            {
+              "headline": "DeepMind Open-Sources Lean 4 Formalizations for AI Papers",
+              "blurb": "Google DeepMind released a repository of AI-generated Lean 4 mathematical formalizations to aid automated proof verification research.",
+              "url": "http://github.com/google-deepmind/formal-papers"
+            },
+            {
+              "headline": "DeepSeek Considers Restricting Open-Weight Releases",
+              "blurb": "AI research lab DeepSeek is evaluating limits on future open-weight model releases due to growing safety and geopolitical concerns.",
+              "url": "https://www.bankinfosecurity.com/deepseek-weighs-limits-on-open-weight-ai-releases-a-33617"
+            }
+          ]
+        },
+        {
+          "name": "Hardware & Infrastructure",
+          "stories": [
+            {
+              "headline": "TSMC Pledges Additional $100 Billion for Arizona Fabs",
+              "blurb": "TSMC expanded its Arizona factory investment by $100 billion to meet soaring global demand for advanced AI chips.",
+              "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips"
+            },
+            {
+              "headline": "Nvidia Delays Financial Filings Amid Executive Investigation",
+              "blurb": "Nvidia delayed its quarterly 10-Q filing while auditing internal controls and investigating its former sales executive's relationship with a customer.",
+              "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+            },
+            {
+              "headline": "SpaceX Commits $51.3 Billion to Data Center Hardware Lease",
+              "blurb": "SpaceX entered into a massive lease agreement worth up to $51.3 billion for compute infrastructure to power its operations.",
+              "url": "https://x.com/mark_k/status/2129130460647170053"
+            },
+            {
+              "headline": "Baseten Raises $3 Billion for AI Inference Platform",
+              "blurb": "Inference startup Baseten secured $3 billion at a $30 billion valuation to scale serverless model deployment infrastructure.",
+              "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation"
+            }
+          ]
+        },
+        {
+          "name": "Security & Software Engineering",
+          "stories": [
+            {
+              "headline": "F5 Acquires AI Security Startup Zenity for $700 Million",
+              "blurb": "F5 expanded into agentic AI security by acquiring Zenity, a platform designed to protect automated business workflows and agent actions.",
+              "url": "https://www.f5.com/zenity"
+            },
+            {
+              "headline": "Sigstore Flaw Allowed Ed25519 Certificates to Never Expire",
+              "blurb": "A small-order cryptographic bug in Sigstore's Ed25519 validation allowed expired code-signing certificates to pass validation tests indefinitely.",
+              "url": "https://www.chainguard.dev/unchained/no-not-rsa-2048-the-small-order-ed25519-bug-that-made-sigstore-certificates-last-forever"
+            },
+            {
+              "headline": "GGUFC Compiles LLMs to Run Bare-Metal Without an OS",
+              "blurb": "The GGUFC project compiles C-language LLM implementations into standalone binaries that boot directly on hardware without Linux.",
+              "url": "https://www.fratepietro.com/2026/ggufc-compile-llm-to-c-boot-without-os"
+            },
+            {
+              "headline": "OpenSSH Updates Cryptographic Defaults in OpenBSD",
+              "blurb": "OpenSSH updated its default cryptographic primitives in OpenBSD current to phase out older ciphers in favor of modern post-quantum algorithms.",
+              "url": "https://undeadly.org/cgi?action=article%3Bsid%3D20261205121940"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
