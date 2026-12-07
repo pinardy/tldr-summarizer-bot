@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-07",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Research",
+          "stories": [
+            {
+              "headline": "OpenAI Solves Poincaré Conjecture via AI",
+              "blurb": "OpenAI has demonstrated a major mathematical breakthrough by leveraging AI models to formally prove the Poincaré conjecture.",
+              "url": "https://www.nature.com/articles/d41586-026-03994-0"
+            },
+            {
+              "headline": "DeepMind Open-Sources Lean 4 Math Formalizations",
+              "blurb": "Google DeepMind published a repository of AI-generated Lean 4 formal proofs to establish standard benchmarks for automated mathematical reasoning.",
+              "url": "http://github.com/google-deepmind/formal-papers"
+            },
+            {
+              "headline": "Anthropic CEO Opposes Unilateral US AI Pause",
+              "blurb": "Dario Amodei stated that the US should not halt frontier AI development unless China commits to parallel restrictions, emphasizing national security concerns.",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-07/anthropic-ceo-says-us-shouldn-t-pause-ai-unless-china-joins"
+            },
+            {
+              "headline": "Amazon Unveils FAR-1 Robotics Omni Model",
+              "blurb": "Amazon introduced a robotics-native AI model engineered specifically for physical manipulation and embodied intelligence in real-world environments.",
+              "url": "https://far.amazon/blog/far-1-base"
+            }
+          ]
+        },
+        {
+          "name": "Security & Cryptography",
+          "stories": [
+            {
+              "headline": "Anthropic and OpenAI Issue Joint Statement on Cryptography",
+              "blurb": "Top AI labs published a joint warning that rapid progress in artificial intelligence and algorithms poses an accelerating threat to standard cryptographic infrastructure.",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            },
+            {
+              "headline": "LG Energy Solution Production Halted by Global Cyberattack",
+              "blurb": "Major battery manufacturer LG Energy Solution suspended operations across multiple international manufacturing plants following a severe security breach.",
+              "url": "https://www.reuters.com/world/asia-pacific/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack-2026-12-07"
+            },
+            {
+              "headline": "Ethereum Foundation Warns Against BN254 Curve",
+              "blurb": "Developers are urged to transition away from the BN254 elliptic curve due to emerging cryptanalytic vulnerabilities affecting zero-knowledge proof systems.",
+              "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning"
+            }
+          ]
+        },
+        {
+          "name": "Software Engineering & Design",
+          "stories": [
+            {
+              "headline": "Identifying and Fixing AI-Generated \"UI Slop\"",
+              "blurb": "A comprehensive developer guide outlines recurring visual and architectural anti-patterns in AI-generated frontends and provides tactics for cleaning them up.",
+              "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+            },
+            {
+              "headline": "Requiring Verifiable Proofs from Coding Agents",
+              "blurb": "Engineering teams are implementing strict evaluation harnesses that require autonomous coding agents to supply automated tests and formal verification before merging.",
+              "url": "https://theaiengineer.substack.com/p/make-coding-agents-prove-their-work"
+            },
+            {
+              "headline": "TLA+ Sees Surging Adoption in Distributed Systems",
+              "blurb": "Software engineers are increasingly turning to TLA+ to formally specify and verify complex concurrent logic before writing production code.",
+              "url": "https://muratbuffalo.blogspot.com/2026/12/tlas-sudden-rise-to-stardom.html"
+            }
+          ]
+        },
+        {
+          "name": "Hardware & Industry",
+          "stories": [
+            {
+              "headline": "Nvidia Delays Earnings Filing Amid Internal Probe",
+              "blurb": "Nvidia postponed its quarterly 10-Q filing while investigating an executive's relationship with a customer, raising governance concerns among investors.",
+              "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+            },
+            {
+              "headline": "SpaceX Scales Colossus 2 Supercomputer to 2.5 Gigawatts",
+              "blurb": "SpaceX is rapidly expanding its compute infrastructure to secure massive power capacity for next-generation AI workloads.",
+              "url": "https://x.com/sawyermerritt/status/2129612890101432807"
+            },
+            {
+              "headline": "OpenAI Shifts Focus to Revenue Targets Ahead of IPO",
+              "blurb": "OpenAI management instructed staff to prioritize revenue generation as the company's primary target as it prepares for an initial public offering.",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
