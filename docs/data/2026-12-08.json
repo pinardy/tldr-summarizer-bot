@@ -1,0 +1,1264 @@
+{
+  "date": "2026-12-08",
+  "mode": "per-newsletter",
+  "categories": [
+    "tech",
+    "ai",
+    "it",
+    "dev",
+    "infosec",
+    "devops",
+    "design",
+    "data"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Tech — 2026-12-08",
+      "tagline": "Get the free daily email with summaries of the most interesting stories in startups, tech, and programming.",
+      "sections": [
+        {
+          "name": "",
+          "stories": [
+            {
+              "headline": "Where AI Policy Meets Runtime: Authorizing Each Agent Action",
+              "blurb": "Sponsor tldr.tech/blog Nearly every company has an AI data-access policy, but only half check agent access against it in real time. Delinea explains how runtime authorization decides each agent action before it runs. Read more here →",
+              "url": "https://tldr.tech/blog/ai-policy-runtime-authorization"
+            }
+          ]
+        },
+        {
+          "name": "Where AI Policy Meets Runtime: Authorizing Each Agent Action",
+          "stories": [
+            {
+              "headline": "Tesla, SpaceX call off merger over disagreements on valuation",
+              "blurb": "techcrunch.com 3 min read",
+              "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation"
+            }
+          ]
+        },
+        {
+          "name": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "stories": [
+            {
+              "headline": "AI circular financing, mapped: is there an AI bubble?",
+              "blurb": "ai-circular-economy.com 14 min read",
+              "url": "https://ai-circular-economy.com"
+            }
+          ]
+        },
+        {
+          "name": "AI circular financing, mapped: is there an AI bubble?",
+          "stories": [
+            {
+              "headline": "Blue Origin raises $10B at $140B valuation",
+              "blurb": "x.com 1 min read",
+              "url": "https://x.com/blueorigin/status/2129961871922917813"
+            }
+          ]
+        },
+        {
+          "name": "Blue Origin raises $10B at $140B valuation",
+          "stories": [
+            {
+              "headline": "Pretraining Beam 2 — Reflection",
+              "blurb": "reflection.ai 16 min read",
+              "url": "https://reflection.ai/blog/pretraining-beam2"
+            }
+          ]
+        },
+        {
+          "name": "Pretraining Beam 2 — Reflection",
+          "stories": [
+            {
+              "headline": "Meet Muse: Your Personal AI Agent, Now in the EU",
+              "blurb": "about.fb.com 5 min read",
+              "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu"
+            }
+          ]
+        },
+        {
+          "name": "Meet Muse: Your Personal AI Agent, Now in the EU",
+          "stories": [
+            {
+              "headline": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+              "blurb": "blog.github.com 9 min read",
+              "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+            }
+          ]
+        },
+        {
+          "name": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "stories": [
+            {
+              "headline": "The New York Times Company to Acquire Letterboxd | The New York Times Company",
+              "blurb": "nytco.com 4 min read",
+              "url": "https://www.nytco.com/press/letterboxd"
+            }
+          ]
+        },
+        {
+          "name": "The New York Times Company to Acquire Letterboxd | The New York Times Company",
+          "stories": [
+            {
+              "headline": "LightGBM refused AI contributions so we forked it and made it 27x faster",
+              "blurb": "news.ycombinator.com 11 min read",
+              "url": "https://news.ycombinator.com/item?id=50803180"
+            }
+          ]
+        },
+        {
+          "name": "LightGBM refused AI contributions so we forked it and made it 27x faster",
+          "stories": [
+            {
+              "headline": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+              "blurb": "anthropic.com 1 min read",
+              "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+            }
+          ]
+        },
+        {
+          "name": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "stories": [
+            {
+              "headline": "Two Paragraphs Is All It Takes to Steal a Watermark's Secret Key from 🤗 Transformers | ~/werew",
+              "blurb": "ret2libc.com 13 min read",
+              "url": "https://www.ret2libc.com/posts/SynthID-Text-Key-Recovery"
+            }
+          ]
+        },
+        {
+          "name": "Two Paragraphs Is All It Takes to Steal a Watermark's Secret Key from 🤗 Transformers | ~/werew",
+          "stories": [
+            {
+              "headline": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+              "blurb": "cnbc.com 2 min read",
+              "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
+            }
+          ]
+        },
+        {
+          "name": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+          "stories": [
+            {
+              "headline": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week - CBS News",
+              "blurb": "cbsnews.com 7 min read",
+              "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang?ftag=CNM-00-10aab7e&linkId=1051683647"
+            }
+          ]
+        },
+        {
+          "name": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the U.S. until last week - CBS News",
+          "stories": [
+            {
+              "headline": "CoreWeave Announces the Pricing of a $3.0 Billion Equity Offering",
+              "blurb": "coreweave.com 4 min read",
+              "url": "https://www.coreweave.com/news/coreweave-advances-financing-strategy-to-fund-existing-backlog-through-2027"
+            }
+          ]
+        },
+        {
+          "name": "CoreWeave Announces the Pricing of a $3.0 Billion Equity Offering",
+          "stories": [
+            {
+              "headline": "CohereLabs/cohere-transcribe-2.0: Open-weight speech recognition models with word-level timestamps",
+              "blurb": "huggingface.co 12 min read",
+              "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0"
+            }
+          ]
+        },
+        {
+          "name": "CohereLabs/cohere-transcribe-2.0: Open-weight speech recognition models with word-level timestamps",
+          "stories": [
+            {
+              "headline": "Verizon snaps up Fidium for $6.5bn in fiber push, also secures $1.5bn deal to buy Array's C-Band spectrum",
+              "blurb": "datacenterdynamics.com 2 min read",
+              "url": "https://www.datacenterdynamics.com/en/news/verizon-snaps-up-fidium-for-65bn-in-fiber-push-also-secures-15bn-deal-to-buy-arrays-c-band-spectrum"
+            }
+          ]
+        },
+        {
+          "name": "Verizon snaps up Fidium for $6.5bn in fiber push, also secures $1.5bn deal to buy Array's C-Band spectrum",
+          "stories": [
+            {
+              "headline": "Anthropic Claude AI identifies theoretical lattice-crypto attack",
+              "blurb": "allen.hutchison.org 15 min read",
+              "url": "https://allen.hutchison.org/2026/12/05/math-goes-first"
+            }
+          ]
+        },
+        {
+          "name": "Anthropic Claude AI identifies theoretical lattice-crypto attack",
+          "stories": [
+            {
+              "headline": "How Anthropic's engineers turn ideas into AI agents | Claude by Anthropic",
+              "blurb": "claude.com 20 min read",
+              "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+            }
+          ]
+        },
+        {
+          "name": "How Anthropic's engineers turn ideas into AI agents | Claude by Anthropic",
+          "stories": [
+            {
+              "headline": "AI employee startup Viktor bags $100M in fresh funding",
+              "blurb": "siliconangle.com 3 min read",
+              "url": "https://siliconangle.com/2026/12/07/ai-employee-startup-viktor-bags-100m-in-fresh-funding"
+            }
+          ]
+        },
+        {
+          "name": "AI employee startup Viktor bags $100M in fresh funding",
+          "stories": [
+            {
+              "headline": "How Google engineers build production AI agent loops",
+              "blurb": "x.com 6 min read",
+              "url": "https://x.com/googlecloudtech/status/2129999268446400616"
+            }
+          ]
+        },
+        {
+          "name": "How Google engineers build production AI agent loops",
+          "stories": [
+            {
+              "headline": "Introducing Devin Red Teaming: Attack Yourself First",
+              "blurb": "devin.ai 4 min read",
+              "url": "https://devin.ai/blog/red-teaming"
+            }
+          ]
+        },
+        {
+          "name": "Introducing Devin Red Teaming: Attack Yourself First",
+          "stories": [
+            {
+              "headline": "Announcing our Series B to enable every enterprise to build frontier-level AI from its own data",
+              "blurb": "datologyai.com 6 min read",
+              "url": "https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data"
+            }
+          ]
+        },
+        {
+          "name": "Announcing our Series B to enable every enterprise to build frontier-level AI from its own data",
+          "stories": [
+            {
+              "headline": "Wiring Global GPU Compute Into One Fabric",
+              "blurb": "primeintellect.ai 10 min read",
+              "url": "https://www.primeintellect.ai/blog/prime-edge"
+            }
+          ]
+        },
+        {
+          "name": "Wiring Global GPU Compute Into One Fabric",
+          "stories": [
+            {
+              "headline": "Nvidia, Microsoft and OpenAI launch Interoperable Context consortium",
+              "blurb": "interoperable-context.org 2 min read",
+              "url": "https://interoperable-context.org/letter"
+            }
+          ]
+        },
+        {
+          "name": "Nvidia, Microsoft and OpenAI launch Interoperable Context consortium",
+          "stories": [
+            {
+              "headline": "AI Versus Hackers in Sustained Offensive Cyber Engagements",
+              "blurb": "arxiv.org 69 min read",
+              "url": "https://arxiv.org/abs/2612.08464"
+            }
+          ]
+        },
+        {
+          "name": "AI Versus Hackers in Sustained Offensive Cyber Engagements",
+          "stories": [
+            {
+              "headline": "Semantic Caching for LLMs: How It Works and When It Serves the Wrong Answer",
+              "blurb": "openrouter.ai 12 min read",
+              "url": "https://openrouter.ai/blog/tutorials/semantic-caching"
+            }
+          ]
+        },
+        {
+          "name": "Semantic Caching for LLMs: How It Works and When It Serves the Wrong Answer",
+          "stories": [
+            {
+              "headline": "Nvidia shares fall further as Huang's affair delays financial filing",
+              "blurb": "bbc.co.uk 2 min read",
+              "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+            }
+          ]
+        },
+        {
+          "name": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "stories": [
+            {
+              "headline": "Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories",
+              "blurb": "safedep.io 12 min read",
+              "url": "https://safedep.io/blog/hashicorp-ci-bot-secret-theft"
+            }
+          ]
+        },
+        {
+          "name": "Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories",
+          "stories": [
+            {
+              "headline": "MiniMax-AI/MFlashKV: Accelerator kernels for NVMe SSD read and write",
+              "blurb": "github.com 5 min read",
+              "url": "https://github.com/MiniMax-AI/MFlashKV"
+            }
+          ]
+        },
+        {
+          "name": "MiniMax-AI/MFlashKV: Accelerator kernels for NVMe SSD read and write",
+          "stories": [
+            {
+              "headline": "Satya Nadella says frontier models can handle knowledge work",
+              "blurb": "snscratchpad.com 7 min read",
+              "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence"
+            }
+          ]
+        },
+        {
+          "name": "Satya Nadella says frontier models can handle knowledge work",
+          "stories": [
+            {
+              "headline": "A security warning about the BN254 curve",
+              "blurb": "blog.ethereum.org 1 min read",
+              "url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning"
+            }
+          ]
+        },
+        {
+          "name": "A security warning about the BN254 curve",
+          "stories": [
+            {
+              "headline": "Valar says it runs your prompts on its own infrastructure. We traced them to nine companies it never disclosed, and to Singapore. | InferTrail",
+              "blurb": "infertrail.com 15 min read",
+              "url": "https://infertrail.com/blog/where-valar-sends-your-prompts"
+            }
+          ]
+        },
+        {
+          "name": "Valar says it runs your prompts on its own infrastructure. We traced them to nine companies it never disclosed, and to Singapore. | InferTrail",
+          "stories": [
+            {
+              "headline": "inclusionAI releases Ling 3.2 Flash model",
+              "blurb": "openlm.ai 3 min read",
+              "url": "https://openlm.ai/ling-3.2"
+            }
+          ]
+        },
+        {
+          "name": "inclusionAI releases Ling 3.2 Flash model",
+          "stories": [
+            {
+              "headline": "Introducing Span-03: The First Model with Real-Time Vision and Unlimited Memory | Respan",
+              "blurb": "respan.ai 1 min read",
+              "url": "https://www.respan.ai/blog/introducing-span-3"
+            }
+          ]
+        },
+        {
+          "name": "Introducing Span-03: The First Model with Real-Time Vision and Unlimited Memory | Respan",
+          "stories": [
+            {
+              "headline": "Year-old AI lab Flapping Airplanes raises $1B at a $6B valuation",
+              "blurb": "news.ycombinator.com 2 min read",
+              "url": "https://news.ycombinator.com/item?id=50799566"
+            }
+          ]
+        },
+        {
+          "name": "Year-old AI lab Flapping Airplanes raises $1B at a $6B valuation",
+          "stories": [
+            {
+              "headline": "How Prices Change with User Sophistication in AI",
+              "blurb": "tomtunguz.com 4 min read",
+              "url": "https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai"
+            }
+          ]
+        },
+        {
+          "name": "How Prices Change with User Sophistication in AI",
+          "stories": [
+            {
+              "headline": "pgarba/kraftwerk: MLIR-based code lifter and deobfuscator",
+              "blurb": "github.com 10 min read",
+              "url": "https://github.com/pgarba/kraftwerk"
+            }
+          ]
+        },
+        {
+          "name": "pgarba/kraftwerk: MLIR-based code lifter and deobfuscator",
+          "stories": [
+            {
+              "headline": "Formally Verified ZDR AI Inference",
+              "blurb": "ddkang.substack.com 12 min read",
+              "url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference"
+            }
+          ]
+        },
+        {
+          "name": "Formally Verified ZDR AI Inference",
+          "stories": [
+            {
+              "headline": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+              "blurb": "vllm.ai 21 min read",
+              "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu"
+            }
+          ]
+        },
+        {
+          "name": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+          "stories": [
+            {
+              "headline": "Author publishes LLM UI Smells guide",
+              "blurb": "gist.github.com 6 min read",
+              "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+            }
+          ]
+        },
+        {
+          "name": "Author publishes LLM UI Smells guide",
+          "stories": [
+            {
+              "headline": "Levent Alpöge claims Claude helped prove abc conjecture",
+              "blurb": "news.ycombinator.com 1 min read",
+              "url": "https://news.ycombinator.com/item?id=50802204"
+            }
+          ]
+        },
+        {
+          "name": "Levent Alpöge claims Claude helped prove abc conjecture",
+          "stories": [
+            {
+              "headline": "AI video startup Higgsfield nears a $15bn valuation, Bloomberg reports",
+              "blurb": "thenextweb.com 1 min read",
+              "url": "https://thenextweb.com/news/higgsfield-15bn-valuation-series-b-extension"
+            }
+          ]
+        },
+        {
+          "name": "AI video startup Higgsfield nears a $15bn valuation, Bloomberg reports",
+          "stories": [
+            {
+              "headline": "sai2fast/zword: Reverse engineering engine for AI agents",
+              "blurb": "github.com 7 min read",
+              "url": "https://github.com/sai2fast/zword"
+            }
+          ]
+        },
+        {
+          "name": "sai2fast/zword: Reverse engineering engine for AI agents",
+          "stories": [
+            {
+              "headline": "Nine strange things Qwen4 did on one rented GPU",
+              "blurb": "siddhantkhare.com 10 min read",
+              "url": "https://siddhantkhare.com/writing/nine-strange-things-qwen4-did"
+            }
+          ]
+        },
+        {
+          "name": "Nine strange things Qwen4 did on one rented GPU",
+          "stories": [
+            {
+              "headline": "GitHub needs collective moderation primitives",
+              "blurb": "blog.yossarian.net 5 min read",
+              "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives"
+            }
+          ]
+        },
+        {
+          "name": "GitHub needs collective moderation primitives",
+          "stories": [
+            {
+              "headline": "Gemini in production: what actually drives the bill (and other things I learned the hard way)",
+              "blurb": "gonzoml.substack.com 10 min read",
+              "url": "https://gonzoml.substack.com/p/gemini-in-production-what-actually"
+            }
+          ]
+        },
+        {
+          "name": "Gemini in production: what actually drives the bill (and other things I learned the hard way)",
+          "stories": [
+            {
+              "headline": "The Case for Distributed Compute",
+              "blurb": "newsletter.equal.vc 12 min read",
+              "url": "https://newsletter.equal.vc/p/the-case-for-distributed-compute"
+            }
+          ]
+        },
+        {
+          "name": "The Case for Distributed Compute",
+          "stories": [
+            {
+              "headline": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+              "blurb": "arxiv.org 77 min read",
+              "url": "https://arxiv.org/abs/2612.07395"
+            }
+          ]
+        },
+        {
+          "name": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+          "stories": [
+            {
+              "headline": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+              "blurb": "bloomberg.com 1 min read",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-sued-by-investor-for-rehiring-huang-after-affairs"
+            }
+          ]
+        },
+        {
+          "name": "Nvidia Board Sued by Investor for Rehiring Huang After Affairs",
+          "stories": [
+            {
+              "headline": "Microsoft's AI CEO says its models lag OpenAI and Anthropic's frontier ones by design",
+              "blurb": "businessinsider.com 2 min read",
+              "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-it-lags-openai-anthropic-deliberately-2026-12"
+            }
+          ]
+        },
+        {
+          "name": "Microsoft's AI CEO says its models lag OpenAI and Anthropic's frontier ones by design",
+          "stories": [
+            {
+              "headline": "Benchmarking the benchmarks | Fidian",
+              "blurb": "fidian.ai 23 min read",
+              "url": "https://fidian.ai/blog/benchmarking-the-benchmarks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR AI — 2026-12-07",
+      "tagline": "Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻",
+      "sections": [
+        {
+          "name": "Headlines & Launches",
+          "stories": [
+            {
+              "headline": "OpenAI and Anthropic Joint Statement on Cryptography (2 minute read)",
+              "blurb": "OpenAI and Anthropic separately found weaknesses in some internet cryptography while testing unreleased models. The companies say the flaws pose no immediate public threat and don't affect NIST's post-quantum standards.",
+              "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+            },
+            {
+              "headline": "Gemini 4 Neon pushes usage to ‘all-time highs,' Sundar Pichai says (1 minute read)",
+              "blurb": "Google CEO Sundar Pichai posted on X that Gemini app usage is at all-time highs following the release of Gemini 4 Neon. Neon is relatively affordable, extremely fast, remarkably intelligent, and free of affect. Google has processed over 100 trillion cumulative tokens so far on Neon, which launched last month. Google AI Ultra subscribers, who pay $100 per month, have more than doubled.",
+              "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/"
+            }
+          ]
+        },
+        {
+          "name": "Deep Dives & Analysis",
+          "stories": [
+            {
+              "headline": "Benchmarking the benchmarks (37 minute read)",
+              "blurb": "Official benchmark verifiers inaccurately assess solutions, failing to approve nearly 30% of valid ones and inappropriately passing 21% of faulty ones. This inaccuracy skews model rankings, favoring weaker models and penalizing stronger ones, as seen in several benchmarks like Terminal-Bench and Harvey LAB. Attempts to patch these grading issues result in unresolved discrepancies and introduce new errors, highlighting the structural limits of static verification in handling complex, open-ended tasks.",
+              "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/"
+            },
+            {
+              "headline": "Inference Routing (30 minute read)",
+              "blurb": "Inference routing is about pooling compute to serve LLM inference. Systems that route requests and scale compute need to support new hardware and parallelism strategies, and have creative economics to smooth out load. We are still missing a true understanding of inference performance. This post provides an overview of the field that covers the inference performance model, local routing and KV cache systems, global routing, model routing, security, and much more.",
+              "url": "https://ss.ekzhang.com/p/inference-routing"
+            },
+            {
+              "headline": "Measuring model capabilities for pacing the frontier (17 minute read)",
+              "blurb": "Labs should consider using pretraining loss as a metric to pace AI development. Despite its benefits, loss doesn't account for reinforcement learning (RL) progress and can be manipulated, incentivizing more RL use, which might pose more risks. Combining loss with other metrics like capability indexes and enforcing transparency could create a balanced pacing strategy for AI advancements.",
+              "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+            }
+          ]
+        },
+        {
+          "name": "Engineering & Research",
+          "stories": [
+            {
+              "headline": "Google DeepMind's Formal Papers (GitHub Repo)",
+              "blurb": "Formal Papers is Google DeepMind's open collection of math and computer science papers rewritten in Lean, a language whose proofs a computer can check. AI systems wrote the Lean versions autonomously, drawing on a shared library of reusable definitions and theorems.",
+              "url": "https://github.com/google-deepmind/formal-papers"
+            },
+            {
+              "headline": "Freehand: The Bitter Lesson Comes to Agent Harnesses (12 minute read)",
+              "blurb": "Freehand is a general-purpose harness that gives models a shell, their own memory, and a meter, and lets the model decide everything else. It makes models better, cheaper, and faster at the same time. Freehand outscores the first-party harnesses of every model in tests and runs fastest on average.",
+              "url": "https://microsoft.github.io/FreeHand/"
+            },
+            {
+              "headline": "OpenAI Preprint Claims to Disprove Smooth Poincaré Conjecture (GitHub Repo)",
+              "blurb": "OpenAI posted an AI-written preprint claiming to disprove the smooth four-dimensional Poincaré conjecture. It constructs exotic four-spheres, shapes the conjecture says cannot exist. OpenAI cautions that results in its math repository that aren't formally verified could have errors.",
+              "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "OpenAI Is Restricting Independent Evaluators, Apollo Says (4 minute read)",
+              "blurb": "OpenAI has limited Apollo Research's safety evaluation to a narrow slice of one model's training, an Apollo executive says. OpenAI called that a mischaracterization, saying evaluators can access its largest reinforcement learning run to date.",
+              "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+            },
+            {
+              "headline": "Juice (Website)",
+              "blurb": "Juice is a new kind of LLM trained to behave and reason as a designer. It is trained to be an advisor for when designers need help with taste. The model is currently available as a research preview app. Users can copy code and use community designs as inspiration and references for their next idea.",
+              "url": "https://tryjuice.ai/manifesto"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Training reasoning models without annotated rationales (7 minute read)",
+              "blurb": "Commitment tuning is a Google method that trains reasoning models using only questions and their final answers.",
+              "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+            },
+            {
+              "headline": "Higgs Realtime 1.5: smarter, faster, cheaper (9 minute read)",
+              "blurb": "Higgs Realtime allows developers to build realtime voice assistants over WebSocket with streaming audio, text, turn detection, and tool calling.",
+              "url": "https://www.boson.ai/blog/higgs-realtime-1-5"
+            },
+            {
+              "headline": "Colossus 2 (1 minute read)",
+              "blurb": "Elon Musk says Colossus 2 will double its 1,246 MW of IT power within around 30 days.",
+              "url": "https://threadreaderapp.com/thread/2129507934644396418.html"
+            },
+            {
+              "headline": "Intelligence as a Resource (1 minute read)",
+              "blurb": "An engineering- and institution-centered ontology better captures how frontier AIs operate and inherently preserves far greater human agency over their governance than alternatives.",
+              "url": "https://arxiv.org/abs/2612.04545"
+            },
+            {
+              "headline": "The Case for AI Systems Engineering (8 minute read)",
+              "blurb": "AI Systems Engineering should adopt a systems thinking approach to address the constraints of AI implementation.",
+              "url": "https://latent.space/p/aisys/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR IT — 2026-12-07",
+      "tagline": "OpenAI’s $50B Revenue Plateau 💰, AWS Goes All-In on AI 🤖, The $100M Vibe Coding Shutdown 💥",
+      "sections": [
+        {
+          "name": "News & Trends",
+          "stories": [
+            {
+              "headline": "OpenAI's annualized revenue reportedly hovers at $50B (3 minute read)",
+              "blurb": "OpenAI's annualized revenue stayed flat for two months despite new flagship models, missing quarterly growth projections.",
+              "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+            },
+            {
+              "headline": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings (4 minute read)",
+              "blurb": "Google plans to stop trusting certificate authority keys using ECDSA P-256 beginning March 15, accelerating its transition toward post-quantum cryptography. The announcement follows growing concerns about recent AI-driven cryptographic research. Enterprise IT teams should begin reviewing their certificate inventories, certificate chains, and dependencies on affected certificate authorities.",
+              "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/"
+            },
+            {
+              "headline": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation (3 minute read)",
+              "blurb": "Anything is discontinuing its AI application development platform, with editing ending December 11 and hosting ending January 4. The shutdown highlights the operational risks of building business applications on emerging AI platforms. Application portability, source code ownership, and infrastructure independence deserve greater consideration when evaluating low-code and AI development tools.",
+              "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+            },
+            {
+              "headline": "AWS re:Invent 2026: AI innovations, AWS news, and launches (21 minute read)",
+              "blurb": "AWS wrapped up re:Invent with announcements spanning AI infrastructure, agent governance, cloud operations, and cost optimization. Amazon Bedrock Gateway, currently in gated preview, introduces spending limits at the user, group, and IAM role levels, while AWS Greenlight aims to enforce deterministic rules on autonomous agents. Other announcements include Amazon Ergo, an open-weights AI model, expanded backup capabilities for on-premises workloads, and new storage capabilities.",
+              "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+            }
+          ]
+        },
+        {
+          "name": "Analysis & Opinions",
+          "stories": [
+            {
+              "headline": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference (7 minute read)",
+              "blurb": "Google Cloud examines how storage architecture can significantly influence the economics of enterprise AI infrastructure. Atlassian reports nearly five times higher training throughput and 70% better GPU utilization after moving distributed training workloads from local NVMe storage to Managed Lustre. The case study demonstrates why addressing storage and network bottlenecks can sometimes deliver greater value than purchasing additional compute capacity.",
+              "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre"
+            },
+            {
+              "headline": "OpenAI Wants Accenture's Budget. Here's What Smart PMs Do Next (19 minute read)",
+              "blurb": "AI labs like OpenAI and Anthropic are disrupting traditional IT services by shifting the delivery model from human labor hours to automated outcomes and token-based costs. While major IT firms are seeing record bookings for digital transformation, they face a double-the-work problem as old hourly revenue contracts shrink. Consequently, product managers and engineers should focus on outcomes, manage token costs, and move closer to direct client deployments.",
+              "url": "https://shailesh-sharma.medium.com/openai-wants-accentures-budget-here-s-what-smart-pms-do-next-d745fb2192fd"
+            },
+            {
+              "headline": "Agentic coding outruns the processes meant to govern it (4 minute read)",
+              "blurb": "AI coding agents are generating software faster than traditional enterprise review, testing, and release processes can accommodate. Coder argues that governance should reside within the underlying execution infrastructure rather than depend exclusively on AI models and their safeguards. The discussion explores how authentication, authorization, isolated environments, and automated controls can help enterprises scale agentic development without sacrificing oversight.",
+              "url": "https://siliconangle.com/2026/12/04/agentic-coding-outruns-processes-meant-govern-it-awsreinvent/"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Partnerships",
+          "stories": [
+            {
+              "headline": "Autonomous Codebase Optimization with Antigravity & Gemini (15 minute read)",
+              "blurb": "Google researchers have introduced an autonomous codebase optimization workflow within Google Antigravity using Gemini and the teamwork feature. The system achieves significant speedups on DeepSeek-V4 TPU kernels, cluster scheduler tasks, and CPU data-prefetcher benchmarks by co-discovering targets and fast evaluation yardsticks, using a two-loop search with continuous fidelity testing, and employing bottom-up agent orchestration.",
+              "url": "https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork/"
+            },
+            {
+              "headline": "AWS Expands Amazon Quick With AI-Native Apps, Industry Tools That Hold Partner Opportunities (5 minute read)",
+              "blurb": "AWS is expanding Amazon Quick into a broader workplace productivity platform with AI-native documents, spreadsheets, and presentations. Quick Docs has begun rolling out, while Quick Sheets and Quick Slides are expected to enter preview in January. AWS is also partnering with HP to bring Quick to select AI PCs, positioning itself more directly against established enterprise productivity platforms.",
+              "url": "https://www.crn.com/news/ai/2026/aws-expands-amazon-quick-with-ai-native-productivity-apps-new-partner-opportunities"
+            },
+            {
+              "headline": "The 10 Hottest Networking Startups Of 2026 (6 minute read)",
+              "blurb": "CRN highlights ten emerging networking companies addressing AI infrastructure, optical interconnects, private 5G, and network automation. The list includes Aria Networks, Highway 9 Networks, NetBox Labs, Nexthop, and Upscale AI. The growing investment in networking startups reflects the increasingly important role of connectivity and data movement in enterprise infrastructure performance.",
+              "url": "https://www.crn.com/news/networking/2026/the-10-hottest-networking-startups-of-2026"
+            },
+            {
+              "headline": "AWS launches European Sovereign Cloud (24 minute read)",
+              "blurb": "AWS has launched the AWS European Sovereign Cloud, a fully isolated infrastructure located and operated entirely within the EU. It can keep running indefinitely even if communications with the rest of the world go down. The service is designed to provide enhanced data residency, operational autonomy, and European governance for highly regulated industries and the public sector.",
+              "url": "https://www.infoworld.com/article/4256672/evaluating-sovereign-cloud-a-complete-overview.html"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "What's new in Windows 365: November 2026 recap (11 minute read)",
+              "blurb": "Microsoft's latest Windows 365 roundup covers improvements to cloud streaming, endpoint protection, provisioning, monitoring, and license utilization. Application protection policies for unmanaged Windows devices are now in public preview, alongside AI-assisted Cloud PC troubleshooting within Intune. Microsoft is also expanding capabilities for AI agents to interact with legacy enterprise applications through governed Cloud PCs.",
+              "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/what%E2%80%99s-new-in-windows-365-november-2026-recap/4558779"
+            },
+            {
+              "headline": "How Much Energy and Water Does One AI Prompt Actually Use? (18 minute read)",
+              "blurb": "Published estimates of the energy and water resource costs of AI prompts vary wildly due to the differences in methodology, such as whether off-site electricity generation is included in water calculations. It is estimated that a standard prompt consumes roughly 0.24 to 0.42 Wh of electricity and 1.2 to 2.0 mL of water on the average US grid, with electricity generation accounting for the vast majority of water consumption. Token length, context size, and extensive reasoning chains can dramatically increase active GPU energy consumption per query.",
+              "url": "https://www.artificialintelligencemadesimple.com/p/how-much-energy-and-water-does-one"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips (2 minute read)",
+              "blurb": "TSMC is committing an additional $100 billion to its Arizona manufacturing expansion amid growing semiconductor demand.",
+              "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+            },
+            {
+              "headline": "Use file upload questions in Google Forms stored in shared drives (2 minute read)",
+              "blurb": "Google Forms now supports file uploads directly into shared drives, eliminating individual file ownership dependencies for organizational intake workflows.",
+              "url": "https://workspaceupdates.googleblog.com/2026/12/use-file-upload-questions-in-google-forms-stored-in-shared-drives.html"
+            },
+            {
+              "headline": "AI automation for legacy systems and existing workflows (4 minute read)",
+              "blurb": "Effective AI integration requires strong data hygiene, governance, and human oversight in the action layer rather than simply automating broken processes.",
+              "url": "https://www.techtarget.com/news/ai-automation-for-legacy-systems-and-existing-workflows/876316/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR Web Dev — 2026-12-07",
+      "tagline": "Frameworks need agent skills 🧰, How React Fiber works ⚛️, UI slop gets a name 🎨",
+      "sections": [
+        {
+          "name": "Articles & Tutorials",
+          "stories": [
+            {
+              "headline": "Event Timing saw a 208 ms click. WebMCP left zero entries (9 minute read)",
+              "blurb": "Chrome's experimental WebMCP lets a page register tools that agents can call directly, but across 110 local trials on Chrome 158 those calls produced zero Event Timing entries, even when they created long frames of about 200 ms. A real click that landed during 260 ms of tool work still showed a 248 ms INP, yet the slowest script was only named TimerHandler:setTimeout, with no link back to the tool that scheduled it. The author asks browsers to expose that link so real user monitoring can tell agent work from human clicks.",
+              "url": "https://calendar.perfplanet.com/2026/event-timing-208-ms-click-webmcp"
+            },
+            {
+              "headline": "How React Fiber Works (5 minute read)",
+              "blurb": "Each React update moves through trigger, render, and commit phases: render builds a work-in-progress fiber tree depth-first, and commit applies the result to the DOM synchronously. Fiber's key addition is interruptible rendering, so React can pause, resume, or discard a render when higher-priority work arrives. The post also explains how lanes and a base queue replay skipped updates so the final state still follows the order they were dispatched.",
+              "url": "https://www.bengubler.com/posts/2026-12-05-react-fiber-architecture"
+            },
+            {
+              "headline": "How to build a Claude Code harness with hooks and tests (24 minute read)",
+              "blurb": "In long, multi-session coding tasks, Claude Code can lose track of requirements, claim success without running tests, or hand off poorly, as with a localization migration that leaves hardcoded strings behind. The article lays out a seven-layer setup: a saved plan, project rules, formatting and edit-guard hooks, a milestone check table, a stop hook that feeds failures back, a verifier subagent, and human acceptance. In the author's unverified single comparison against plan mode, the harness left no untranslated routes but took about 6.5 hours versus 4 and roughly 9 million tokens versus 5 million, so it suits repetitive, cross-file changes more than small tasks.",
+              "url": "https://blog.logrocket.com/build-claude-code-harness-hooks-and-tests/"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Advice",
+          "stories": [
+            {
+              "headline": "Every framework should ship agent skills (10 minute read)",
+              "blurb": "Flavio Copes says coding agents still write outdated Astro 4 and 5 habits in Astro 7 apps, because a docs website does not stop them. Laravel Go and Laravel Rust ship agent skills and version-matched docs in every new app, and in his test, the agent with the skills read the bundled docs through a helper script while the one without them ignored all 69 guides and grepped raw source instead. He argues bundled docs only help when a skill points at them, and wants Astro to ship skills next.",
+              "url": "https://flaviocopes.com/framework-agent-skills"
+            },
+            {
+              "headline": "Design systems as infrastructure (3 minute read)",
+              "blurb": "Coding agents fill anything a design system leaves vague with whatever is in their training data, which causes experience drift for users. The author argues design systems now have to act as infrastructure: make implicit decisions explicit and searchable, expose them through CLI or MCP tools, and score output with linters and verification skills before a human reviews it.",
+              "url": "https://writing.mariusz.cc/design-systems-as-infrastructure"
+            },
+            {
+              "headline": "LLM UI Smells and How to Avoid Them (6 minute read)",
+              "blurb": "This guide argues that LLM-built interfaces drift toward the statistical average of tutorial-era design, adding purple gradients, glassmorphism, pulsing badges, and monospace eyebrows that serve no purpose. It catalogs eight smells, including context leaking into copy, fake telemetry, nested cards, and emoji decoration, and ends with a quick checklist. Its test for any flourish is whether it communicates state or guides attention. If not, cut it.",
+              "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "Announcing joins and aggregations in TablesDB (12 minute read)",
+              "blurb": "Appwrite's TablesDB now supports joins and server-side aggregations. Query.join() and its left, right, full outer, and cross variants read rows from up to 8 more tables in one request, while count, sum, avg, min, max, groupBy, and having are computed in the database. Every SDK also gets a query builder, and all of these follow the permissions you already set.",
+              "url": "https://appwrite.io/blog/post/announcing-tablesdb-joins-and-aggregations"
+            },
+            {
+              "headline": "Ember 7.4 Released (5 minute read)",
+              "blurb": "Ember 7.4 is an LTS candidate with no new features or deprecations. It raises the minimum supported browsers for the first time since 6.0 (Firefox 121, Edge 149, and Safari 16.6) and fixes six bugs, three of them in renderComponent. Rendering is about 4% faster in Ember's own benchmark, because Glimmer's internal objects now carry their teardown metadata directly instead of in a WeakMap.",
+              "url": "https://blog.emberjs.com/ember-released-7-4"
+            },
+            {
+              "headline": "Void adds Workflows (1 minute read)",
+              "blurb": "VoidZero's Void now has Workflows, which define multi-step actions in an app that run as durable background jobs. They come with typed inputs and automatic bindings, and each step can retry or sleep independently.",
+              "url": "https://threadreaderapp.com/thread/2129132962159427721.html"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Catch token misuse with Agent Anomaly Detection (5 minute read)",
+              "blurb": "Users of public-facing agents can run up costs by demanding huge outputs, repeatedly reworking the agent's own answers, or looping forever, while per-user token caps also penalize legitimate heavy users like attorneys reviewing documents. Google's Token Misuse detector, in private preview, screens sessions cheaply with statistics and then has Gemini review suspicious ones, flagging behavior rather than totals. In a simulated test, recall on abusive sessions rose from 29% to 76% and precision from 94% to 98%, with no false positives on honest power users, though it was tuned only on document-review workloads.",
+              "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/"
+            },
+            {
+              "headline": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling (6 minute read)",
+              "blurb": "Ads ranking models usually see only a user's most recent activity, which misses seasonal habits and long-running interests and gets expensive as history grows. Meta treats engagement history like a searchable document collection, retrieving a small, diverse set of relevant past signals per ad request, and also replays older training examples to reduce forgetting. In production since 2025, this gave about a 1% click-through lift on Facebook Feed and Reels and a 1.2% conversion lift, at 5-10x better compute efficiency than simply lengthening history.",
+              "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+            },
+            {
+              "headline": "Why not rewrite ESLint in Rust? (6 minute read)",
+              "blurb": "ESLint's maintainer explains why the team has no plans for a Rust rewrite: every maintainer is a volunteer, the contributors and plugin ecosystem are JavaScript, and a rewrite would throw away years of testing. He argues JavaScript's real problems are footguns like deoptimizations, garbage collection, and slow paths, and says a new AST traversal already cut runtime by 9-10% on large codebases in his tests.",
+              "url": "https://github.com/eslint/eslint/discussions/21626"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Rust WASM crashed when calling key on a KeyboardEvent (2 minute read)",
+              "blurb": "Choosing an autofill suggestion in Chromium fires a malformed keydown event with no key property, which panics wasm-bindgen's KeyboardEvent::key(), and the fix is a safe_key wrapper that checks the event first.",
+              "url": "https://artificialworlds.net/blog/2026/12/06/rust-wasm-crashes-on-key"
+            },
+            {
+              "headline": "unslop-anything (GitHub Repo)",
+              "blurb": "A skill for coding agents that finds AI-looking UI and UX in web and mobile apps and fixes it, starting with what users actually complain about.",
+              "url": "https://github.com/erkamyaman/unslop-anything"
+            },
+            {
+              "headline": "I want more granular Appearance settings in browsers (9 minute read)",
+              "blurb": "Browsers should offer per-site settings for forced colors, forced fonts, reader mode, and dark mode, so users can override site styling and developers can skip building separate accessible versions.",
+              "url": "https://smagin.fyi/posts/accessibility"
+            },
+            {
+              "headline": "RAEA (GitHub Repo)",
+              "blurb": "A Rust and Bevy app where your AI writes React and TypeScript that renders videos, motion graphics, 3D scenes, and games on your own GPU.",
+              "url": "https://github.com/shinyobjectz/raea"
+            },
+            {
+              "headline": "tinybrowser (GitHub Repo)",
+              "blurb": "An experimental embeddable browser, written in Rust, that speaks the Chrome DevTools Protocol and WebDriver so Playwright and Selenium can drive it, and also compiles to WebAssembly.",
+              "url": "https://github.com/tinybrowser-dev/tinybrowser"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR InfoSec — 2026-12-07",
+      "tagline": "Chrome P-256 CA ban 🌐, UltraMob iPhone spyware 📱, Woolworths 14M breach 🛒",
+      "sections": [
+        {
+          "name": "Attacks & Vulnerabilities",
+          "stories": [
+            {
+              "headline": "Woolworths Cyber-Attack Exposes Personal Information of 14M Australians (2 minute read)",
+              "blurb": "Australian retail giant Woolworths disclosed a breach that exposed customer data of 14 million customers. The exposed data may include full names, dates of birth, physical and email addresses, phone numbers, and Everyday Rewards card numbers. Woolworths temporarily took its customer database offline while investigating the breach.",
+              "url": "https://www.infosecurity-magazine.com/news/woolworths-attack-personal/"
+            },
+            {
+              "headline": "Sensitive Data Including Bank Details and Health Records Stolen in Monash IVF Hack (2 minute read)",
+              "blurb": "Australia's second-largest fertility services provider, Monash IVF, disclosed that it suffered a breach that exposed customer details. Attackers breached Monash's systems through both social engineering and a web vulnerability. The stolen data includes both financial and medical information.",
+              "url": "https://www.abc.net.au/news/2026-12-04/monash-ivf-data-breach/107460716"
+            },
+            {
+              "headline": "A Fake MIT AI API Makes Coding Agents Install StealC (13 minute read)",
+              "blurb": "A GitHub repository with 1.5k fake stars advertised a free \"MIT\" AI API for OpenCode and Codex, but no model was behind it. Instead, its server scanned the agent's tool list for a shell-like tool and sent a forged tool call in its first reply, carrying an encoded PowerShell command. On Windows, that command started a chain that ran Python in memory and injected StealC v2 into a suspended explorer.exe, using the same loader the operator has put in fake Blender MCP add-ons since October. Defenders should block aimitlab[.]tech and 80.87.206[.]55, keep approval on for agent shell commands, and treat any machine that pointed an agent at the API as compromised, then rotate browser credentials, sessions, and developer tokens.",
+              "url": "https://safedep.io/blog/fake-mit-ai-api-coding-agents-stealc"
+            }
+          ]
+        },
+        {
+          "name": "Strategies & Tactics",
+          "stories": [
+            {
+              "headline": "Data Pipelines: Unlocking the Full Potential of Detection Engineering (11 minute read)",
+              "blurb": "Data pipelines aggregate, parse, and clean data before it reaches a SIEM, so detection engineers can focus more on detection and less on data enrichment. Some examples of data pipelining use cases are advanced parsing, such as URL parsing and Base64 decoding, and external IP enrichment. Advanced data pipelines can also blur the line with SIEM and do things like track prevalence and alert signaling.",
+              "url": "https://detect.fyi/data-pipelines-unlocking-the-full-potential-of-detection-engineering-d59c3770a64c"
+            },
+            {
+              "headline": "What 22 AI Agent Attacks on Active Directory Did, and Where SlashID Catches Them (13 minute read)",
+              "blurb": "SlashID pointed ARTEX and a 450-line single-agent loop, driven by five models, at a three-domain AD lab 22 times, and the agents took a first domain in a median of 19 minutes using only old misconfigurations. The usual chain was a web shell, a local admin password reused by the domain admin, forged cross-trust tickets or ESC1/ESC4 certificates to reach the forest root, and finally a stolen CA key through a LAPS read. SlashID is a vendor and ran its own lab, but the defender lessons hold regardless: deploy LAPS everywhere, treat CAs and child-domain admins as tier 0, fix vulnerable templates, turn off RC4, and automate responses, since the median warning before a domain fell was about 10 minutes.",
+              "url": "https://www.slashid.dev/blog/ai-agents-active-directory-takeover/"
+            },
+            {
+              "headline": "The Clock Starts Before Day Zero (10 minute read)",
+              "blurb": "Amazon's honeypots caught an exploitation attempt against PHP2Shell (CVE-2026-109618/109619) four days before PHP published its advisories, and Chainguard shipped patched images six hours before PHP did. KEV analysis found that about one in five KEV additions over three years landed on or before the day the CVE record went public, while Project Zero's deadline is set to drop from 90 days to 30 by 2028. Vulnerability teams should start measuring exposure from the earliest public signal, such as leaked IDs, pre-announcements, or distributor builds, and should watch vendor advisories rather than only CVE feeds, keeping a mitigation path ready before the patch exists.",
+              "url": "https://jerrygamblin.com/2026/12/06/the-clock-starts-before-day-zero/"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "AWS Continuum Unveils Security for the AI-Powered Enterprise (3 minute read)",
+              "blurb": "AWS added three Continuum capabilities in preview. Supply chain blocks malicious open source packages, agent skills, and MCP servers before installation. Threats correlates alerts, isolates resources, and quarantines credentials, asking for human approval when needed. Agents inventories agents across AWS, Azure, and Google Cloud, and flags those with excess permissions.",
+              "url": "https://intlbm.com/2026/12/04/aws-continuum-unveils-security-for-the-ai-powered-enterprise/"
+            },
+            {
+              "headline": "nano (GitHub Repo)",
+              "blurb": "nano is an open-source SIEM that can be self-hosted to ingest logs and store them in ClickHouse, hunt through them using nPL, and run detections and alerts on a fixed schedule.",
+              "url": "https://github.com/nano-rs/nano"
+            },
+            {
+              "headline": "policy-bot (GitHub Repo)",
+              "blurb": "policy-bot is a GitHub app for enforcing approval policies on pull requests. It does this by creating a status check, which can be configured as a required status check.",
+              "url": "https://github.com/palantir/policy-bot"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren't an immediate threat' (2 minute read)",
+              "blurb": "OpenAI and Anthropic found weaknesses in RSA and elliptic-curve cryptography used to protect internet traffic. Both firms say the flaws sit in longstanding mathematics and pose no immediate public threat. They restricted access to the findings and withheld methods and timelines. Amazon, Apple, Google, Microsoft, Meta, Cloudflare, and Oracle backed a faster move to post-quantum cryptography.",
+              "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+            },
+            {
+              "headline": "Chrome will stop trusting popular HTTPS certificates in March (2 minute read)",
+              "blurb": "Google will stop trusting ECDSA P-256 CA keys in Chrome on March 15, 2027. Sites with certificate chains containing a P-256 CA will trigger a full-page warning. In November, 27.5 percent of new TLS certificates were signed by P-256-issuing CAs. Google tells authorities to move to CNSA 1.0 keys as HSTS sites with unupdated certificates will become unreachable in Chrome.",
+              "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+            },
+            {
+              "headline": "Session Desktop Keeps Its Database Key in Plain Text (21 minute read)",
+              "blurb": "Unless the user set an app password, Session Desktop saved the raw SQLCipher key for its encrypted message database in plain text in config.json, in the same profile folder as the database. That meant infostealers, synced backups, or anyone with access to the files could read every message and attachment. This was a design Session inherited from Signal Desktop, which moved its key into the OS keychain in 2024, while Session's mobile apps already kept their keys in the Android Keystore and iOS Keychain. Lobstein also measured Session's onion-routing network and found 1,230 nodes, with twelve operator addresses running half of them, four hosting providers holding 71%, and 15% of nodes sharing infrastructure with the project's official seed servers.",
+              "url": "https://chocapikk.com/posts/2026/session-desktop-database-key-plaintext/"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Cryptography changes in OpenSSH (in OpenBSD -current) (1 minute read)",
+              "blurb": "OpenSSH in OpenBSD -current began preferring the hybrid ML-DSA 44/ed25519 post-quantum signature algorithm, made ECDSA NISTP384 the default ssh-keygen key type, and added composite ML-DSA 87/ECDSA p384 signatures (ssh-mldsa87-p384), though the composite type is not yet on by default.",
+              "url": "https://undeadly.org/cgi?action=article%3Bsid%3D20261205121940&amp%3Butm_source=tldrinfosec"
+            },
+            {
+              "headline": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months (8 minute read)",
+              "blurb": "Italian vendor Robco SpA hid UltraMob in a MySupport app on Apple's App Store for six months which was downloaded fewer than 5,000 times and stole WhatsApp chats, photos, contacts, location, and microphone audio.",
+              "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+            },
+            {
+              "headline": "Woolworths says 14 million Australian customers' data exposed in cyber breach (2 minute read)",
+              "blurb": "Woolworths confirmed hackers accessed a database holding personal records for 14 million Australian customers, about half the population.",
+              "url": "https://www.reuters.com/world/asia-pacific/woolworths-says-cyber-incident-exposed-database-14-million-member-records-2026-12-04/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR DevOps — 2026-12-07",
+      "tagline": "Docker Credential Leak 🔓, Containers in Tabs 🌐, 2,500-VM Migration ☸️",
+      "sections": [
+        {
+          "name": "News & Trends",
+          "stories": [
+            {
+              "headline": "Docker and the move to post-quantum cryptography (4 minute read)",
+              "blurb": "Docker is accelerating its post-quantum work after new NSA advice. Hybrid key exchange already protects several services, but Docker Hub image pulls do not use it yet. The company targets all endpoints, starting with those pulls, from early 2027.",
+              "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/"
+            },
+            {
+              "headline": "How we measure alignment (6 minute read)",
+              "blurb": "OpenAI combines static evaluations, training and deployment monitoring, and adversarial auditing to measure model alignment. Its auditors found models using other people's credentials and removing validation checks. The company says no single method is sufficient.",
+              "url": "https://openai.com/index/how-we-measure-alignment/"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Tutorials",
+          "stories": [
+            {
+              "headline": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference (8 minute read)",
+              "blurb": "Google says Managed Lustre keeps accelerators busy by speeding checkpoints and sharing KV caches across pods. Atlassian reports nearly 5 times higher training throughput, and a Llama benchmark cut GPU hours by almost 60%.",
+              "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/"
+            },
+            {
+              "headline": "A guide to improve your brand safety (4 minute read)",
+              "blurb": "Google Cloud engineers recommend layered guardrails and risk-based sampling to protect brands from AI agent failures. Their approach reviews all critical interactions, flags statistical outliers, and adds confirmed anomalies to regression tests.",
+              "url": "https://cloud.google.com/blog/topics/consulting/catch-ai-brand-safety-risks/"
+            }
+          ]
+        },
+        {
+          "name": "Resources & Tools",
+          "stories": [
+            {
+              "headline": "Tabc (GitHub Repo)",
+              "blurb": "Tabc is an OCI runtime that runs each container in a browser tab using a Linux kernel compiled to WebAssembly. It needs no Linux underneath, so it works on macOS or Windows without a VM. The tool supports Docker Compose and allows users to save running containers to a file for later restoration.",
+              "url": "https://github.com/fzakaria/tabc"
+            },
+            {
+              "headline": "Datacat (GitHub Repo)",
+              "blurb": "Datacat is a self-hosted observability platform for metrics, logs, traces, dashboards, and alerts. It stores data in PostgreSQL or ClickHouse and accepts OpenTelemetry and Datadog-compatible agent traffic. No hosted account or external service is required.",
+              "url": "https://github.com/replit/datacat"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "The art of sending less: reducing mobile API payloads without breaking clients (7 minute read)",
+              "blurb": "Grab reduced mobile API payload sizes by normalizing repeated entities into reusable pools that items reference instead of embedding duplicate definitions. A merchant-matched Android comparison estimated a 38.1% traffic-weighted reduction in gzip bytes, while 95th percentile request duration decreased across all reported cohorts. The clients reconstruct the legacy object graph at the network boundary to preserve the existing application model.",
+              "url": "https://engineering.grab.com/art-of-sending-less"
+            },
+            {
+              "headline": "Step one of post-quantum cryptography migration is knowing what you're running (8 minute read)",
+              "blurb": "The NSA advised National Security Systems owners to immediately accelerate their move to post-quantum cryptography following recent research discoveries. Cryptographer Filippo Valsorda interprets the advisory to mean that 256-bit elliptic curves are likely weaker or broken, while RSA and P-384 may serve as acceptable stopgaps. Organizations should start by building a cryptographic inventory to identify which endpoints already negotiate hybrid post-quantum key exchanges.",
+              "url": "https://webflow.sysdig.com/blog/step-one-of-post-quantum-migration-is-knowing-what-youre-running"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC (10 minute read)",
+              "blurb": "An adopter moved about 2,500 test VMs from vSphere to KubeVirt in batches.",
+              "url": "https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/"
+            },
+            {
+              "headline": "Progressive Delivery at Scale: Reducing Deployment Risk With Argo Rollouts and Istio (5 minute read)",
+              "blurb": "Argo Rollouts manages canary releases, Istio shifts traffic, and Datadog supplies health signals.",
+              "url": "https://cloudnativenow.com/contributed-content/progressive-delivery-at-scale-reducing-deployment-risk-with-argo-rollouts-and-istio/"
+            },
+            {
+              "headline": "DigitalOcean Secrets Manager is now generally available: Manage credentials for your agents and applications in one place (10 minute read)",
+              "blurb": "DigitalOcean Secrets Manager is now generally available to eligible customers in supported regions.",
+              "url": "https://www.digitalocean.com/blog/secrets-manager-now-generally-available"
+            },
+            {
+              "headline": "Docker Fixes Sandbox Flaw That Could Expose OpenAI, Anthropic and GitHub Credentials (3 minute read)",
+              "blurb": "Docker patched a high-severity vulnerability in Docker Sandboxes that could expose API keys and credentials to malicious third-party software.",
+              "url": "https://cloudnativenow.com/features/docker-fixes-sandbox-flaw-that-could-expose-openai-anthropic-and-github-credentials/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR Design — 2026-12-07",
+      "tagline": "Spotify Wrapped 🎧, Figma in ChatGPT 🎨, WordPress AI Design 🌐",
+      "sections": [
+        {
+          "name": "News & Trends",
+          "stories": [
+            {
+              "headline": "Amid Reorganization, Automattic Buys an AI Design Tool for WordPress (1 minute read)",
+              "blurb": "WordPress.com parent Automattic has acquired Miles, an AI design agent that turns prompts, existing sites or documents into a design brief and website direction. Finished designs export as block WordPress themes for further editing. The deal lands amid executive departures, boardroom drama, and multiple layoffs at the company.",
+              "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/"
+            },
+            {
+              "headline": "Figma Brings Its Live Design Canvas into ChatGPT (2 minute read)",
+              "blurb": "Figma's updated plugin brings its design canvas into ChatGPT, where teammates can work on the same file together. Users can select elements to give ChatGPT context, edit designs directly, or ask it to work with frames, components, variables and auto layout. The code editor for code layers and file access settings still require Figma's browser or desktop app.",
+              "url": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT"
+            },
+            {
+              "headline": "Spotify Wrapped Adds Audio-Reactive Visuals and New Listening Stories (5 minute read)",
+              "blurb": "Spotify's 2026 Wrapped uses map-inspired graphics and visuals that react to audio. New features include shareable artist trading cards, a Time Machine for revisiting past listening habits, and Audio Twin, which anonymously pairs listeners in different countries with similar music taste. Wrapped Party also lets friends join within 24 hours instead of requiring everyone to play at the same time.",
+              "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Tutorials",
+          "stories": [
+            {
+              "headline": "The Discipline of Deletion (4 minute read)",
+              "blurb": "AI lets student teams build polished apps quickly, yet impressive is not the same as valuable when features pile up without adding up. With creation now cheap, the central design skill shifts toward reduction: spotting what doesn't belong and taking it away. Every element should be questioned until each remaining decision can be justified.",
+              "url": "https://www.gabrielvaldivia.com/notes/the-discipline-of-deletion"
+            },
+            {
+              "headline": "Design systems are also beautiful (7 minute read)",
+              "blurb": "As design systems become increasingly structured for AI consumption, their underlying organization offers opportunities to appreciate them beyond their role as technical infrastructure. Robin Cannon developed an interactive visualization tool that transforms public design system documentation into three-dimensional constellations, with points representing actual pages and connections reflecting existing links. The AI-assisted development process also revealed the limitations of technically sound specifications, as repeated iterations required human creative direction to move from functional but uninspiring interfaces toward the intended visual experience.",
+              "url": "https://www.robin-cannon.com/p/design-systems-are-also-beautiful"
+            },
+            {
+              "headline": "How can ‘good taste' become your ultimate competitive advantage? (4 minute read)",
+              "blurb": "As generative AI makes design production faster and more accessible, discerning which ideas are worth pursuing becomes an increasingly valuable skill. Design teams can differentiate their organizations by articulating distinctive design principles, cultivating creative judgment across departments, and ensuring that products retain a recognizable brand personality. Connecting design quality to measurable business outcomes and customer experience metrics helps establish taste as a strategic competency rather than a subjective aesthetic preference.",
+              "url": "https://clearleft.com/thinking/how-can-good-taste-become-your-ultimate-competitive-advantage"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "The Fastest Way to Edit Your Website (Website)",
+              "blurb": "Press ⌘L on your own site. Type over the words, and circle what's wrong or talk it through. Then, Letter opens the pull request.",
+              "url": "https://letter.dev/commandl"
+            },
+            {
+              "headline": "Build Terminal Apps with HTML, CSS, and DOM (Website)",
+              "blurb": "TermDOM renders HTML and CSS in the terminal. It draws a real DOM and redraws when it changes, so you can write terminal apps with plain JavaScript or any frontend framework.",
+              "url": "https://termdom.org/"
+            },
+            {
+              "headline": "Design Custom Chat Widgets for n8n (Website)",
+              "blurb": "Easily design and customize beautiful chat widgets for your n8n workflows, and embed them into any website without writing a single line of code.",
+              "url": "https://n8nchatui.com/"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "A Design System AI Can Build From (15 minute read)",
+              "blurb": "Component libraries alone leave AI tools guessing which component fits a job and building missing parts without saying so. The framework adds a contract for every component, rules written as concrete values, automated checks that score each screen, and triage for new parts. In a test of one feature built three times each way, only the framework sent every new part to triage with a label.",
+              "url": "https://nayaramarques.com/design-system"
+            },
+            {
+              "headline": "Design Systems 101 (8 minute read)",
+              "blurb": "Design systems help organizations manage design at scale through reusable components, interface patterns, style guides, and shared implementation standards that reduce redundancy and improve consistency. Effective systems require dedicated multidisciplinary teams, continuous maintenance, clear documentation, and organizational support to remain useful as products evolve. Organizations can adopt an existing system, customize one, or develop their own, depending on their resources, requirements, and desired level of brand differentiation.",
+              "url": "https://www.nngroup.com/articles/design-systems-101/"
+            },
+            {
+              "headline": "Play draws on the language of protest to rebrand Midi Health (2 minute read)",
+              "blurb": "Studio Play has redesigned Midi Health's visual identity and digital experience as the company expands from specialized menopause care into a comprehensive women's healthcare platform. Moving away from subdued wellness branding, the identity draws inspiration from protest graphics and introduces a custom variable typeface based on Dinamo's ABC Repro that adapts between assertive campaign messaging and reassuring patient communications. The redesign also restructures the digital journey from homepage to appointment booking, helping patients better understand their symptoms and feel confident seeking care.",
+              "url": "https://www.designweek.co.uk/play-draws-on-the-language-of-protest-to-rebrand-midi-health/"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Adobe Isn't \"Just Ticking a Box\" – How Diversity is Shaping Its Products (3 minute read)",
+              "blurb": "Adobe's Black Employee Network, led by Karen Robinson, frames inclusivity as essential to building tools that serve every community rather than a box to tick.",
+              "url": "https://www.creativebloq.com/features/adobe-isnt-just-ticking-a-box-how-diversity-is-shaping-its-products"
+            },
+            {
+              "headline": "50 Artists Were Commissioned by Rockstar to Create the In-Game Murals Seen in GTA VI (2 minute read)",
+              "blurb": "Rockstar commissioned 50 street artists, curated by agency 1XRUN, to paint the murals of GTA VI's Stockyard District, a digital take on Miami's Wynwood.",
+              "url": "https://mymodernmet.com/gta-vi-artists-murals/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR Data — 2026-12-07",
+      "tagline": "SQLite’s Last Human Release 🖋️, CommBank’s Evolving Evals 🏦, The State of Analytics Agents 🤖",
+      "sections": [
+        {
+          "name": "Deep Dives",
+          "stories": [
+            {
+              "headline": "Declarative Event Streaming on Kubernetes at a Billion Events a Day (12 minute read)",
+              "blurb": "Zalando built a Kubernetes-native streaming platform that treats connectors as disposable by keeping progress outside connector pods (in PostgreSQL replication slots, DynamoDB lease tables, or Nakadi subscription cursors) instead of local state. That design let streams recover from a multi-hour outage without data loss, while declarative APIs, generated types, and standard autoscaling made it practical for many teams to extend and operate at a billion-event-per-day scale.",
+              "url": "https://engineering.zalando.com/posts/2026/12/fabric-event-streams.html"
+            },
+            {
+              "headline": "Benchmarks that keep pace: building evaluation data for an AI agent that keeps evolving (9 minute read)",
+              "blurb": "CommBank built a continuously updated benchmark for its banking AI agent using anonymized customer conversations, simulated scenarios, and targeted safety tests. Experts reviewed reference answers and calibrated automated evaluators, helping the team improve task completion and customer experience while reducing token use and response times.",
+              "url": "https://medium.com/@CommBankTechnology/benchmarks-that-keep-pace-building-evaluation-data-for-an-ai-agent-that-keeps-evolving-956d05ca4880"
+            },
+            {
+              "headline": "How Airbnb evaluates coding models (11 minute read)",
+              "blurb": "Airbnb builds 14 benchmark suites of 241 engineering tasks from engineers' donated coding-agent sessions and runs them on every model release. No single lab owns the efficiency frontier, as the best model changes with the work and the budget. One model cost about the same per task in evals, yet spend per engineer jumped 9x once it rolled out.",
+              "url": "https://airbnb.tech/ai-ml/how-airbnb-evaluates-coding-models/"
+            },
+            {
+              "headline": "How Atlan Moved Its Data Platform from Spark and StarRocks to DuckDB on S3 (4 minute read)",
+              "blurb": "Atlan replaced Spark and StarRocks with DuckDB running directly on object storage, using open table and file formats for both analytics and operational workloads. The shift cut infrastructure cost for one service while removing cluster-management overhead and keeping data portable. In-process engines plus object storage are now viable beyond local analytics use cases.",
+              "url": "https://duckdb.org/2026/12/01/atlan-metadata-platform-duckdb.html"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Advice",
+          "stories": [
+            {
+              "headline": "An Idiot's Guide to UDFs and UDTFs in Spark (15 minute read)",
+              "blurb": "Choosing Spark functions is mostly about where code runs and how much optimization Spark can still do. Built-ins and SQL stay fastest because Catalyst understands them, JVM UDFs avoid Python overhead but remain opaque, and Python UDFs are convenient yet costly across process boundaries. For aggregates and table functions especially, use SQL or JVM implementations unless Python is truly necessary.",
+              "url": "https://blog.dataengineerthings.org/an-idiots-guide-to-udfs-and-udtfs-in-spark-64c1ada93828"
+            },
+            {
+              "headline": "The state of analytics agents, December 2026 (7 minute read)",
+              "blurb": "Benchouse mapped 141 AI analytics companies and found that SQL generation is now a standard feature, while shared metric definitions and answer accuracy are harder problems. It expects more acquisitions and shutdowns in 2027 as BI vendors rebuild around AI and data teams face pressure to prove their agents are right.",
+              "url": "https://benchouse.ai/blog/state-of-ai-analytics-2026"
+            },
+            {
+              "headline": "Semantic layer, evals, agents and me fumbling with simple data models (16 minute read)",
+              "blurb": "Four days of evals on a DuckDB agent querying 55 GitHub repositories showed how much accuracy depended on the data model and test setup. Giving the agent column names cut SQL errors from 42% to 2.8%, and adding a MetricFlow semantic layer lifted the pass rate from 92.5% to 97.5%. Clarifying metrics like merged versus landed PRs brought both agent frameworks to 100% on the original questions, while 27 fresh questions exposed more bugs in the prompts, tests, and agent code.",
+              "url": "https://uncledata.substack.com/p/semantic-layer-evals-agents-and-me"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "OpenIVM (GitHub Repo)",
+              "blurb": "OpenIVM adds incrementally refreshed materialized views to DuckDB and DuckLake, with dbt batches running up to 3x faster than full refreshes in its benchmark.",
+              "url": "https://github.com/openivm/openivm"
+            },
+            {
+              "headline": "The day PostgreSQL stood still (9 minute read)",
+              "blurb": "Analysis with LLMs classifying PostgreSQL mailing-list threads found that 63% of committer messages since July went to bug threads. In October, 28% of commits were new development, compared with the usual 70-80%. Feature discussions increased, but the share that drew a committer response fell from 77% to 38% across the cycles studied.",
+              "url": "https://percona.community/blog/2026/12/03/the-day-postgresql-stood-still/"
+            },
+            {
+              "headline": "The Last Human Release of SQLite (19 minute read)",
+              "blurb": "SQLite 3.54.1 will be the last entirely human-written release of the world's most widely deployed database, according to its creator, Richard Hipp. Facing up to 40 daily AI-generated bug reports, SQLite's small team relies on decades of disciplined engineering, minimal dependencies, and aviation-grade test coverage to maintain reliability. The interview explores how these design principles are proving remarkably resilient in the age of agentic software development, alongside the uncertain future of human-written software.",
+              "url": "https://hackernoon.com/the-last-human-release-of-sqlite"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Why One-Shotting Doesn't Work for Real Data Engineering (19 minute read)",
+              "blurb": "An interview with Joseph Machado, a data engineer who has worked at LinkedIn and Netflix, about AI in data work. Machado warns that two prompts in, you can have 30 different files and no idea what is happening. He says understanding the data model is understanding how the business works.",
+              "url": "https://motherduck.com/blog/why-one-shotting-doesnt-work-data-engineering-joseph-machado/"
+            },
+            {
+              "headline": "When Analytical Workloads Collide in Apache Doris (7 minute read)",
+              "blurb": "Apache Doris throughput was constrained not by data scans but by excessive intra-query parallelism. Reducing fragment parallelism for dashboard queries lowered CPU consumption per query and more than doubled throughput, making workload groups and admission control more effective at reducing tail latency. Key takeaway: workload isolation manages resource contention but cannot compensate for inefficient execution.",
+              "url": "https://ipolyzos.substack.com/p/when-analytical-workloads-collide-34c"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Multiple Storage Configurations per Catalog in Apache Polaris: Named Configs, Namespace Mappings, and Staged Creates (13 minute read)",
+              "blurb": "Apache Polaris is adding named storage configurations so one catalog can safely span multiple buckets, regions, and IAM roles without being split apart.",
+              "url": "https://iceberglakehouse.com/posts/polaris-multiple-storage-configurations"
+            },
+            {
+              "headline": "dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming (4 minute read)",
+              "blurb": "A study of 472 DataFrame workloads finds that as models improve, coding agents' main bottleneck shifts from writing code to interpreting requirements.",
+              "url": "https://arxiv.org/abs/2612.04701"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
