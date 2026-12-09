@@ -1,91 +1,193 @@
 {
   "date": "2026-12-09",
-  "mode": "combined",
+  "mode": "per-newsletter",
   "categories": [
-    "tech",
-    "ai",
-    "it",
     "dev",
-    "infosec",
-    "design"
+    "devops"
   ],
   "digests": [
     {
-      "title": "TLDR Daily Digest",
-      "tagline": "Tech, AI, IT, Web Dev, InfoSec, Design",
+      "title": "TLDR Web Dev — 2026-12-09",
+      "tagline": "Shopify's 90-day Rust rewrite 🦀, State of AI 2026 💥, Anthropic’s auto code review 🤖",
       "sections": [
         {
-          "name": "AI & Developer Tools",
+          "name": "Articles & Tutorials",
           "stories": [
             {
-              "headline": "GitHub Launches Copilot Fusion Coding Agent",
-              "blurb": "GitHub released Copilot Fusion to dynamically assign reasoning effort and sub-models per turn, reaching the top rank on the Artificial Analysis index at a fraction of competitors' costs.",
-              "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+              "headline": "Our PRs doubled every 45 days. Here's how code review kept up (13 minute read)",
+              "blurb": "Anthropic explains how it handled PRs doubling roughly every 45 days across the Claude Code CLI and Claude apps. Its Claude Approvals system routes lower-risk changes to land with one human or none. From June to October, reverts fell from 4.9 to 1.6 per 1,000 changes while the team landed more than seven times as many changes.",
+              "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
             },
             {
-              "headline": "Tech Leaders Back Open Standard for Portable AI Context",
-              "blurb": "OpenAI, Microsoft, and Nvidia pledged support for an open specification that allows user instructions, memory, and tool skills to seamlessly transfer across different AI agents.",
-              "url": "https://interoperable-context.org/letter"
-            },
-            {
-              "headline": "Kimi K3.1 Pro Matches Top Closed Models in Offensive Cyber Capabilities",
-              "blurb": "The UK AI Safety Institute confirmed that open-weight Kimi K3.1 Pro performed on par with Claude Mythos 5 on cyber offensive benchmarks, marking a significant milestone for open models.",
-              "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
-            },
-            {
-              "headline": "Shopify Rewrites Core Storefront Engine in Rust",
-              "blurb": "Shopify transitioned its Storefront Renderer to Rust ahead of peak shopping season, delivering faster baseline response times and higher operational reliability across its merchant network.",
+              "headline": "90 days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust (27 minute read)",
+              "blurb": "Shopify rewrote its Ruby Storefront Renderer in Rust in 90 days, using a fleet of AI agents checked against a shared set of saved request and response specs. Nearly 20,000 pull requests merged before Black Friday. Shopify says Rust now serves tens of billions of daily requests at half the CPU use and half the median response time.",
               "url": "https://shopify.engineering/rust"
+            },
+            {
+              "headline": "Lessons from 200M Sidekiq Jobs a Day (13 minute read)",
+              "blurb": "This recap of an SF Ruby 2026 talk covers how Gusto runs more than 200 million Sidekiq jobs a day. Gusto names queues by how long a job can wait, like within_5_minutes, instead of by importance, and faster autoscaling fixed a significant share of its SLA breaches. It also covers making problems observable and letting teams own their queue shards.",
+              "url": "https://www.fastruby.io/blog/lessons-from-200m-sidekiq-jobs-a-day.html"
             }
           ]
         },
         {
-          "name": "Cybersecurity & Vulnerabilities",
+          "name": "Opinions & Advice",
           "stories": [
             {
-              "headline": "Active Exchange Zero-Day Exploited with No Fix for Legacy Servers",
-              "blurb": "Attackers are actively abusing a CVSS 9.3 cross-site scripting flaw in Microsoft Exchange OWA to hijack browser sessions, while legacy 2016 and 2019 installations will not receive a patch.",
-              "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+              "headline": "Contemporary Web Architecture Guidance (18 minute read)",
+              "blurb": "Most performance disasters share systemic roots, including frameworkism and leaders who don't understand their own systems. Teams starting fresh should favor HTML and CSS, default to progressive enhancement, and make teams prove with evidence that an SPA fits their users. This is the rule of Least Client-Side Complexity.",
+              "url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance"
             },
             {
-              "headline": "Compromised HashiCorp Release Keys Expose Supply Chain Risks",
-              "blurb": "Threat actors used hijacked bot credentials to push malicious code across 12 HashiCorp repositories, leaking sensitive CI/CD secrets and signing keys before being contained.",
-              "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
-            },
-            {
-              "headline": "LG Energy Solution Halts Production Across 15 Battery Plants",
-              "blurb": "A major cyberattack forced LG Energy Solution to isolate its corporate networks and temporarily suspend global manufacturing operations across all 15 of its facilities.",
-              "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932"
-            },
-            {
-              "headline": "Lenovo Docking Station Flaw Enables Persistent Keystroke Attacks",
-              "blurb": "Security researchers discovered unauthenticated firmware access in popular Lenovo USB-C docks that allows attackers to turn dock hardware into rogue HID keyboards capable of injecting keystrokes into attached laptops.",
-              "url": "https://labs.infoguard.ch/posts/lenovo_docking_station_persistence/"
+              "headline": "Local LLM Development is here? (4 minute read)",
+              "blurb": "This dev compared the local model Qwen4 35B A3B with Copilot's GPT Terra 6.1 on a real frontend and backend task. Qwen4 planned almost as well, but implementation took 89 minutes and 10 corrections, against 58 minutes and 4 for GPT. He says it was worse at guessing unstated requirements, and advises using GPT for planning and Qwen4 for implementation.",
+              "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
             }
           ]
         },
         {
-          "name": "Enterprise Cloud & System Design",
+          "name": "Launches & Tools",
           "stories": [
             {
-              "headline": "ClickHouse Seeks $25 Billion Valuation in New Funding Round",
-              "blurb": "Open-source database creator ClickHouse is in negotiations for a new investment round led by Goldman Sachs that would evaluate the company at $25 billion amid booming real-time analytics demand.",
-              "url": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round"
+              "headline": "Cloudflare CLI (cf) 1.0 is now generally available (8 minute read)",
+              "blurb": "Cloudflare's cf CLI is now the recommended default for all Cloudflare projects. It offers more than 2,900 commands generated from the API schema, with JSON output and a --dry-run flag built for coding agents. It also adds typed configuration through cloudflare.config.ts, which can replace wrangler.jsonc.",
+              "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability"
             },
             {
-              "headline": "EU Slaps AWS and Azure with Cloud Gatekeeper Status",
-              "blurb": "European regulators officially designated AWS and Microsoft Azure as gatekeeper platforms under digital market regulations, introducing stricter interoperability and anti-lock-in mandates.",
-              "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268"
+              "headline": "Introducing Nano Banana 3 (4 minute read)",
+              "blurb": "Google's Nano Banana 3 image model lets you isolate objects, split an image into editable layers, and make transparent backgrounds. It also supports upscaling to 8K and keeps characters more consistent across multi-turn edits. It is available in the Gemini app, Google AI Studio, and tools like Adobe and Figma.",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Do AI bots actually read llms.txt, Markdown alternates, SKILL.md, or MCP? (4 minute read)",
+              "blurb": "This dev logged agent traffic on his static host. In a 57-hour window, every llms.txt request came from a live user-triggered agent like ChatGPT-User or Claude-User, and search crawlers ignored it. Of 205 site writes, 196 used plain HTTP and 1 used MCP, so he advises making the plain HTTP API easy to call first.",
+              "url": "https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp"
             },
             {
-              "headline": "Google Doubles Gemini API Pricing as Launch Discounts Expire",
-              "blurb": "Google ended initial promotional pricing for Gemini 4 Carbon and Argon models, doubling standard API token rates for enterprise developers using the platform for code generation.",
-              "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
+              "headline": "State of AI, 2026 (35 minute read)",
+              "blurb": "OpenRouter's yearly report analyzes 3.13 quadrillion tokens processed from December 2025 through November 2026, 25 times the year before. Agentic API keys reached 79% of tokens by November, and open-weight models handled 78%. From January to November, paid tokens grew 52 times but paid spend only 8.4 times, as the average price per token fell 84%.",
+              "url": "https://openrouter.ai/state-of-ai/2026"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Go Anything (GitHub Repo)",
+              "blurb": "A tool that rewrites an app in Go piece by piece, checking the new code against the original's behavior at every step.",
+              "url": "https://github.com/boracomet/go-anything"
             },
             {
-              "headline": "Embedding Accessibility Specs Directly into Design Systems",
-              "blurb": "Design engineers are moving beyond static styling to embed interactive focus state tokens and strict WCAG compliance checks straight into Figma and production design system libraries.",
-              "url": "https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/"
+              "headline": "If you liked it you shoulda put a linter on it (4 minute read)",
+              "blurb": "Custom linters and an auto-approve and merge bot cut this team's time to merge a low-risk PR from 20 hours to 57 minutes, and merged PRs per person rose from about 5 to 13 a week.",
+              "url": "https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it"
+            },
+            {
+              "headline": "Open Artifacts (GitHub Repo)",
+              "blurb": "An open, agent-agnostic system that lets coding agents produce slides, UI designs, spreadsheets, and dashboards as plain local files you can edit, comment on, and export.",
+              "url": "https://github.com/openartifactsai/open-artifacts"
+            },
+            {
+              "headline": "Three Eras of MCP (3 minute read)",
+              "blurb": "MCP is traced from early servers that squeezed tool definitions to save context, through today's server-side code mode, to a coming client-side code mode where agents script tools across many servers at once.",
+              "url": "https://www.reillywood.com/blog/three-eras-of-mcp/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR DevOps — 2026-12-09",
+      "tagline": "Shopify’s Rust Rewrite 🦀, Linux Port Hijack 🔓, Smarter GPU Queues ☸️",
+      "sections": [
+        {
+          "name": "News & Trends",
+          "stories": [
+            {
+              "headline": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights (10 minute read)",
+              "blurb": "AWS re:Invent 2026 centered on AI agents, with launches including AWS Context, the Greenlight preview and the open-weight Amazon Ergo model. New P7-VeraRubin UltraServers link 72 NVIDIA Rubin GPUs in one NVLink domain.",
+              "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/"
+            },
+            {
+              "headline": "Kueue Adds Capacity-Aware Admission for Karpenter (4 minute read)",
+              "blurb": "Kueue v0.21 adds an alpha CapacityBuffer admission check that coordinates batch-job admission with Karpenter's capacity provisioning. Workloads wait for Karpenter's capacity signal before starting, and configurable timeouts release reserved quota if provisioning stalls. The integration requires alpha feature gates in both projects. Karpenter can currently report capacity before new nodes finish starting.",
+              "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Tutorials",
+          "stories": [
+            {
+              "headline": "90 days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust (26 minute read)",
+              "blurb": "Shopify rebuilt its Storefront Renderer in Rust over 90 days, merging nearly 20,000 pull requests to replace a system serving tens of billions of daily requests. The rewrite cut CPU utilization and median response time in half. A fleet of AI agents verified correctness against saved specs for every change.",
+              "url": "https://shopify.engineering/rust"
+            },
+            {
+              "headline": "Choosing a vendor-neutral AI coding harness (6 minute read)",
+              "blurb": "CNCF's TAG Developer Experience evaluated eight CLI coding harnesses without ranking them. The authors conclude that vendor neutrality is not a yes or no property and offer a seven-area exit plan checklist.",
+              "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/"
+            },
+            {
+              "headline": "Fixing a Bug with Formal Methods and Property-Based Testing (10 minute read)",
+              "blurb": "Russell Jones used the P language to model and fix a concurrency bug in Teleport where a metric value could get stuck after restarts. He then ported the formal specification to property-based tests in Go to prevent regressions, finding the process effective enough to merit the effort.",
+              "url": "https://goteleport.com/blog/formal-methods-property-based-testing-p-language/"
+            }
+          ]
+        },
+        {
+          "name": "Resources & Tools",
+          "stories": [
+            {
+              "headline": "Dpad (GitHub Repo)",
+              "blurb": "Dpad is a terminal UI and CLI for Docker and Podman that aggregates live stats, logs, and Compose project controls into a single screen. It maps reverse proxy routes and networks from Traefik, Caddy, and Nginx, and it runs on Linux, macOS, and Windows.",
+              "url": "https://github.com/spar/dpad"
+            },
+            {
+              "headline": "Linger (GitHub Repo)",
+              "blurb": "Linger is an open-source personal agent that runs a 125B model locally on consumer Macs and PCs with a 12 GB GPU. Its PolyStrata inference engine keeps a model's busiest experts on the GPU and the rest in RAM or on SSD to reduce memory usage. Zero token fees apply for local inference.",
+              "url": "https://github.com/simplexai-labs/linger"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Bridge app-to-network diagnostics with Network Services Monitoring (3 minute read)",
+              "blurb": "Google Cloud's Network Services Monitoring, now in preview, gives GKE ambient networking built-in layer 4 metrics and service dependency maps without agents or code changes. Clicking through opens a pre-filtered VPC Flow Logs query for troubleshooting.",
+              "url": "https://cloud.google.com/blog/products/networking/network-services-monitoring-gke-network-diagnostics/"
+            },
+            {
+              "headline": "Is Parquet good enough for your logs? Benchmarking cold search on S3 (39 minute read)",
+              "blurb": "Benchmarks reveal that querying compressed Parquet files on S3 is 10-100x faster than querying raw JSON logs. However, Parquet struggles with high-cardinality strings, which causes file sizes to balloon and query performance to drop. For low-cardinality data, Parquet offers a cost-effective alternative to traditional log indexes.",
+              "url": "https://www.datadoghq.com/blog/log-search-engine-benchmark/"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11 (5 minute read)",
+              "blurb": "Unprivileged users can hijack TCP ports on Linux kernels since version 4.11.",
+              "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+            },
+            {
+              "headline": "CD Foundation Welcomes the CI/CD Cybersecurity Guide as a New Open Source Project (2 minute read)",
+              "blurb": "The CI/CD Cybersecurity Guide became a new open source project of the Continuous Delivery Foundation.",
+              "url": "https://cd.foundation/blog/2026/12/01/new-project-cicd-cybersecurity-guide/"
+            },
+            {
+              "headline": "Elastic Security's agentic AI for air-gapped SOCs with NVIDIA Nemotron (5 minute read)",
+              "blurb": "Elastic and NVIDIA published a reference architecture for running Nemotron 3 Ultra with Elastic Security in air-gapped environments.",
+              "url": "https://www.elastic.co/blog/elastic-security-alertzero-nvidia-nemotron-3-ultra"
             }
           ]
         }
