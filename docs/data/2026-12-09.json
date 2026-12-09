@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-09",
+  "mode": "combined",
+  "categories": [
+    "tech",
+    "ai",
+    "it",
+    "dev",
+    "infosec",
+    "design"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech, AI, IT, Web Dev, InfoSec, Design",
+      "sections": [
+        {
+          "name": "AI & Developer Tools",
+          "stories": [
+            {
+              "headline": "GitHub Launches Copilot Fusion Coding Agent",
+              "blurb": "GitHub released Copilot Fusion to dynamically assign reasoning effort and sub-models per turn, reaching the top rank on the Artificial Analysis index at a fraction of competitors' costs.",
+              "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+            },
+            {
+              "headline": "Tech Leaders Back Open Standard for Portable AI Context",
+              "blurb": "OpenAI, Microsoft, and Nvidia pledged support for an open specification that allows user instructions, memory, and tool skills to seamlessly transfer across different AI agents.",
+              "url": "https://interoperable-context.org/letter"
+            },
+            {
+              "headline": "Kimi K3.1 Pro Matches Top Closed Models in Offensive Cyber Capabilities",
+              "blurb": "The UK AI Safety Institute confirmed that open-weight Kimi K3.1 Pro performed on par with Claude Mythos 5 on cyber offensive benchmarks, marking a significant milestone for open models.",
+              "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+            },
+            {
+              "headline": "Shopify Rewrites Core Storefront Engine in Rust",
+              "blurb": "Shopify transitioned its Storefront Renderer to Rust ahead of peak shopping season, delivering faster baseline response times and higher operational reliability across its merchant network.",
+              "url": "https://shopify.engineering/rust"
+            }
+          ]
+        },
+        {
+          "name": "Cybersecurity & Vulnerabilities",
+          "stories": [
+            {
+              "headline": "Active Exchange Zero-Day Exploited with No Fix for Legacy Servers",
+              "blurb": "Attackers are actively abusing a CVSS 9.3 cross-site scripting flaw in Microsoft Exchange OWA to hijack browser sessions, while legacy 2016 and 2019 installations will not receive a patch.",
+              "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+            },
+            {
+              "headline": "Compromised HashiCorp Release Keys Expose Supply Chain Risks",
+              "blurb": "Threat actors used hijacked bot credentials to push malicious code across 12 HashiCorp repositories, leaking sensitive CI/CD secrets and signing keys before being contained.",
+              "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+            },
+            {
+              "headline": "LG Energy Solution Halts Production Across 15 Battery Plants",
+              "blurb": "A major cyberattack forced LG Energy Solution to isolate its corporate networks and temporarily suspend global manufacturing operations across all 15 of its facilities.",
+              "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932"
+            },
+            {
+              "headline": "Lenovo Docking Station Flaw Enables Persistent Keystroke Attacks",
+              "blurb": "Security researchers discovered unauthenticated firmware access in popular Lenovo USB-C docks that allows attackers to turn dock hardware into rogue HID keyboards capable of injecting keystrokes into attached laptops.",
+              "url": "https://labs.infoguard.ch/posts/lenovo_docking_station_persistence/"
+            }
+          ]
+        },
+        {
+          "name": "Enterprise Cloud & System Design",
+          "stories": [
+            {
+              "headline": "ClickHouse Seeks $25 Billion Valuation in New Funding Round",
+              "blurb": "Open-source database creator ClickHouse is in negotiations for a new investment round led by Goldman Sachs that would evaluate the company at $25 billion amid booming real-time analytics demand.",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round"
+            },
+            {
+              "headline": "EU Slaps AWS and Azure with Cloud Gatekeeper Status",
+              "blurb": "European regulators officially designated AWS and Microsoft Azure as gatekeeper platforms under digital market regulations, introducing stricter interoperability and anti-lock-in mandates.",
+              "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268"
+            },
+            {
+              "headline": "Google Doubles Gemini API Pricing as Launch Discounts Expire",
+              "blurb": "Google ended initial promotional pricing for Gemini 4 Carbon and Argon models, doubling standard API token rates for enterprise developers using the platform for code generation.",
+              "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
+            },
+            {
+              "headline": "Embedding Accessibility Specs Directly into Design Systems",
+              "blurb": "Design engineers are moving beyond static styling to embed interactive focus state tokens and strict WCAG compliance checks straight into Figma and production design system libraries.",
+              "url": "https://www.sitepoint.com/from-figma-to-production-engineering-wcag-compliant-design-system-components-at-scale/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
