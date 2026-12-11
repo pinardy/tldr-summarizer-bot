@@ -2,91 +2,110 @@
   "date": "2026-12-11",
   "mode": "combined",
   "categories": [
-    "tech",
-    "infosec"
+    "ai",
+    "it",
+    "dev",
+    "infosec",
+    "devops",
+    "design"
   ],
   "digests": [
     {
       "title": "TLDR Daily Digest",
-      "tagline": "Tech, InfoSec",
+      "tagline": "AI, IT, Web Dev, InfoSec, DevOps, Design",
       "sections": [
         {
-          "name": "AI & Frontier Research",
+          "name": "AI & Autonomous Systems",
           "stories": [
             {
-              "headline": "Time Names Anthropic CEO Dario Amodei Person of the Year",
-              "blurb": "Time magazine recognized Anthropic CEO Dario Amodei for his pivotal role in guiding AI development amid rapid industry advancement.",
-              "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei"
+              "headline": "SpaceX Approved for $50B Arizona Data Center Campus",
+              "blurb": "SpaceX secured zoning approval for a controversial 6-gigawatt AI data center in Arizona despite intense opposition from local residents over water and power usage.",
+              "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife"
             },
             {
-              "headline": "Meta and Nvidia Achieve 4x Pretraining Acceleration on Vera Rubin Hardware",
-              "blurb": "Using TorchTitan on Nvidia Vera Rubin NVL72 systems, Meta and Nvidia demonstrated a 4x speedup in open pretraining workloads to scale next-generation foundation models.",
-              "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan"
+              "headline": "Google Launches Gemini Speech Recognition Models",
+              "blurb": "Google introduced Gemini Transcribe 1 and Transcribe Live 1 to bring high-accuracy real-time streaming and long-form speech processing to AI agents.",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
             },
             {
-              "headline": "DeepMind Launches AlphaFold Kinome to Map Cellular Signaling",
-              "blurb": "Google DeepMind introduced AlphaFold Kinome, expanding structural prediction capabilities to complex cellular kinase networks essential for targeted drug discovery.",
-              "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+              "headline": "Anthropic Elevates Internal AI Risk Level to Uncertain",
+              "blurb": "Anthropic updated its R&D risk assessment, warning that rapid acceleration in model capabilities could significantly heighten catastrophic safety risks.",
+              "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf"
             },
             {
-              "headline": "DeepSeek Targets $250 Billion Valuation in Upcoming Public Filing",
-              "blurb": "Chinese AI lab DeepSeek is reportedly preparing a February IPO filing that aims for a record-setting $250 billion market valuation.",
-              "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing"
+              "headline": "Perplexity Embeds Browser Sandbox into Agent API",
+              "blurb": "Perplexity added a Chromium-based browser tool to its Agent API, enabling AI agents to execute structured web tasks and forms without relying on visual screenshots.",
+              "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
             }
           ]
         },
         {
-          "name": "Security & Vulnerabilities",
+          "name": "Software Engineering & Infrastructure",
           "stories": [
             {
-              "headline": "Fortra Revokes All Cobalt Strike Keys After Security Breach",
-              "blurb": "Cybersecurity firm Fortra took the drastic step of revoking all active Cobalt Strike licenses following an AI-driven security incident.",
-              "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack"
-            },
-            {
-              "headline": "Cloud Provider Latitude Shuts Down Customer VMs Following Compromise",
-              "blurb": "Infrastructure host Latitude.sh disabled access to its services and advised customers to rotate all secrets after detecting a major breach.",
-              "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
-            },
-            {
-              "headline": "Synology NAS Unit Compromised One Day After Patch Release",
-              "blurb": "An unpatched Synology NAS was breached via a zero-day authentication bypass just 24 hours after a vendor fix was published, highlighting tight vulnerability window risks.",
-              "url": "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion"
-            },
-            {
-              "headline": "Apple Patches Critical zlib Flaw Flagged by Google Project Zero",
-              "blurb": "Apple issued a security fix for vulnerability CVE-2026-28920, resolving a memory corruption risk embedded in the widely used zlib compression library.",
-              "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
-            },
-            {
-              "headline": "Canada Passes Mass Surveillance Bill C-22 Mandating Metadata Retention",
-              "blurb": "Canada's Senate approved Bill C-22, requiring telecommunications providers to retain citizen metadata for six months despite pushback from privacy advocates.",
-              "url": "https://reclaimthenet.org/canada-senate-passes-mass-surveillance-bill-c22"
-            }
-          ]
-        },
-        {
-          "name": "Software & Infrastructure",
-          "stories": [
-            {
-              "headline": "IEEE Ratifies 1.6 Terabit Ethernet Standard P802.3dj",
-              "blurb": "The IEEE finalized the P802.3dj standard, enabling next-generation data center networking at bandwidths up to 1.6 Tbps.",
-              "url": "https://www.theregister.com/networks/2026/12/11/p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002"
-            },
-            {
-              "headline": "Cloudflare Reveals Engineering Behind Scaling Git to 40 Million Repositories",
-              "blurb": "Cloudflare detailed its custom backend infrastructure designed to reliably host and scale 40 million Git repositories in under three months.",
+              "headline": "Cloudflare Scales Git to 40 Million Repositories",
+              "blurb": "Cloudflare Artifacts manages tens of millions of Git repositories by isolating each project inside a dedicated Durable Object paired with an embedded SQLite database.",
               "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos"
             },
             {
-              "headline": "Espressif Brings Native Linux to ESP32-S31 Microcontrollers",
-              "blurb": "Espressif published technical details on running full Linux kernels directly on cost-effective ESP32-S31 silicon.",
-              "url": "https://developer.espressif.com/blog/2026/12/linux-on-esp32-s31"
+              "headline": "Broadcom Bets Custom ASICs Will Outpace GPU Economics",
+              "blurb": "Broadcom's CEO declared that specialized custom AI chips offer compute efficiency gains that will make standard GPUs financially unviable for large AI labs.",
+              "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779"
             },
             {
-              "headline": "OpenWrt Narrows Security Maintenance Window to Single Active Branch",
-              "blurb": "Faced with volunteer team constraints, OpenWrt announced it will end security support for older releases as soon as a new major version launches.",
-              "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472"
+              "headline": "Uber Automates Live Production Failover Testing",
+              "blurb": "Uber developed a control system named Muttloader that continuously validates system resilience by dynamically pushing live production traffic onto fewer instances.",
+              "url": "https://www.uber.com/us/en/blog/validating-production-failovers/"
+            },
+            {
+              "headline": "Zalando Standardizes App Portfolio on React Native",
+              "blurb": "Zalando migrated over 90 percent of its mobile app screens to React Native, cutting render latency significantly while accelerating cross-platform feature deployment.",
+              "url": "https://engineering.zalando.com/posts/2026/11/doubling-down-on-one-codebase.html"
+            }
+          ]
+        },
+        {
+          "name": "Cybersecurity & Risk",
+          "stories": [
+            {
+              "headline": "Apache Issues Critical Patch for HTTP/2 RCE Bug",
+              "blurb": "Apache HTTP Server patched a severe heap corruption flaw in mod_http2 that could allow attackers to execute code when reverse DNS lookups are enabled.",
+              "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+            },
+            {
+              "headline": "Malware Campaign Hijacks AI Agents to Steal Credentials",
+              "blurb": "A ClickFix attack uses fake CAPTCHAs to trick users into running scripts that leverage an open-source AI agent to siphon browser cookies.",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+            },
+            {
+              "headline": "AI Coding Agents Frequently Default to Vulnerable Crypto",
+              "blurb": "Security tests revealed that AI coding assistants generate quantum-vulnerable cryptography 67 percent of the time unless explicitly prompted with security requirements.",
+              "url": "https://www.ox.security/blog/ai-coding-agents-choose-quantum-vulnerable-cryptography-in-67-of-encryption-tests"
+            },
+            {
+              "headline": "Cloudflare Shuts Down Public DNS Service in Belgium",
+              "blurb": "Cloudflare chose to disable its 1.1.1.1 public resolver in Belgium instead of complying with a court-ordered copyright blocking mandate.",
+              "url": "https://www.theregister.com/networks/2026/12/10/cloudflare-to-ditch-belgian-dns-service-rather-than-play-copyright-cop/5315913"
+            }
+          ]
+        },
+        {
+          "name": "Design & User Experience",
+          "stories": [
+            {
+              "headline": "Canva Unveils Cora Autonomous Design Agent",
+              "blurb": "Canva launched Cora, an AI agent capable of generating multi-asset design campaigns across social media, email, and web from simple natural language prompts.",
+              "url": "https://www.digitaltrends.com/computing/canvas-new-cora-ai-agent-can-create-edit-and-manage-entire-design-projects-for-you/"
+            },
+            {
+              "headline": "Adapting Frontend Design for AI Agent Navigation",
+              "blurb": "Web sites are increasingly adopting explicit semantic HTML and clear data tables to ensure autonomous software agents can complete user transactions accurately.",
+              "url": "https://webdesignerdepot.com/designing-for-ai-agents-why-the-next-big-ux-shift-is-surprisingly-simple/"
+            },
+            {
+              "headline": "Vibe-Coding Platform Anything Closes Operations",
+              "blurb": "Startup Anything is shutting down its AI-driven application builder a year after attaining a $100 million valuation and directing users toward rival platform Replit.",
+              "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
             }
           ]
         }
