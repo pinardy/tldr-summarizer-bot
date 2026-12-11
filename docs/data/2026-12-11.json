@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-11",
+  "mode": "combined",
+  "categories": [
+    "tech",
+    "infosec"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech, InfoSec",
+      "sections": [
+        {
+          "name": "AI & Frontier Research",
+          "stories": [
+            {
+              "headline": "Time Names Anthropic CEO Dario Amodei Person of the Year",
+              "blurb": "Time magazine recognized Anthropic CEO Dario Amodei for his pivotal role in guiding AI development amid rapid industry advancement.",
+              "url": "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei"
+            },
+            {
+              "headline": "Meta and Nvidia Achieve 4x Pretraining Acceleration on Vera Rubin Hardware",
+              "blurb": "Using TorchTitan on Nvidia Vera Rubin NVL72 systems, Meta and Nvidia demonstrated a 4x speedup in open pretraining workloads to scale next-generation foundation models.",
+              "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan"
+            },
+            {
+              "headline": "DeepMind Launches AlphaFold Kinome to Map Cellular Signaling",
+              "blurb": "Google DeepMind introduced AlphaFold Kinome, expanding structural prediction capabilities to complex cellular kinase networks essential for targeted drug discovery.",
+              "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+            },
+            {
+              "headline": "DeepSeek Targets $250 Billion Valuation in Upcoming Public Filing",
+              "blurb": "Chinese AI lab DeepSeek is reportedly preparing a February IPO filing that aims for a record-setting $250 billion market valuation.",
+              "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing"
+            }
+          ]
+        },
+        {
+          "name": "Security & Vulnerabilities",
+          "stories": [
+            {
+              "headline": "Fortra Revokes All Cobalt Strike Keys After Security Breach",
+              "blurb": "Cybersecurity firm Fortra took the drastic step of revoking all active Cobalt Strike licenses following an AI-driven security incident.",
+              "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack"
+            },
+            {
+              "headline": "Cloud Provider Latitude Shuts Down Customer VMs Following Compromise",
+              "blurb": "Infrastructure host Latitude.sh disabled access to its services and advised customers to rotate all secrets after detecting a major breach.",
+              "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
+            },
+            {
+              "headline": "Synology NAS Unit Compromised One Day After Patch Release",
+              "blurb": "An unpatched Synology NAS was breached via a zero-day authentication bypass just 24 hours after a vendor fix was published, highlighting tight vulnerability window risks.",
+              "url": "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion"
+            },
+            {
+              "headline": "Apple Patches Critical zlib Flaw Flagged by Google Project Zero",
+              "blurb": "Apple issued a security fix for vulnerability CVE-2026-28920, resolving a memory corruption risk embedded in the widely used zlib compression library.",
+              "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
+            },
+            {
+              "headline": "Canada Passes Mass Surveillance Bill C-22 Mandating Metadata Retention",
+              "blurb": "Canada's Senate approved Bill C-22, requiring telecommunications providers to retain citizen metadata for six months despite pushback from privacy advocates.",
+              "url": "https://reclaimthenet.org/canada-senate-passes-mass-surveillance-bill-c22"
+            }
+          ]
+        },
+        {
+          "name": "Software & Infrastructure",
+          "stories": [
+            {
+              "headline": "IEEE Ratifies 1.6 Terabit Ethernet Standard P802.3dj",
+              "blurb": "The IEEE finalized the P802.3dj standard, enabling next-generation data center networking at bandwidths up to 1.6 Tbps.",
+              "url": "https://www.theregister.com/networks/2026/12/11/p8023dj-standard-spins-ethernet-to-16-terabits-per-second/5316002"
+            },
+            {
+              "headline": "Cloudflare Reveals Engineering Behind Scaling Git to 40 Million Repositories",
+              "blurb": "Cloudflare detailed its custom backend infrastructure designed to reliably host and scale 40 million Git repositories in under three months.",
+              "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos"
+            },
+            {
+              "headline": "Espressif Brings Native Linux to ESP32-S31 Microcontrollers",
+              "blurb": "Espressif published technical details on running full Linux kernels directly on cost-effective ESP32-S31 silicon.",
+              "url": "https://developer.espressif.com/blog/2026/12/linux-on-esp32-s31"
+            },
+            {
+              "headline": "OpenWrt Narrows Security Maintenance Window to Single Active Branch",
+              "blurb": "Faced with volunteer team constraints, OpenWrt announced it will end security support for older releases as soon as a new major version launches.",
+              "url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
