@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-14",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Models",
+          "stories": [
+            {
+              "headline": "OpenAI Unveils GPT-6.3 Astra",
+              "blurb": "OpenAI launched its latest model iteration featuring persistent state and improved multimodal synthesis, advancing real-time agentic and creative workflows.",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+            },
+            {
+              "headline": "OpenAI Claims AI Proofs for Major Mathematical Conjectures",
+              "blurb": "OpenAI released papers detailing Lean-verified proofs for long-standing math problems, signaling AI's transition into automated formal scientific discovery.",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+            },
+            {
+              "headline": "Chip-Backed Debt Financing Surpasses $200 Billion for AI Infrastructure",
+              "blurb": "Financial institutions are leveraging GPU assets as collateral at record volumes to fund massive data center expansion.",
+              "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1"
+            },
+            {
+              "headline": "AI Chipmaker Etched Targets $40 Billion Valuation in New Raise",
+              "blurb": "Khosla Ventures is leading a fresh funding round that skyrockets the specialized AI silicon startup's valuation amidst intense market demand.",
+              "url": "https://www.wsj.com/pro/venture-capital/new-funding-round-led-by-khosla-ventures-would-value-chip-startup-etched-at-40-billion-b811d742"
+            }
+          ]
+        },
+        {
+          "name": "Software & Infrastructure",
+          "stories": [
+            {
+              "headline": "Azure Storage Outage Disrupts Cloud Services Across 37 Regions",
+              "blurb": "A widespread Microsoft Azure outage brought down storage components and dependent downstream cloud infrastructure globally.",
+              "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267"
+            },
+            {
+              "headline": "Safe C and Safe C++ Introduce Compile-Time Memory Protection",
+              "blurb": "New extensions aim to deliver memory safety guarantees directly within existing C and C++ toolchains without requiring a language migration.",
+              "url": "https://safe-c-project.github.io"
+            },
+            {
+              "headline": "Cloudflare Open-Sources High-Performance Infire Rust LLM Engine",
+              "blurb": "Cloudflare published its Rust-based inference engine to reduce memory overhead and latency for serving models at scale.",
+              "url": "https://blog.cloudflare.com/open-sourcing-infire"
+            },
+            {
+              "headline": "Data Center Cooling Startup Secures $320 Million",
+              "blurb": "A hardware startup founded by former SpaceX engineers raised major capital to deploy advanced heat pump technology for high-density compute facilities.",
+              "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers"
+            },
+            {
+              "headline": "Gravity Linux Delivers Vulkan 1.4 and Full Support for Apple M4 Hardware",
+              "blurb": "Linux kernel and graphics driver progress brings high-performance native desktop Linux functionality to modern Apple Silicon devices.",
+              "url": "https://gravitylinux.org/blog/m4-release"
+            }
+          ]
+        },
+        {
+          "name": "Hardware, Security & Policy",
+          "stories": [
+            {
+              "headline": "RISC-V Architecture Ratified as ISO/IEC International Standard",
+              "blurb": "The open-source RISC-V instruction set achieved official ISO/IEC status, providing formal global standardization for enterprise and industrial adoption.",
+              "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard"
+            },
+            {
+              "headline": "Investigation Exposes Networks Diverting Restricted Nvidia GPUs to China",
+              "blurb": "C4ADS documented shell companies circumventing export controls to funnel advanced AI hardware, escalating U.S. regulatory scrutiny.",
+              "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg"
+            },
+            {
+              "headline": "Automated AI Exploits Outpace Enterprise Vulnerability Remediation",
+              "blurb": "With median patch times rising to 43 days, AI-driven discovery is creating widening security gaps that necessitate automated patch remediation.",
+              "url": "https://tldr.tech/blog/security-at-machine-speed-gitlab"
+            },
+            {
+              "headline": "Researchers Urge Bitcoin to Abandon secp256k1 Curve Over Quantum Threats",
+              "blurb": "Cryptographers are calling for an immediate migration to post-quantum signature schemes to protect Bitcoin transactions against future decryption capabilities.",
+              "url": "https://delvingbitcoin.org/t/why-bitcoin-needs-to-move-off-secp256k1-quickly/3588"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
