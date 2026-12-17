@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-17",
+  "mode": "per-newsletter",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Tech — 2026-12-17",
+      "tagline": "Get the free daily email with summaries of the most interesting stories in startups, tech, and programming.",
+      "sections": [
+        {
+          "name": "",
+          "stories": [
+            {
+              "headline": "From Task Driven Agents to Goal Driven Agent Teams",
+              "blurb": "Sponsor tldr.tech/blog A single agent handles clear tasks well. When you hand it a big goal, it can fall apart. Learn how a coordinator agent plans the work, hands tasks to specialist agents, and keeps going until the goal is met. Read the article here. →",
+              "url": "https://tldr.tech/blog/task-driven-to-goal-driven-agents-azure"
+            }
+          ]
+        },
+        {
+          "name": "From Task Driven Agents to Goal Driven Agent Teams",
+          "stories": [
+            {
+              "headline": "Advancing frontier cyber defense with Gemini Titanium",
+              "blurb": "blog.google 9 min read",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense?linkId=64670165"
+            }
+          ]
+        },
+        {
+          "name": "Advancing frontier cyber defense with Gemini Titanium",
+          "stories": [
+            {
+              "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+              "blurb": "blog.google 6 min read",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
+            }
+          ]
+        },
+        {
+          "name": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "stories": [
+            {
+              "headline": "Perplexity reports single Hydra agent ranked first among open-weight models in Vals AI evaluation",
+              "blurb": "x.com 1 min read",
+              "url": "https://x.com/perplexity_ai/status/2133248476440117552"
+            }
+          ]
+        },
+        {
+          "name": "Perplexity reports single Hydra agent ranked first among open-weight models in Vals AI evaluation",
+          "stories": [
+            {
+              "headline": "Google agrees to $1 billion FTC settlement over children’s AI privacy",
+              "blurb": "blog.google 1 min read",
+              "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls"
+            }
+          ]
+        },
+        {
+          "name": "Google agrees to $1 billion FTC settlement over children’s AI privacy",
+          "stories": [
+            {
+              "headline": "Expanding the Horizon of Physical Autonomy",
+              "blurb": "pi.website 11 min read",
+              "url": "https://www.pi.website/blog/pi1"
+            }
+          ]
+        },
+        {
+          "name": "Expanding the Horizon of Physical Autonomy",
+          "stories": [
+            {
+              "headline": "Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year",
+              "blurb": "databricks.com 6 min read",
+              "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+            }
+          ]
+        },
+        {
+          "name": "Databricks Surpasses $8 Billion Revenue Run-Rate, Growing >70% Year-Over-Year",
+          "stories": [
+            {
+              "headline": "SpaceX developing in-house AI chip with Broadcom, sources say",
+              "blurb": "thehindubusinessline.com 1 min read",
+              "url": "https://www.thehindubusinessline.com/info-tech/spacex-developing-in-house-ai-chip-with-broadcom-sources-say/article71825492.ece"
+            }
+          ]
+        },
+        {
+          "name": "SpaceX developing in-house AI chip with Broadcom, sources say",
+          "stories": [
+            {
+              "headline": "Patrick and John Collison on OpenRouter and the future of Stripe",
+              "blurb": "sources.news 13 min read",
+              "url": "https://sources.news/p/patrick-john-collison-ai-openrouter-future-stripe"
+            }
+          ]
+        },
+        {
+          "name": "Patrick and John Collison on OpenRouter and the future of Stripe",
+          "stories": [
+            {
+              "headline": "The End of Anna's Archive",
+              "blurb": "annas-archive.gl 1 min read",
+              "url": "https://annas-archive.gl"
+            }
+          ]
+        },
+        {
+          "name": "The End of Anna's Archive",
+          "stories": [
+            {
+              "headline": "Testing the limits of inference scaling for research mathematics",
+              "blurb": "epoch.ai 23 min read",
+              "url": "https://epoch.ai/publications/inference-scaling-research-mathematics"
+            }
+          ]
+        },
+        {
+          "name": "Testing the limits of inference scaling for research mathematics",
+          "stories": [
+            {
+              "headline": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+              "blurb": "siliconangle.com 4 min read",
+              "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding"
+            }
+          ]
+        },
+        {
+          "name": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B in funding",
+          "stories": [
+            {
+              "headline": "Replit Buys Small Coding Rival, Paying $6.5 Million Per Employee",
+              "blurb": "theinformation.com 1 min read",
+              "url": "https://www.theinformation.com/articles/replit-buys-small-coding-rival-paying-6-5-million-per-employee"
+            }
+          ]
+        },
+        {
+          "name": "Replit Buys Small Coding Rival, Paying $6.5 Million Per Employee",
+          "stories": [
+            {
+              "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+              "blurb": "cnbc.com 2 min read",
+              "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html"
+            }
+          ]
+        },
+        {
+          "name": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+          "stories": [
+            {
+              "headline": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026",
+              "blurb": "bloomberg.com 1 min read",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-16/goldman-apollo-weigh-17-billion-chip-debt-deal-for-anthropic"
+            }
+          ]
+        },
+        {
+          "name": "Sources: Anthropic is in talks with lenders to raise ~$17B to buy chips from Nvidia, the first such deal out of a $500B partnership Nvidia announced in 2026",
+          "stories": [
+            {
+              "headline": "Scale and CAIS launch Humanity’s Last Exam AI benchmark",
+              "blurb": "labs.scale.com 5 min read",
+              "url": "https://labs.scale.com/leaderboard/humanitys_last_exam_preview"
+            }
+          ]
+        },
+        {
+          "name": "Scale and CAIS launch Humanity’s Last Exam AI benchmark",
+          "stories": [
+            {
+              "headline": "OpenAI faces resistance from banks in bid for additional credit: report",
+              "blurb": "dealstreetasia.com 2 min read",
+              "url": "https://www.dealstreetasia.com/stories/openai-faces-resistance-from-banks-in-bid-for-additional-credit-504251"
+            }
+          ]
+        },
+        {
+          "name": "OpenAI faces resistance from banks in bid for additional credit: report",
+          "stories": [
+            {
+              "headline": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+              "blurb": "seclists.org 2 min read",
+              "url": "https://seclists.org/oss-sec/2026/q4/1214"
+            }
+          ]
+        },
+        {
+          "name": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+          "stories": [
+            {
+              "headline": "Micron and Apple expand partnership with American-made memory",
+              "blurb": "apple.com 1 min read",
+              "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory"
+            }
+          ]
+        },
+        {
+          "name": "Micron and Apple expand partnership with American-made memory",
+          "stories": [
+            {
+              "headline": "State AGs say they don’t need new laws to rein in frontier AI",
+              "blurb": "techcrunch.com 5 min read",
+              "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai"
+            }
+          ]
+        },
+        {
+          "name": "State AGs say they don’t need new laws to rein in frontier AI",
+          "stories": [
+            {
+              "headline": "Introducing Muse Video 2 and Muse Image 2",
+              "blurb": "research.meta.ai 3 min read",
+              "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+            }
+          ]
+        },
+        {
+          "name": "Introducing Muse Video 2 and Muse Image 2",
+          "stories": [
+            {
+              "headline": "Ramp’s valuation nearly doubles in six months with $3B raise",
+              "blurb": "techcrunch.com 3 min read",
+              "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise"
+            }
+          ]
+        },
+        {
+          "name": "Ramp’s valuation nearly doubles in six months with $3B raise",
+          "stories": [
+            {
+              "headline": "Sergey Brin’s remaking of Google",
+              "blurb": "ft.com 1 min read",
+              "url": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1"
+            }
+          ]
+        },
+        {
+          "name": "Sergey Brin’s remaking of Google",
+          "stories": [
+            {
+              "headline": "Cyera Series H Funding Announcement",
+              "blurb": "cyera.com 5 min read",
+              "url": "https://www.cyera.com/blog/building-agentic-enterprise-security-brain"
+            }
+          ]
+        },
+        {
+          "name": "Cyera Series H Funding Announcement",
+          "stories": [
+            {
+              "headline": "Former Anthropic safety lead alleges Claude Opus 4 shipped with weakened safeguards",
+              "blurb": "mrinank.substack.com 12 min read",
+              "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy"
+            }
+          ]
+        },
+        {
+          "name": "Former Anthropic safety lead alleges Claude Opus 4 shipped with weakened safeguards",
+          "stories": [
+            {
+              "headline": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+              "blurb": "cnbc.com 1 min read",
+              "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html"
+            }
+          ]
+        },
+        {
+          "name": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "stories": [
+            {
+              "headline": "Electronic Arts to become part of Savvy Entertainment",
+              "blurb": "gamesindustry.biz 2 min read",
+              "url": "https://www.gamesindustry.biz/electronic-arts-to-become-part-of-savvy-entertainment"
+            }
+          ]
+        },
+        {
+          "name": "Electronic Arts to become part of Savvy Entertainment",
+          "stories": [
+            {
+              "headline": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business",
+              "blurb": "investors.applovin.com 8 min read",
+              "url": "https://investors.applovin.com/news/news-details/2026/AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-27-50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business/default.aspx"
+            }
+          ]
+        },
+        {
+          "name": "AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business",
+          "stories": [
+            {
+              "headline": "Cognition is acquiring Zellic and V12",
+              "blurb": "cognition.com 1 min read",
+              "url": "https://cognition.com/blog/zellic-joining-cognition"
+            }
+          ]
+        },
+        {
+          "name": "Cognition is acquiring Zellic and V12",
+          "stories": [
+            {
+              "headline": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+              "blurb": "arxiv.org 1 min read",
+              "url": "https://arxiv.org/abs/2612.26854"
+            }
+          ]
+        },
+        {
+          "name": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+          "stories": [
+            {
+              "headline": "Character.ai Chatbot Platform Cleared for Bankruptcy Sale",
+              "blurb": "wsj.com 1 min read",
+              "url": "https://www.wsj.com/pro/bankruptcy/character-ai-chatbot-platform-cleared-for-bankruptcy-sale-34193bd6"
+            }
+          ]
+        },
+        {
+          "name": "Character.ai Chatbot Platform Cleared for Bankruptcy Sale",
+          "stories": [
+            {
+              "headline": "In-Repo docs/ Directories Rot at Factory Speed",
+              "blurb": "jduncan.io 11 min read",
+              "url": "https://jduncan.io/blog/2026-12-16-human-vs-agent-documentation"
+            }
+          ]
+        },
+        {
+          "name": "In-Repo docs/ Directories Rot at Factory Speed",
+          "stories": [
+            {
+              "headline": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests",
+              "blurb": "x.com 13 min read",
+              "url": "https://x.com/ubereng/status/2133247173173408237"
+            }
+          ]
+        },
+        {
+          "name": "Uber SWE Benchmark: Scoring Coding Agents on Our Own Merged Pull Requests",
+          "stories": [
+            {
+              "headline": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+              "blurb": "wired.com 7 min read",
+              "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets"
+            }
+          ]
+        },
+        {
+          "name": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+          "stories": [
+            {
+              "headline": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+              "blurb": "arxiv.org 88 min read",
+              "url": "https://arxiv.org/abs/2612.27214"
+            }
+          ]
+        },
+        {
+          "name": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+          "stories": [
+            {
+              "headline": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+              "blurb": "techcrunch.com 1 min read",
+              "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff"
+            }
+          ]
+        },
+        {
+          "name": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+          "stories": [
+            {
+              "headline": "Decentralized Serving of 1T+ Models on Consumer Hardware",
+              "blurb": "pluralis.ai 60 min read",
+              "url": "https://pluralis.ai/blog/decentralized-serving-of-1t-models"
+            }
+          ]
+        },
+        {
+          "name": "Decentralized Serving of 1T+ Models on Consumer Hardware",
+          "stories": [
+            {
+              "headline": "Advancing the Model Hardware Standard with Arm",
+              "blurb": "anthropic.com 1 min read",
+              "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+            }
+          ]
+        },
+        {
+          "name": "Advancing the Model Hardware Standard with Arm",
+          "stories": [
+            {
+              "headline": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+              "blurb": "theregister.com 3 min read",
+              "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845"
+            }
+          ]
+        },
+        {
+          "name": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+          "stories": [
+            {
+              "headline": "How Higgsfield built a fast-growing business around AI video",
+              "blurb": "techcrunch.com 5 min read",
+              "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video"
+            }
+          ]
+        },
+        {
+          "name": "How Higgsfield built a fast-growing business around AI video",
+          "stories": [
+            {
+              "headline": "X Money expands to free accounts in the US with Apple Pay support",
+              "blurb": "9to5mac.com 2 min read",
+              "url": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay"
+            }
+          ]
+        },
+        {
+          "name": "X Money expands to free accounts in the US with Apple Pay support",
+          "stories": [
+            {
+              "headline": "Keyhole: Fast inference for models larger than your GPU's memory",
+              "blurb": "github.com 7 min read",
+              "url": "https://github.com/iTroy0/Keyhole"
+            }
+          ]
+        },
+        {
+          "name": "Keyhole: Fast inference for models larger than your GPU's memory",
+          "stories": [
+            {
+              "headline": "Formally Verifying OpenSSL - Technical Report",
+              "blurb": "axiommath.ai 3 min read",
+              "url": "https://axiommath.ai/research/technical-report-openssl"
+            }
+          ]
+        },
+        {
+          "name": "Formally Verifying OpenSSL - Technical Report",
+          "stories": [
+            {
+              "headline": "raven-1: a model for evaluating agent trajectories",
+              "blurb": "langchain.com 5 min read",
+              "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories"
+            }
+          ]
+        },
+        {
+          "name": "raven-1: a model for evaluating agent trajectories",
+          "stories": [
+            {
+              "headline": "ByteDance chip executive Shi Yunfeng plans AI inference startup",
+              "blurb": "kr-asia.com 4 min read",
+              "url": "https://kr-asia.com/bytedance-chip-executive-shi-yunfeng-plans-ai-inference-startup"
+            }
+          ]
+        },
+        {
+          "name": "ByteDance chip executive Shi Yunfeng plans AI inference startup",
+          "stories": [
+            {
+              "headline": "Tesla kicks off regulatory push to bring robotaxi service to California",
+              "blurb": "techcrunch.com 3 min read",
+              "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california"
+            }
+          ]
+        },
+        {
+          "name": "Tesla kicks off regulatory push to bring robotaxi service to California",
+          "stories": [
+            {
+              "headline": "The Rise of Agentic Protectionism",
+              "blurb": "vccafe.com 4 min read",
+              "url": "https://www.vccafe.com/agentic-protectionism"
+            }
+          ]
+        },
+        {
+          "name": "The Rise of Agentic Protectionism",
+          "stories": [
+            {
+              "headline": "Building AI agents with Angie Jones",
+              "blurb": "newsletter.pragmaticengineer.com 15 min read",
+              "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones"
+            }
+          ]
+        },
+        {
+          "name": "Building AI agents with Angie Jones",
+          "stories": [
+            {
+              "headline": "The Dire State of Developer Education",
+              "blurb": "vale.rocks 13 min read",
+              "url": "https://vale.rocks/posts/dire-developer-education-state"
+            }
+          ]
+        },
+        {
+          "name": "The Dire State of Developer Education",
+          "stories": [
+            {
+              "headline": "How ChatGPT Memory Works and Where to See What It Saved About You",
+              "blurb": "bloomberg.com 13 min read",
+              "url": "https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data"
+            }
+          ]
+        },
+        {
+          "name": "How ChatGPT Memory Works and Where to See What It Saved About You",
+          "stories": [
+            {
+              "headline": "Snap’s SPECS Show Standalone AR Glasses Work, Just Not for Everyone Yet",
+              "blurb": "moorinsightsstrategy.com 11 min read",
+              "url": "https://moorinsightsstrategy.com/field-notes/snaps-specs-show-standalone-ar-glasses-work-just-not-for-everyone-yet"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
