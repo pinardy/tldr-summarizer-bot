@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-19",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Model Frontier",
+          "stories": [
+            {
+              "headline": "AI Proposes Proof for Valiant's 47-Year-Old Conjecture",
+              "blurb": "An AI system has formulated a mathematical proof for a long-standing conjecture proposed by Leslie Valiant, marking a major breakthrough in automated scientific discovery.",
+              "url": "https://phys.org/news/2026-12-ai-proof-valiant-year-conjecture.html"
+            },
+            {
+              "headline": "Mistral Unveils Mistral 5 Nano and Flash",
+              "blurb": "Mistral AI has launched two lightweight model variants engineered for high-throughput, low-latency workloads on edge devices and cost-sensitive cloud deployments.",
+              "url": "https://mistral.ai/news/mistral-5"
+            },
+            {
+              "headline": "Physical Intelligence Secures $1.5B for General-Purpose Robotics",
+              "blurb": "Robotics startup Physical Intelligence raised $1.5 billion in funding to accelerate the development of universal AI brains for real-world physical systems.",
+              "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding"
+            },
+            {
+              "headline": "Anthropic Expands Safeguards for Frontier AI Research",
+              "blurb": "Anthropic updated its AI safety protocols to establish stronger containment controls and risk mitigation for increasingly autonomous frontier models.",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            }
+          ]
+        },
+        {
+          "name": "Dev Tools & Software Engineering",
+          "stories": [
+            {
+              "headline": "Perplexity Launches Agentic Coding Environment for Engineers",
+              "blurb": "Perplexity for Engineering brings multi-environment coding assistance across local and cloud setups, allowing developers to switch underlying models mid-task.",
+              "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+            },
+            {
+              "headline": "Replit Acquires Open-Source Coding Agent Project Cline",
+              "blurb": "Replit completed its largest acquisition to date by absorbing autonomous coding assistant project Cline to expand its integrated AI development workflows.",
+              "url": "https://x.com/replit/status/2133233042080883161"
+            },
+            {
+              "headline": "Designing Architecture for the Agentic API Era",
+              "blurb": "A deep dive into how software interfaces are shifting from developer-focused REST endpoints to autonomous agent-friendly protocols.",
+              "url": "https://a16z.com/stripe-the-apis-of-the-future"
+            },
+            {
+              "headline": "A Critical Analysis of Flaws in AI Benchmarks",
+              "blurb": "Tech veteran Hamel Husain outlines structural pitfalls in modern LLM benchmarks and offers practical guidance for building domain-specific evaluations.",
+              "url": "https://hamel.dev/blog/posts/benchmarks"
+            }
+          ]
+        },
+        {
+          "name": "Security, Data & Infrastructure",
+          "stories": [
+            {
+              "headline": "Google Introduces Gemini Titanium for Cybersecurity",
+              "blurb": "Google announced Gemini Titanium, a specialized model designed to automate defensive cyber operations, threat analysis, and vulnerability remediation.",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense?linkId=64670165"
+            },
+            {
+              "headline": "Databricks Crosses $8B Revenue Run-Rate",
+              "blurb": "Data lakehouse leader Databricks surpassed an $8 billion annual revenue run-rate driven by growing enterprise adoption of data pipelines and custom AI tooling.",
+              "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year"
+            },
+            {
+              "headline": "Microsoft Accelerates Post-Quantum Cryptography Migration",
+              "blurb": "Microsoft issued updated guidance and platform updates to assist enterprises in transitioning legacy systems to quantum-resistant encryption standards.",
+              "url": "https://aka.ms/QSP/Update/Dec2026"
+            },
+            {
+              "headline": "FBI Warns of North Korean Front Companies Targeting Crypto Firms",
+              "blurb": "State-sponsored hacking group TraderTraitor established fake firms to infiltrate crypto organizations as total illicit thefts approach $8 billion.",
+              "url": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080"
+            },
+            {
+              "headline": "Micron Commits $25B to US High-Bandwidth Memory Packaging",
+              "blurb": "Micron announced a major domestic facility investment in New York to manufacture high-bandwidth memory essential for next-generation AI accelerators.",
+              "url": "https://www.micron.com/about/press/news/micron-to-invest-25-billion-in-marcy-new-york-for-its-first-us-advanced-packaging-site-for-high-bandwidth-memory"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
