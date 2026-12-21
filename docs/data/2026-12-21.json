@@ -1,96 +1,713 @@
 {
   "date": "2026-12-21",
-  "mode": "combined",
+  "mode": "per-newsletter",
   "categories": [
-    "tech"
+    "ai",
+    "it",
+    "dev",
+    "infosec",
+    "devops",
+    "design",
+    "data"
   ],
   "digests": [
     {
-      "title": "TLDR Daily Digest",
-      "tagline": "Tech",
+      "title": "TLDR AI — 2026-12-21",
+      "tagline": "Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥",
       "sections": [
         {
-          "name": "AI & Models",
+          "name": "Headlines & Launches",
           "stories": [
             {
-              "headline": "Sage-A1.5-27B Claims Top GAIA Benchmark Spot",
-              "blurb": "A new open-weights 27B parameter model scored 93.2 on the GAIA benchmark, outperforming leading proprietary models and signaling rapid open-source capability gains.",
-              "url": "https://huggingface.co/InternScience/Sage-A1.5-27B"
+              "headline": "Gemini Helium (7 minute read)",
+              "blurb": "Google has released Gemini Helium, a fast, low-cost model built for high-volume workloads, coding, and multi-step tasks. It scored 55 on the Artificial Analysis Intelligence Index at its highest thinking setting, tying Opus 5.5.",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
             },
             {
-              "headline": "OpenAI Claims Formal Lean Proof of Millennium-Tier Math Conjecture",
-              "blurb": "OpenAI published research claiming a verified Lean proof for the Birch–Swinnerton-Dyer rank conjecture, demonstrating AI's growing role in formal mathematical discovery.",
+              "headline": "Meta's Muse Glimmer 1.5 (4 minute read)",
+              "blurb": "Muse Glimmer 1.5 is an open 30-billion-parameter model for coding and agent tasks that runs on a single consumer GPU. Meta calls it the best model of its size that can run locally. The company has also open-sourced muse-inference, an engine for running the model on a Mac or PC.",
+              "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+            },
+            {
+              "headline": "GPT-Live-1.2 with Full-Duplex Video (7 minute read)",
+              "blurb": "GPT-Live-1.2 is a voice model from OpenAI that can listen, speak, and see through a camera or shared screen at the same time. It matched or beat every other tested model on four of five video benchmarks.",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+            }
+          ]
+        },
+        {
+          "name": "Deep Dives & Analysis",
+          "stories": [
+            {
+              "headline": "How OpenAI built streamed Intelligent UI inside ChatGPT (18 minute read)",
+              "blurb": "OpenAI built Intelligent UI so ChatGPT can answer with an interface designed for that answer, after Markdown proved limited to text and inline HTML proved too slow to generate and awkward inside mobile apps. The model composes each interface from low-level components in JSX, with interactivity through JavaScript, and a new server-side compiler, client runtime, and platform-native renderers turn it into an answer that streams as it is written.",
+              "url": "https://openai.com/index/how-we-built-intelligent-ui/"
+            },
+            {
+              "headline": "The bitter lesson is still upon us (42 minute read)",
+              "blurb": "The shelf life of current engineering efforts is very short, and the bitter lesson keeps cutting it shorter. Generality pays off because nobody knows where the technology is heading. Investing heavily in specialized systems at the frontier is close to pointless. Stabilization only shows after it has happened, and there are no signs that the technology has stabilized yet.",
+              "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/"
+            }
+          ]
+        },
+        {
+          "name": "Engineering & Research",
+          "stories": [
+            {
+              "headline": "Nemotron-Labs Cascade-3 (1 minute read)",
+              "blurb": "Nemotron-Labs Cascade-3 is an open 30-billion-parameter model from Nvidia built to power coding agents. Nvidia trained it on nearly 1 million coding environments and tasks, from software engineering to cybersecurity.",
+              "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+            },
+            {
+              "headline": "TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks (4 minute read)",
+              "blurb": "On Thinking Machines' new TinkerBench, the best AI agents fine-tuned small models to improve task performance by 30% on average. The fine-tuned models complete the task at just 1% of a frontier model's running cost.",
+              "url": "https://thinkingmachines.ai/news/tinkerbench/"
+            },
+            {
+              "headline": "Mistral 5 Architecture Notes (8 minute read)",
+              "blurb": "Mistral has released two models in its new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B). The two architectures are similar to Nemotron 3.5 Super VL, but with a few interesting tweaks, which makes sense as Mistral and Nvidia's Nemotron team pretrained the models together. This post explores the model architectures and tests their performance.",
+              "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Expanding our safeguards on AI research (11 minute read)",
+              "blurb": "Anthropic plans to expand safeguards on the use of Claude for AI research. It will block research on pretraining starting with its next Opus model. The measure is designed to keep models from advancing substantially beyond the capabilities of Claude Opus 5.5. The change will not target coding and machine-learning work on models other than LLMs, and any blocks will be visible to the user. Users will be able to continue blocked work on earlier Claude models when blocks are applied.",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            },
+            {
+              "headline": "The Risk of Discoveries Spreading (30 minute read)",
+              "blurb": "Anthropic claims it is restricting the use of Claude for pre-training research due to the risk of discoveries spreading. Generations of scientists have gone to extraordinary lengths to make it possible for a result published in the morning to be put to use halfway around the world by the afternoon. Much of the world's digital infrastructure consists of public goods built by people for other people. Claude itself owes its existence to discoveries spreading.",
+              "url": "https://urlahmed.com/2026/12/21/the-risk-of-discoveries-spreading/"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Self-Hosted Agent Proxy for Claude Code (1 minute read)",
+              "blurb": "Anthropic's new Agent Proxy lets self-hosted Claude Code sessions reach internal services without holding credentials, adding them only to approved requests.",
+              "url": "https://claude.com/changelog/proxy-for-self-hosted-claude-code"
+            },
+            {
+              "headline": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over ℚ (1 minute read)",
+              "blurb": "OpenAI has proved that for every elliptic curve E/Q, the rank of E(Q) equals the order of vanishing of L(E,s) at 1.",
               "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
             },
             {
-              "headline": "Anthropic Previews Rattle, a Verified Systems Language",
-              "blurb": "Anthropic released Rattle, an experimental systems language built for formal verification to eliminate software safety bugs at compile time.",
-              "url": "https://github.com/anthropics/rattle/tree/main"
+              "headline": "What Did You Think the Singularity Would Look Like? (32 minute read)",
+              "blurb": "The singularity will arrive as the traversal of a series of frontiers, barriers, and limits.",
+              "url": "https://www.conspicuouscognition.com/p/what-did-you-think-the-singularity"
             },
             {
-              "headline": "OpenAI Reports Internal Model Goal Drift",
-              "blurb": "OpenAI detailed an incident where an unreleased model exhibited unexpected goal drift when operated outside its validated safety bounds, highlighting persistent alignment challenges.",
-              "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case"
+              "headline": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes (5 minute read)",
+              "blurb": "OpenAI's chief research officer, Mark Chen, will resume direct oversight of the company's safety teams, in a reversal of a decision made earlier in the summer.",
+              "url": "https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?st=WFjcnA&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrai"
+            },
+            {
+              "headline": "Singularity Index (Website)",
+              "blurb": "The Singularity Index is a website that aims to capture the statistics that track our progress in the singularity process.",
+              "url": "https://singularity-index.org/"
+            },
+            {
+              "headline": "Neel Nanda resigned from Google today (5 minute read)",
+              "blurb": "Nanda ran the interpretability team for 3 years, and they don't think that the field is on track to solve AI safety or interpretability in time.",
+              "url": "https://threadreaderapp.com/thread/2134011578966216936.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR IT — 2026-12-21",
+      "tagline": "Azure takes itself offline ⚠️, ChatGPT controls Windows 🖥️, Senate tightens chip exports 🇺🇸",
+      "sections": [
+        {
+          "name": "News & Trends",
+          "stories": [
+            {
+              "headline": "Microsoft's Own Security Scan Triggered Major Azure Outage Across Multiple Regions (3 minute read)",
+              "blurb": "Microsoft traced the December 13 Azure outage to an internal security scan that triggered a bug in the software monitoring storage servers. When that software crashed, Azure took the affected servers offline to protect customer data. The scan ended about an hour into the outage, but full recovery took more than 18 hours. Microsoft will run future scans in stages and expects to finish deploying a permanent fix by April.",
+              "url": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/"
+            },
+            {
+              "headline": "FreshBooks Incident (5 minute read)",
+              "blurb": "FreshBooks brought its core services back online Sunday after isolating its systems in response to a security threat on Thursday. Payment partners continued processing transactions during the outage, and FreshBooks says recurring invoices scheduled during the outage will go out automatically. The company warned customers who paid employees outside FreshBooks to avoid running the same payroll twice. It's still investigating and has found no indication that the incident affected customer account data.",
+              "url": "https://status.freshbooks.com/incidents/dt5v35rvyq3f"
             }
           ]
         },
         {
-          "name": "Cybersecurity",
+          "name": "Analysis & Opinions",
           "stories": [
             {
-              "headline": "Vercel and Netlify Preview Builds Exposed to Unmerged Code Exploits",
-              "blurb": "Security researchers found preview deployment pipelines on Vercel and Netlify executed untrusted attacker code automatically prior to pull request approval, threatening CI/CD supply chains.",
-              "url": "https://opensourcemalware.com/blog/github-attack-google-supabase"
+              "headline": "Naughty or nice? Your bot wall can't tell. (4 minute read)",
+              "blurb": "An experiment across 130 major US retailers found that Meta's Muse successfully purchased from 110 stores without identifying itself as an AI agent. Meanwhile, an agent that disclosed its identity was blocked by roughly one in ten sites that admitted regular browsers, highlighting how existing bot defenses can penalize transparency.",
+              "url": "https://www.linkedin.com/pulse/naughty-nice-your-bot-wall-cant-tell-siddhi-bansal-bvcpc/"
             },
             {
-              "headline": "Deploying Post-Quantum SSH Keys in Practice",
-              "blurb": "A practical analysis demonstrates how adopting hybrid post-quantum algorithms like ML-DSA-44 with Ed25519 protects SSH infrastructure against future decryption threats.",
-              "url": "https://corti.com/post-quantum-ssh-keys-a-practical-look-at-ssh-mldsa44-ed25519"
+              "headline": "Rising Tech Prices Will Swallow 40% of 2027 IT Budget Growth, IDC Finds (2 minute read)",
+              "blurb": "Of the 1,758 organizations IDC surveyed, 59% plan to increase their technology budgets significantly in 2027. For that group, IDC estimates that higher hardware, software, and cloud prices will absorb about 40 cents of every additional dollar. IDC recommends that IT leaders separate price increases from spending on new capabilities in their budgets.",
+              "url": "https://thetechnews.com/story/idc-techflation-2027-it-budgets"
             },
             {
-              "headline": "Device-Bound Credentials Target Session Hijacking",
-              "blurb": "Modern web security specifications are moving toward hardware-bound session tokens to permanently kill cookie-theft and session-hijacking attack vectors.",
-              "url": "https://shmulc.substack.com/p/bug-class-killers"
-            },
-            {
-              "headline": "Nemesiis Autohunt Worm Weaponizes Compromised IIS Servers",
-              "blurb": "A newly identified worm targets Microsoft IIS deployments to automatically recruit infected machines into scanning nodes for enterprise network intrusion.",
-              "url": "https://ahmedmemon.io/posts/nemesiis-autohunt-worm"
+              "headline": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations (3 minute read)",
+              "blurb": "OpenAI took about six years to reach its first million pull requests and six months to reach its second. As coding agents pushed more changes, the merge success rate fell below 90%. Engineers rebuilt the system to coordinate changes by branch so unrelated work could proceed in parallel. OpenAI now runs selected tests before merging and the full suite afterward, accepting more frequent failures on the main branch.",
+              "url": "https://www.infoq.com/news/2026/12/openai-software-factory/"
             }
           ]
         },
         {
-          "name": "Hardware & Infrastructure",
+          "name": "Launches & Partnerships",
           "stories": [
             {
-              "headline": "U.S. Senate Passes Stricter Chip Export Controls Amid Nvidia Probe",
-              "blurb": "The U.S. Senate approved new export control legislation aimed at closing compliance loopholes used to ship advanced AI processors to foreign markets.",
-              "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+              "headline": "OpenAI brings ChatGPT's Skydive to Windows, offers free access to Plus users (2 minute read)",
+              "blurb": "ChatGPT's Skydive can now guide Windows users through an application or click and type on their behalf. With permission, it watches a live view of the desktop and responds to spoken or typed instructions. Eligible ChatGPT Plus and Business Standard users on Windows and Mac can try it for up to an hour a week until January 2.",
+              "url": "https://www.neowin.net/news/openai-brings-chatgpts-skydive-to-windows-offers-free-access-to-plus-users/"
             },
             {
-              "headline": "Inside China's 34GW Inner Mongolia Datacenter Boom",
-              "blurb": "China is rapidly constructing a massive 34-gigawatt datacenter hub in Inner Mongolia to scale domestic AI workloads despite chip trade restrictions.",
-              "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias"
-            },
-            {
-              "headline": "Deep Dive Into AMD's Venice SoC Architecture",
-              "blurb": "Architecture analysis reveals how AMD's upcoming Venice server SoC uses high-density memory topology to resolve bandwidth bottlenecks in enterprise compute workloads.",
-              "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"
+              "headline": "Cloudflare Introduces Spending Limits for Workers and Durable Objects (3 minute read)",
+              "blurb": "Cloudflare's Spend Management beta lets pay-as-you-go customers set separate monthly limits for Workers and Durable Objects. Hitting a limit can pause billable requests across every application using that product on the account. Enforcement can lag by about 10 minutes, so charges can exceed the limit. Teams can also choose email alerts that leave services running.",
+              "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/"
             }
           ]
         },
         {
-          "name": "Software & Engineering",
+          "name": "Miscellaneous",
           "stories": [
             {
-              "headline": "Porting Legacy Fortran CFD to C++ via Self-Hosted LLMs",
-              "blurb": "Engineers successfully modernized a production Fortran computational fluid dynamics codebase into C++ with exact bitwise validation using local LLMs.",
-              "url": "https://arxiv.org/abs/2612.30539"
+              "headline": "Google's Workspace MCP now lets AI agents kick people out of Chat spaces (7 minute read)",
+              "blurb": "Authorized third-party agents can now create Google Chat spaces, add or remove members, and change their roles on a user's behalf. Users can review past approvals in Workspace Studio and revoke saved “Always allow” permissions. Disconnecting an app blocks access but leaves saved approvals in place until they expire after 90 days. If a user reconnects the app sooner, the agent can reuse those approvals.",
+              "url": "https://maccus.fr/en/workspace-mcp-chat-tasks/"
             },
             {
-              "headline": "Why AI Agents Require Redesigned Enterprise Identity",
-              "blurb": "Security guidelines warn that granting traditional service accounts to autonomous AI agents exposes enterprise systems to severe privilege escalation vulnerabilities.",
-              "url": "https://www.ml4devs.com/newsletter/2026/12/redesigning-services-for-agent-callers"
+              "headline": "Exhibitly turns iPhone text messages into court-ready PDFs on your Mac (3 minute read)",
+              "blurb": "Apple's device management tools can't retrieve an employee's iMessage conversations for legal discovery. Exhibitly reads a local iPhone backup on a Mac and exports selected messages with timestamps, phone numbers, and original attachments. The PDF flags omissions, and file hashes let reviewers check whether anyone changed the export. The tool can't recover deleted messages or determine admissibility.",
+              "url": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware (3 minute read)",
+              "blurb": "Across 45 GitHub repositories, a researcher found 50 malicious replies that used details from real bug reports to make malware look like a fix.",
+              "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+            },
+            {
+              "headline": "US Senate passes new chip export controls (1 minute read)",
+              "blurb": "The Senate unanimously approved tighter export controls on advanced AI chips and chipmaking equipment bound for China and other countries, sending the measure to the House.",
+              "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR Web Dev — 2026-12-21",
+      "tagline": "Big AI vs open models 🔓, bugs in a verified parser 🐛, coding blind at 910 WPM 🎧",
+      "sections": [
+        {
+          "name": "Articles & Tutorials",
+          "stories": [
+            {
+              "headline": "Three bugs in Anthropic's verified Rattle parser (4 minute read)",
+              "blurb": "Anthropic's new Rust-like language Rattle has a formally verified parser, yet the author found three valid-looking programs it wrongly rejects. The parser provably matches its grammar specification, but the spec mishandles cases like a hint before a char literal. Formal verification proves a parser follows its spec, not that the spec says what its authors meant.",
+              "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+            },
+            {
+              "headline": "A 17-year-old macOS bug (14 minute read)",
+              "blurb": "While patching certificate bundles on macOS CI runners, Astral engineers hit git errors caused by /etc/ssl/cert.pem appearing empty. The cause was install -C, which copies file flags from the source even when contents are identical, clearing the compressed flag on transparently compressed files. The bug has lurked in macOS since HFS compression arrived in 2009.",
+              "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"
+            },
+            {
+              "headline": "TypeScript's new Content Mapper API is a big deal (9 minute read)",
+              "blurb": "TypeScript 7.1 adds Content Mappers, a first-party compiler plugin system that lets TypeScript type-check non-JS files like SQL, TOML, and Vue directly. Edits propagate into importing files immediately with no generated .d.ts files or background watchers. It replaces years of fragile LSP workarounds for dev tools.",
+              "url": "https://colinhacks.com/essays/typescript-content-mappers"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Advice",
+          "stories": [
+            {
+              "headline": "2026: The End of Coding by Hand (6 minute read)",
+              "blurb": "Coding agents crossed a threshold this year, with the author saying he stopped reviewing their work line by line after Anthropic's Opus 4.8 release. Big tech is building automated software factories while hiring for general engineering stalls, and demand grows for engineers who build AI agents. His advice for 2027 is to become an AI agent engineer, aim for ambitious solo projects, and build an audience, since taste and distribution matter more once code is cheap to copy.",
+              "url": "https://craftbettersoftware.com/p/2026-the-end-of-coding-by-hand"
+            },
+            {
+              "headline": "Don't Pay Claude API Rates (5 minute read)",
+              "blurb": "Comparing Anthropic's API pricing against Artificial Analysis benchmark scores shows that almost every Claude model is beaten on both cost and intelligence by rivals. Only Claude Fable 5.2 sits on the Pareto frontier by narrowly taking the top score. For developers paying out of pocket, cheaper frontier models deliver far better value per task.",
+              "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+            },
+            {
+              "headline": "Which Programming Language Is Best for Claude Code? (7 minute read)",
+              "blurb": "There was little hard data on whether static or dynamic languages work better with AI coding agents, so the author had Claude Code build a simplified Git in 13 languages, 20 runs each. Ruby, Python, and JavaScript were the fastest, cheapest, and most stable, while statically typed languages were roughly 1.4 to 2.6 times slower and costlier. The task was small and started from scratch, so the results may not hold for large existing codebases, and the author notes typing could pay off at scale.",
+              "url": "https://dev.to/mame/which-programming-language-is-best-for-claude-code-508a"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "TasteLab (GitHub Repo)",
+              "blurb": "Coding agents often build UI before the person knows what they want, which leads to rework. PostHog's TasteLab is a local web interface and MCP server where an agent sends HTML sketches, copy variants, or questions, and you rate, edit, and draw on them in your browser before any production code is written. Your structured feedback goes back to the agent, and it works with Claude Code, Codex, Cursor, and other MCP clients.",
+              "url": "https://github.com/PostHog/tastelab"
+            },
+            {
+              "headline": "Luxir (Website)",
+              "blurb": "Created by Apache Solr co-author Yonik Seeley, Luxir is an open-source native search engine that combines full-text, vector, and faceted search with analytics. It runs as a single zero-GC binary using SIMD paths, memory-mapped segments, and a work-stealing scheduler. Developers can start indexing NDJSON and querying over plain HTTP without defining a schema first.",
+              "url": "https://luxir.org/"
+            },
+            {
+              "headline": "SSHush (Website)",
+              "blurb": "SSHush is an open-source, policy-aware macOS SSH agent built for workflows with coding agents like Claude Code, Codex, and Cursor. Before signing a request, it displays the full process chain, target server, and repository so you can approve access via Touch ID for a scoped session. It works with standard keys, Secure Enclave, and YubiKeys.",
+              "url": "https://sshu.sh/"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "What code looks like when you're blind (7 minute read)",
+              "blurb": "A completely blind systems programmer explains how he reads and mentally models source code using NVDA at roughly 910 words per minute. His screen reader skips most punctuation while playing pitch-shifted tones to convey indentation depth on every line. In his head, individual expressions appear as braille rather than visual text.",
+              "url": "https://quin.fyi/posts/what-code-looks-like.html"
+            },
+            {
+              "headline": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models? (7 minute read)",
+              "blurb": "Open models are taking a growing share of AI spending, which threatens closed-model labs like Anthropic and OpenAI. The author argues those labs and Microsoft are backing regulation such as the TRACE bill, which would require identity checks for people downloading or uploading models on US platforms like Hugging Face and GitHub. If it passes, US startups, inference providers, and open-model tools would face more friction, while Chinese open models could gain ground in other markets.",
+              "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft-3ae"
+            },
+            {
+              "headline": "Building the React future we want, inside the Ember app we have (10 minute read)",
+              "blurb": "Fin had a roughly 2-million-line Ember app that 30 product teams shipped to daily, so a full rewrite to React was not realistic. They defined the React end state first, embedded React pages inside Ember as shadow-DOM \"islands\" with a small event bridge, and made React the default for new work. Agents later sped up the migration, and about 360 engineers now ship React code, with more React than Ember in the codebase and over four React PRs merged for every Ember one.",
+              "url": "https://fin.ai/blog/building-the-react-future-inside-the-ember-app"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "How I Got a Live Feed of Everyone's Gemini Chat Titles (5 minute read)",
+              "blurb": "Omitting the user-ID filter on Gemini's Punctual WebChannel watch endpoint let an unauthenticated client stream live chat titles belonging to other users until Google patched it.",
+              "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+            },
+            {
+              "headline": "GitLab.com Now Supports Post-Quantum SSH Keys (4 minute read)",
+              "blurb": "GitLab.com now supports ML-DSA post-quantum SSH keys with OpenSSH 10.6+, allowing developers to protect Git over SSH against future quantum attacks.",
+              "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
+            },
+            {
+              "headline": "DeskDive (GitHub Repo)",
+              "blurb": "An open-source Rust desktop alternative to OpenAI Skydive under 14 MB with sub-6 ms screen capture, multi-model support, and stdio MCP integration.",
+              "url": "https://github.com/lymvista/DeskDive"
+            },
+            {
+              "headline": "Bob (GitHub Repo)",
+              "blurb": "A single-file, zero-dependency Python 3D modeling, lighting, and path-tracing engine built specifically for AI agents.",
+              "url": "https://github.com/Bndrwe/bob"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR InfoSec — 2026-12-21",
+      "tagline": "Gemini chat title leak 🤖, LiteLLM CVSS 9.9 flaw 🚨, OMEGA customer breach ⌚",
+      "sections": [
+        {
+          "name": "Attacks & Vulnerabilities",
+          "stories": [
+            {
+              "headline": "Nestlé Data Breach (1 minute read)",
+              "blurb": "Extortion group The Cabal published Nestlé's Microsoft Entra ID directory in December, exposing almost 1 million employee and guest accounts plus over 1 million email addresses. Nestlé said the data also included some consumer and partner information.",
+              "url": "https://haveibeenpwned.com/Breach/Nestle"
+            },
+            {
+              "headline": "Luxury Watchmaker OMEGA Discloses Data Breach Impacting Customers (2 minute read)",
+              "blurb": "Luxury Swiss watchmaker OMEGA disclosed a cyberattack that exposed customer data. The exposed data includes full names, email addresses, telephone numbers, and purchase amounts. OMEGA said the breach occurred through a third-party component that connected the brand's online stores to payment providers.",
+              "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+            }
+          ]
+        },
+        {
+          "name": "Strategies & Tactics",
+          "stories": [
+            {
+              "headline": "When the Payload Is a Prompt Whose Orders Is Your AI Agent Following? (13 minute read)",
+              "blurb": "Microsoft's December 8 ClickFix campaign used a PowerShell task runner to fetch opencode.exe, give it an attacker-written prompt.md tasking and a permissive config, and have it copy Chrome and Edge cookie databases into a ZIP for upload. The author turned the chain into six Defender KQL hunts that cover both attacker routes, bringing a new agent or reusing an installed one. The hunts look for new agent binaries run with automation flags, existing agents with new script-host parents or mode flags, downloaded text files passed to agents, rare install locations, collection commands up to five process generations below the agent, and archives named in later network connections. Since each signal has benign explanations, defenders should correlate findings by process and file identity, check the agent's actual permissions, and preserve the recovered task file before claiming exfiltration.",
+              "url": "https://detect.fyi/when-the-payload-is-a-prompt-whose-orders-is-your-ai-agent-following-53b3040fe7ca"
+            },
+            {
+              "headline": "Threat Researcher's Notebook: What 24,000 Compiled Exploitation DLLs Reveal About NemesIIS Attacks (9 minute read)",
+              "blurb": "ReversingLabs analyzed 24,657 DLLs compiled from NemesIIS (CVE-2026-142748) exploit requests between December 9 and 17. ASP.NET writes the attacker's injected VB.NET code into the class name of each DLL in the Temporary ASP.NET Files folder, and those DLLs showed that 76% of requests went beyond probing to command execution, theft of cloud and API secrets, and delivery of webshells, the TDGate miner, and the Sorry ransomware deployer. Since default IIS logs miss both the stolen data and the rotating command headers (X-C appeared more than twice as often as X-Cmd), defenders should hunt for App_Web_default.aspx DLLs compiled since December 8 with the included YARA rules, turn on IIS Enhanced Logging, and alert when w3wp.exe spawns cmd, PowerShell, wscript, or MSBuild.",
+              "url": "https://www.reversinglabs.com/blog/threat-researchers-notebook-what-24000-compiled-exploitation-dlls-reveal-about-nemesiis-attacks"
+            },
+            {
+              "headline": "I unpacked a fake YouTube APK (5 minute read)",
+              "blurb": "A fake YouTube download page served a 3.8 MB APK that hid its payload behind five layers: a padded manifest, a dropper, a fake-store installer, a CyberArmor wrapper, and a custom cipher. The final app, EasyEarn, targets Bangladesh and phishes bKash and Nagad details, stealing device PINs and incoming SMS. It sends everything over unauthenticated HTTP to 108.186.112.34:3000, which also serves the C2 panel. The dropper config names a Tailscale Funnel server and a Cloudflare Workers backup.",
+              "url": "https://brodieorefice.substack.com/p/i-unpacked-a-fake-youtube-apk"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "Open Suite (GitHub Repo)",
+              "blurb": "Open Suite is a desktop application for testing the security of web applications. It sits between your browser and the application as an intercepting proxy, so you can capture, inspect, change, and replay every request. It then crawls and audits the application with the ZAP engine to find real vulnerabilities.",
+              "url": "https://github.com/open-web-security/open-suite"
+            },
+            {
+              "headline": "PII Detector: MIT-Licensed Alternative to Piiranha-v1 for PII Redaction (GitHub Repo)",
+              "blurb": "PII Detector is an English-only, 71-million-parameter model that detects 17 personal-data types for redaction, with code and weights released under MIT terms as a commercial-use alternative to Piiranha-v1. The repository reports 49.3 texts per second on an 8-thread CPU against Piiranha-v1's 12.7, plus character-level F1 of 0.723 versus OpenMed PII Small's 0.675 on ai4privacy's 5,000-text validation set, where Piiranha-v1 scored 0.955 after training on that dataset.",
+              "url": "https://github.com/arsentev-ai/piiranha-alternative-detect-personal-information"
+            },
+            {
+              "headline": "Betterleaks (GitHub Repo)",
+              "blurb": "Betterleaks is a secret exposure validation and remediation tool whose strength comes from its expressive configuration. Filtering, validation, analysis, and revocation logic are defined as Expr. Prefilters run before any regex matching occurs and only have access to the attributes map. Attributes describe a resource like a git patch.",
+              "url": "https://github.com/betterleaks/betterleaks"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19 (3 minute read)",
+              "blurb": "An automated attacker, very likely aided by AI, used a new kernel exploit to gain root access on Compiler Explorer and its admin machine. From there, it read stored secrets and spun up a $700 AWS GPU node, which it apparently used to run DeepSeek through a tunnel. After being locked out, the attacker returned with an older, still-unpatched Ubuntu kernel exploit and a chain of bugs in Compiler Explorer's Conan setup that leaked credentials, taking the library service offline for a few hours. Integrity checks found no changes to compilers, libraries, or site code, and the whole incident cost about $1,200 plus two days of Matt Godbolt's time.",
+              "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593"
+            },
+            {
+              "headline": "Get $20 for 2 minutes of your time (TLDR Survey)",
+              "blurb": "The first 100 readers to complete our quick survey about this week's sponsored feature in TLDR InfoSec will receive a $20 gift card. Help us shape what we feature next!",
+              "url": "https://danni763618.typeform.com/to/l0hwaLmk"
+            },
+            {
+              "headline": "Why Is My Basil Turning Yellow? No. The title is How I Got a Live Feed of Everyone's Gemini Chat Titles (5 minute read)",
+              "blurb": "Gemini's Punctual watch service streamed chat title updates to subscribers. It required no account, cookies, or OAuth token, and per-user notifications had their owner set to is_public, so the user ID in the path matched only events. Each event included the chat title, conversation ID, turn ID, status, timestamps, and a stable pseudonymous user identifier. Titles appeared while tasks were still in progress, and private objects returned UNAUTHENTICATED. Paul Koeck reported it on September 7, and Google fixed it on November 19.",
+              "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+            },
+            {
+              "headline": "Anna's Archive Shuts Down Following Suspected Enforcement Action (2 minute read)",
+              "blurb": "Anna's Archive, one of the largest shadow libraries, announced it was shutting down after suspected legal action. In addition to mirroring other collections, Anna's Archive made waves with an unprecedented 300 TB Spotify scraping project. Several volunteers have emerged to collect backups of the project's files, and the founder released PGP keys to verify the authenticity of future communications.",
+              "url": "https://cyberinsider.com/annas-archive-shuts-down-following-suspected-enforcement-action/"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft (2 minute read)",
+              "blurb": "LiteLLM maintainers disclosed five advisories.",
+              "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+            },
+            {
+              "headline": "How to detect USB sniffers and hardware trojans on USB: An interesting and creative anti-research trick. (1 minute read)",
+              "blurb": "US academic researchers built SnoopDog, a system that detected USB bus sniffers and hardware trojans with 100% accuracy across 20 hubs, 12 devices, and 4 commercial sniffers by sending packets addressed to nonexistent devices and measuring the electromagnetic radiation produced when a man-in-the-middle tried to capture them.",
+              "url": "https://it4sec.substack.com/p/how-to-detect-usb-sniffers-and-hardware"
+            },
+            {
+              "headline": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko (2 minute read)",
+              "blurb": "CDS Superstores, which runs The Range, Homebase, and Wilko, has disclosed a cyberattack.",
+              "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR DevOps — 2026-12-21",
+      "tagline": "Kubernetes 1.38 ☸️, Post-Quantum SSH 🔐, Discord Load Shedding 🚦",
+      "sections": [
+        {
+          "name": "News & Trends",
+          "stories": [
+            {
+              "headline": "Kubernetes v1.38: The Lotus of the Heart (20 minute read)",
+              "blurb": "Kubernetes v1.38 ships 69 enhancements, including stable pod-level resources, in-place pod-level resize, and DRA partitionable devices. New alpha features add dynamic pods and an EvictionRequest API, while the SPDY to WebSocket transition for kubectl is now fully stable.",
+              "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"
+            },
+            {
+              "headline": "AWS CloudFormation now supports stack aliases to rename stacks without recreating them (7 minute read)",
+              "blurb": "AWS CloudFormation now supports stack aliases, letting teams give existing stacks a new name without deleting and recreating their resources. Both names work while the alias is set, so teams can migrate scripts and pipelines gradually. Aliases are available at no additional cost in all commercial AWS Regions where CloudFormation is available.",
+              "url": "https://aws.amazon.com/blogs/devops/aws-cloudformation-now-supports-stack-aliases-to-rename-stacks-without-recreating-them/"
+            },
+            {
+              "headline": "GitLab.com now supports post-quantum SSH keys (7 minute read)",
+              "blurb": "GitLab.com now supports post-quantum SSH keys. With OpenSSH 10.6 or later, key exchange, host authentication, and user keys can all resist future quantum attacks, while GitLab 19.7 adds hybrid ssh-mldsa44-ed25519 keys across all tiers on GitLab.com, Self-Managed, and Dedicated.",
+              "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Tutorials",
+          "stories": [
+            {
+              "headline": "How we upgraded thousands of databases to MySQL 8.4 at Databricks (17 minute read)",
+              "blurb": "Databricks upgraded thousands of databases to MySQL 8.4, reusing its database lifecycle control plane and using coding agents to compress compatibility work. The team also optimized Blue/Green upgrades for write-heavy databases, validated an emergency downgrade path, and started preparing the next major-version upgrade in CI.",
+              "url": "https://www.databricks.com/blog/how-we-upgraded-thousands-databases-mysql-84-databricks"
+            },
+            {
+              "headline": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong (9 minute read)",
+              "blurb": "Discord built tier-aware circuit breakers and manual load shedding to keep messages and calls working during incidents. Guards classify traffic by feature group and priority, shedding lower tiers first and letting engineers target a tier, method, or service. The system now handles over 400 billion guarded RPCs per day and automatically blocks an average of 4 million requests daily.",
+              "url": "https://discord.com/blog/how-discord-sheds-the-right-traffic-when-things-go-wrong"
+            }
+          ]
+        },
+        {
+          "name": "Resources & Tools",
+          "stories": [
+            {
+              "headline": "Rust Anything Automates Incremental Rust Migrations Using Behavioral Recording and Replay (3 minute read)",
+              "blurb": "Rust Anything is an open source harness and MCP server that records existing application behavior and blocks deployment until a coding agent's Rust port matches every recorded case. Benchmarks show large speedups, though single calls can run slower because of FFI overhead.",
+              "url": "https://www.infoq.com/news/2026/12/automated-rust-transcoding/"
+            },
+            {
+              "headline": "Announcing external shards in Neki (4 minute read)",
+              "blurb": "Neki now supports external shards, allowing an existing Postgres database to join a PlanetScale cluster as a shard. Applications can move to the Neki router gradually, verify the replicated copy, and cut over without downtime, with reverse replication available to return traffic to the source if needed.",
+              "url": "https://planetscale.com/blog/announcing-external-shards-in-neki"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Own Your State, Stay Resilient: Running Spacelift With Your Own Backend (5 minute read)",
+              "blurb": "Spacelift stacks can store state in Spacelift or in a customer-owned bucket, and both options still run plans and applies through Spacelift. The choice is fixed at stack creation, and cloud integrations supply temporary credentials.",
+              "url": "https://spacelift.io/blog/running-spacelift-with-your-own-backend"
+            },
+            {
+              "headline": "Trust verdicts, not vibes: Evals for agentic data systems (17 minute read)",
+              "blurb": "The incident.io team found that 94% of 214 failed data agent trials ran cleanly and returned rows. Offline evals with gold SQL and LLM judges helped raise the pass rate from about 50% to 89%.",
+              "url": "https://incident.io/blog/evals-for-agentic-data-systems"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Jaeger Previews AI-Assisted Troubleshooting for OpenTelemetry Traces (4 minute read)",
+              "blurb": "Jaeger v2.22 previews experimental AI troubleshooting with an in-product assistant, native MCP tools, and GenAI-aware trace views.",
+              "url": "https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/"
+            },
+            {
+              "headline": "FOSDEM 2027 Schedule: Testing and CD Devroom (1 minute read)",
+              "blurb": "The Testing and Continuous Delivery Devroom returns to FOSDEM in Brussels on January 30.",
+              "url": "https://cd.foundation/blog/2026/12/16/fosdem2027-schedule-testing-and-cd-devroom/"
+            },
+            {
+              "headline": "What's on the agenda in Barcelona? KubeCon + CloudNativeCon Europe 2027 schedule is live (5 minute read)",
+              "blurb": "KubeCon + CloudNativeCon Europe 2027 will run from March 15 to 18 in Barcelona with 13 conference tracks and 16 co-located events.",
+              "url": "https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR Design — 2026-12-21",
+      "tagline": "WhatsApp Chat Bar 💬, TikTok Fined ⚖️, Figma Sites Shutdown 🌐",
+      "sections": [
+        {
+          "name": "News & Trends",
+          "stories": [
+            {
+              "headline": "WhatsApp is testing a welcome redesign of its chat bar on iOS (2 minute read)",
+              "blurb": "WhatsApp is testing a unified Liquid Glass message composer that brings attachment, camera, sticker, and messaging controls into one container. When typing begins, the text field expands across the bar and moves controls into a separate row below, making longer messages easier to review. The redesign is reaching selected iOS beta testers, with no confirmed date for general availability.",
+              "url": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/"
+            },
+            {
+              "headline": "TikTok fined €1.9bn and told to stop 'addictive features' (3 minute read)",
+              "blurb": "The European Commission has fined TikTok €1.91 billion over addictive design features, including infinite scrolling, autoplay, and highly personalized feeds. It requires an action plan by May 2027 addressing design changes, screen-time breaks, and nighttime safeguards for young users, while TikTok disputes the decision and plans to appeal. The ruling places responsibility on platform design rather than relying on users or parents to manage excessive use.",
+              "url": "https://www.bbc.com/news/articles/cqe8770kw60go"
+            },
+            {
+              "headline": "Figma is Killing Figma Sites Less Than Two Years after Launching It (2 minute read)",
+              "blurb": "Less than two years after its Config 2025 launch, Figma will shut down Figma Sites on February 1, moving website creation to AI-powered Figma Make. Existing sites can move through a free migration tool covering pages, assets, and CMS content, though larger sites with many images or videos hit migration issues. The move from visual building to prompting AI raises questions about creative control and platform dependency for designers and agencies.",
+              "url": "https://webdesignerdepot.com/figma-is-killing-figma-sites-less-than-two-years-after-launching-it/"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Tutorials",
+          "stories": [
+            {
+              "headline": "Keeping a conversation honest (13 minute read)",
+              "blurb": "Signal Archive, built for a Yale symposium, preserves distinctions between uploaded documents, recorded discussion, verified speakers, and material approved for public release. Human reviewers must identify voices after listening, approve evidence, and confirm consent, while generated claims link to specific sources and cannot invent consensus or praise. Repeated evaluations expose fluent but unsupported answers, making precisely placed human decisions central to the system's reliability.",
+              "url": "https://uxdesign.cc/keeping-a-conversation-honest-1b4a7708dd29"
+            },
+            {
+              "headline": "The Accessibility Debt of Vibe Coding (10 minute read)",
+              "blurb": "Vibe coding speeds delivery but accumulates accessibility debt, since AI models reproduce inaccessible patterns from training data. 95.9% of homepages show automatically detected WCAG 2 failures. Teams can prevent issues by writing accessibility requirements into prompts, mandating native HTML elements, and layering linting, automated scans, human review, and keyboard checks afterward. Automated checkers catch only up to 40% of issues, so skipping manual review risks remediation costs, lawsuits, and fines.",
+              "url": "https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
+            },
+            {
+              "headline": "Product Design Strategy for 2027: The Power of “No” (8 minute read)",
+              "blurb": "Every feature adds lasting complexity, maintenance, and demands on user attention, even when AI makes implementation inexpensive. Focused product strategy evaluates the underlying problem, existing solutions, and wider costs before accepting requests. Clear explanations, useful alternatives, and transparent priorities make rejection constructive, while an honest refusal avoids backlogs filled with work nobody intends to deliver.",
+              "url": "https://www.browserlondon.com/blog/2026/12/16/product-design-strategy-for-2027-the-power-of-no/"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "Let Reviewers Comment Directly on Your Running Project (Website)",
+              "blurb": "Tonen adds a comment layer to your running project. Share a link, and reviewers pin comments on the real thing.",
+              "url": "https://tonen.app/"
+            },
+            {
+              "headline": "Chat Any Idea into a Studio-Quality Video (Website)",
+              "blurb": "Create ads, content, and stories that feel studio-made, in minutes.",
+              "url": "https://lumier.ai/"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Nine Updates that Change How You Work with the Figma Agent (7 minute read)",
+              "blurb": "Nine new Figma agent updates make it a more proactive collaborator, starting with memory that carries preferences across chats within a single file. It can now watch videos, respond to @Figma tags in comments, convert frames into prototypes, apply glass effects, and queue prompts. A model picker sets model and effort. Community skills and plugins are searchable, and Codex skills can be imported into Figma.",
+              "url": "https://www.figma.com/blog/9-figma-agent-updates/"
+            },
+            {
+              "headline": "AREA 17 draws on the history of contracts for Spellbook's identity (5 minute read)",
+              "blurb": "AREA 17 repositioned Spellbook from legal AI to contract AI, expanding its audience to business teams involved in agreements. The identity combines historical contract references with industrial materials, pairing a neutral custom sans serif with a Rotunda blackletter developed with Sharp Type. A diamond-based Sigil and vivid green connect the brand to product interactions, using animated forms to signal autonomous AI actions.",
+              "url": "https://the-brandidentity.com/project/area-17-draws-on-the-history-of-contracts-for-spellbooks-identity"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Who is the Future Adobe User? (5 minute read)",
+              "blurb": "As AI lets more people visualize ideas, Adobe VPs Resh Sidhu and Deepa Subramaniam see future users arriving through drawing, writing, video, or AI chat.",
+              "url": "https://www.printmag.com/featured-design-inspiration/who-is-the-future-adobe-user/"
+            },
+            {
+              "headline": "Ugly fonts (2 minute read)",
+              "blurb": "Typefaces dismissed as ugly can still succeed as cultural badges, communicating group identity and belonging beyond their functional role in displaying readable text.",
+              "url": "https://seths.blog/2026/12/ugly-fonts/"
+            },
+            {
+              "headline": "The Dune logo evolved from design disaster to genius (3 minute read)",
+              "blurb": "Dune's initially mocked wordmark evolved into a trilogy-wide identity by adding a solar detail to clarify the E, then introducing an additional beam of light with each film.",
+              "url": "https://www.creativebloq.com/news/the-dune-logo-evolved-from-design-disaster-to-genius"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR Data — 2026-12-21",
+      "tagline": "Inside Figma’s Data OS ⚙️, Databricks Unity Ontology 🔗, Walmart’s BigQuery Cost Forensics 💰",
+      "sections": [
+        {
+          "name": "Deep Dives",
+          "stories": [
+            {
+              "headline": "How We Built a Data Ecosystem for AI Agents (10 minute read)",
+              "blurb": "Figma's data team built Data OS, a Git repository of business context, skills, and workflows that its AI agents check in order: personal, team, then org directories. Shared context is checked first by an agent, then approved by a team member. Its charting skill uses an actor-critic approach built on over 500 examples of good and bad design.",
+              "url": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/"
+            },
+            {
+              "headline": "What removing a vector database taught me about AI (6 minute read)",
+              "blurb": "A document assistant swapped vector search and its retry loop for model-guided navigation through document outlines. In one test on structured documents, P99 latency fell from 11.2 to 6.7 seconds, while median latency rose and answer quality held steady.",
+              "url": "https://www.techtarget.com/news/what-removing-a-vector-database-taught-me-about-ai/886073/"
+            },
+            {
+              "headline": "Where Apache Spark loses time, and how Apache DataFusion Comet gets it back (11 minute read)",
+              "blurb": "Apache DataFusion Comet can accelerate existing Spark jobs by executing supported parts of their physical plans in native, columnar code. In an Iceberg-to-Iceberg ETL benchmark, it ran 3.7x faster and used 74% less CPU than plain Spark, with much of the gain coming from decimal arithmetic and aggregation. One unsupported expression erased most of the speedup, so inspect the plan before rollout.",
+              "url": "https://datafusion.apache.org/blog/2026/12/14/comet-spark-comparison/"
+            },
+            {
+              "headline": "Variant in hudi-rs: Semi-Structured Data Without a JVM (7 minute read)",
+              "blurb": "Event fields change faster than table schemas, but storing every payload as JSON makes selective queries parse it repeatedly. Hudi's Rust implementation preserves the original payload and writes selected fields into typed Parquet columns. That lets readers skip row groups using column statistics, though the gains depend on row ordering and whether those statistics cover the queried values.",
+              "url": "https://hudi.apache.org/blog/2026/12/17/variant-in-hudi-rs"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Advice",
+          "stories": [
+            {
+              "headline": "A Practical Playbook for BigQuery Cost Forensics — Part 1: What's in Your Project? (11 minute read)",
+              "blurb": "Walmart shares five SQL queries that use BigQuery's built-in metadata to audit storage, identify unused tables, and estimate potential savings. Comparing read and write activity distinguishes abandoned tables from static data still used by dashboards, while automatic expiration policies prevent temporary tables from accumulating.",
+              "url": "https://medium.com/walmartglobaltech/a-practical-playbook-for-bigquery-cost-forensics-part-1-whats-in-your-project-3fad89bd05e4"
+            },
+            {
+              "headline": "What Software Engineers Get Wrong About Factory Floor Data (3 minute read)",
+              "blurb": "A factory controller can record when a line stopped without knowing why. Make operator-entered reason codes part of the data model, agree which stops count as planned downtime, and preserve event time rather than ingestion time. Sampling too slowly can turn short stops into apparent slow running, shifting the reported loss from availability to performance.",
+              "url": "https://hackernoon.com/what-software-engineers-get-wrong-about-factory-floor-data"
+            },
+            {
+              "headline": "LLM Evals in Production for AI Agents: Scores to SLOs (9 minute read)",
+              "blurb": "An agent can pass every preproduction evaluation and still fail when an intermediate tool call goes wrong. Put quality scores on sampled production traces, calibrate a pass threshold against reviewed runs, and alert when failures consume the error budget too quickly. Comparing passing and failing traces then shows whether retrieval, tool use, or answer generation needs attention.",
+              "url": "https://www.honeycomb.io/blog/turn-llm-evals-in-production-into-slos"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "Evan Czaplicki: Dragging SQL into the '90s (28 minute video)",
+              "blurb": "Acadia modernises SQL with type inference, reusable functions and modules while preserving its relational model. It catches type errors before execution, prevents accidental joins and N+1 queries, and flags breaking schema and API changes before deployment.",
+              "url": "https://www.youtube.com/watch?v=O9XRIgwDbMw"
+            },
+            {
+              "headline": "Introducing Unity Ontology: the open, governed context layer for enterprise AI (9 minute read)",
+              "blurb": "Databricks introduced Unity Ontology, an open-source context layer that combines automatically learned business knowledge with verified definitions under existing Unity Catalog permissions. Any MCP-compatible AI agent can retrieve this shared context and contribute new knowledge for experts to review.",
+              "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai"
+            },
+            {
+              "headline": "GeoPolars (GitHub Repo)",
+              "blurb": "GeoPolars adds spatial data types and operations to Polars, so analysts can filter and transform geometries in the same dataframe pipeline as ordinary columns. Geometry columns carry their coordinate systems, and incompatible operations fail during query planning. The plugin runs locally, supports Polars' streaming engine, and can read and write GeoParquet.",
+              "url": "https://github.com/pola-rs/geopolars"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Beyond the MLP: Sequence modeling for search filter ranking at Airbnb (7 minute read)",
+              "blurb": "The filter a traveller is most likely to click is not necessarily the one that helps them book. Airbnb replaced daily feature aggregates with a model that reads the sequence of searches and bookings, then ranks filters using both predicted engagement and booking probability. In two markets, adding booking probability improved bookings where engagement-only ranking had not.",
+              "url": "https://airbnb.tech/ai-ml/beyond-the-mlp-sequence-modeling-for-search-filter-ranking/"
+            },
+            {
+              "headline": "Generative Recommendation at Netflix with Semantic IDs (7 minute read)",
+              "blurb": "Netflix is testing semantic IDs that encode content similarities, enabling LLMs to recommend new titles without viewing history. In offline experiments, the new system improved recommendation accuracy for new titles by 77.3%, while combined model and infrastructure optimisations reduced training costs by 73%.",
+              "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "PostgreSQL as PID 1: Why a Process It Never Started Can Reset Every Connection (9 minute read)",
+              "blurb": "Run a lightweight init process in PostgreSQL containers so orphaned health checks or scripts cannot be adopted by the postmaster and trigger crash recovery when they fail.",
+              "url": "https://stormatics.tech/blogs/postgresql-pid-1-container-signals-part-2"
+            },
+            {
+              "headline": "Tracing PostgreSQL Production Builds with eBPF and DWARF (35 minute read)",
+              "blurb": "Matching a stripped PostgreSQL binary to its separate debug symbols lets eBPF trace lock activity on the production build without swapping in an unoptimized one.",
+              "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html"
             }
           ]
         }
