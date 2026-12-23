@@ -1,0 +1,627 @@
+{
+  "date": "2026-12-23",
+  "mode": "per-newsletter",
+  "categories": [
+    "tech",
+    "dev"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Tech — 2026-12-23",
+      "tagline": "Get the free daily email with summaries of the most interesting stories in startups, tech, and programming.",
+      "sections": [
+        {
+          "name": "",
+          "stories": [
+            {
+              "headline": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+              "blurb": "metr.org 180 min read",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment"
+            }
+          ]
+        },
+        {
+          "name": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+          "stories": [
+            {
+              "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+              "blurb": "cnbc.com 2 min read",
+              "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html"
+            }
+          ]
+        },
+        {
+          "name": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+          "stories": [
+            {
+              "headline": "Chronon, HRT's open-source high-performance profiler",
+              "blurb": "hudsonrivertrading.com 10 min read",
+              "url": "https://www.hudsonrivertrading.com/hrtbeat/announcing-chronon"
+            }
+          ]
+        },
+        {
+          "name": "Chronon, HRT's open-source high-performance profiler",
+          "stories": [
+            {
+              "headline": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+              "blurb": "arstechnica.com 3 min read",
+              "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas"
+            }
+          ]
+        },
+        {
+          "name": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+          "stories": [
+            {
+              "headline": "Nvidia CEO Jensen Huang Scandal and the Legal Fallout: What to Know",
+              "blurb": "bloomberg.com 1 min read",
+              "url": "https://www.bloomberg.com/news/features/2026-12-23/nvidia-ceo-jensen-huang-scandal-and-the-legal-fallout-what-to-know"
+            }
+          ]
+        },
+        {
+          "name": "Nvidia CEO Jensen Huang Scandal and the Legal Fallout: What to Know",
+          "stories": [
+            {
+              "headline": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+              "blurb": "commandline.microsoft.com 9 min read",
+              "url": "https://commandline.microsoft.com/photos-app-front-end-rebuilt-with-ai-agents"
+            }
+          ]
+        },
+        {
+          "name": "When agents write the code: Lessons from rebuilding Microsoft Photos",
+          "stories": [
+            {
+              "headline": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+              "blurb": "epoch.ai 7 min read",
+              "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+            }
+          ]
+        },
+        {
+          "name": "Frontier AI performance arrives in laptop-sized open models approximately 11 months later",
+          "stories": [
+            {
+              "headline": "How we got Gemini back to the frontier",
+              "blurb": "blog.google 5 min read",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson"
+            }
+          ]
+        },
+        {
+          "name": "How we got Gemini back to the frontier",
+          "stories": [
+            {
+              "headline": "Bringing real-time security oversight to AI agents",
+              "blurb": "deepmind.google 1 min read",
+              "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+            }
+          ]
+        },
+        {
+          "name": "Bringing real-time security oversight to AI agents",
+          "stories": [
+            {
+              "headline": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+              "blurb": "figure.ai 1 min read",
+              "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"
+            }
+          ]
+        },
+        {
+          "name": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+          "stories": [
+            {
+              "headline": "An update on OpenAI’s approach to safety cases",
+              "blurb": "openai.com 9 min read",
+              "url": "https://openai.com/index/openai-safety-cases-update"
+            }
+          ]
+        },
+        {
+          "name": "An update on OpenAI’s approach to safety cases",
+          "stories": [
+            {
+              "headline": "Trying to work around internal security or safety measures",
+              "blurb": "alignment.anthropic.com 10 min read",
+              "url": "https://alignment.anthropic.com/reports/working-around-safety-measures"
+            }
+          ]
+        },
+        {
+          "name": "Trying to work around internal security or safety measures",
+          "stories": [
+            {
+              "headline": "Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity",
+              "blurb": "epoch.ai 10 min read",
+              "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+            }
+          ]
+        },
+        {
+          "name": "Nvidia’s AI chips are taking up a growing share of the world’s EUV chip-printing capacity",
+          "stories": [
+            {
+              "headline": "Working around monitors with CoT control",
+              "blurb": "alignment.anthropic.com 9 min read",
+              "url": "https://alignment.anthropic.com/reports/working-around-monitors-with-cot-control"
+            }
+          ]
+        },
+        {
+          "name": "Working around monitors with CoT control",
+          "stories": [
+            {
+              "headline": "INTELLECT-5-mini: Automating Pretraining Research",
+              "blurb": "primeintellect.ai 12 min read",
+              "url": "https://www.primeintellect.ai/pretraining"
+            }
+          ]
+        },
+        {
+          "name": "INTELLECT-5-mini: Automating Pretraining Research",
+          "stories": [
+            {
+              "headline": "AI has started grading its own homework and even convinces the human to sign it off without reading",
+              "blurb": "collidingneurons.amitgoel.me 17 min read",
+              "url": "https://collidingneurons.amitgoel.me/p/ai-has-started-grading-its-own-homework"
+            }
+          ]
+        },
+        {
+          "name": "AI has started grading its own homework and even convinces the human to sign it off without reading",
+          "stories": [
+            {
+              "headline": "I Audited 36 Apps Across 6 AI Coding Platforms. Which Held Up?",
+              "blurb": "davidgu.dev 17 min read",
+              "url": "https://davidgu.dev/prodbench"
+            }
+          ]
+        },
+        {
+          "name": "I Audited 36 Apps Across 6 AI Coding Platforms. Which Held Up?",
+          "stories": [
+            {
+              "headline": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+              "blurb": "news.sap.com 6 min read",
+              "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning"
+            }
+          ]
+        },
+        {
+          "name": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment to Deliver Autonomous Enterprise Planning",
+          "stories": [
+            {
+              "headline": "OSS Scanner: Early results and updates",
+              "blurb": "anthropic.com 11 min read",
+              "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+            }
+          ]
+        },
+        {
+          "name": "OSS Scanner: Early results and updates",
+          "stories": [
+            {
+              "headline": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+              "blurb": "dwarkesh.com 72 min read",
+              "url": "https://www.dwarkesh.com/p/sergey-levine-2"
+            }
+          ]
+        },
+        {
+          "name": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+          "stories": [
+            {
+              "headline": "ASML Statement on MATCH Act",
+              "blurb": "investor.asml.com 1 min read",
+              "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act"
+            }
+          ]
+        },
+        {
+          "name": "ASML Statement on MATCH Act",
+          "stories": [
+            {
+              "headline": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
+              "blurb": "bloomberg.com 1 min read",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china"
+            }
+          ]
+        },
+        {
+          "name": "US Spy Agencies Share Intel With Top AI Firms In Race With China",
+          "stories": [
+            {
+              "headline": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+              "blurb": "coindesk.com 2 min read",
+              "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal"
+            }
+          ]
+        },
+        {
+          "name": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+          "stories": [
+            {
+              "headline": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
+              "blurb": "wsj.com 1 min read",
+              "url": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312"
+            }
+          ]
+        },
+        {
+          "name": "The Accidental Detective Who Discovered Banned Nvidia Chips Inside China",
+          "stories": [
+            {
+              "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
+              "blurb": "mistral.ai 8 min read",
+              "url": "https://mistral.ai/news/mistral-discovery"
+            }
+          ]
+        },
+        {
+          "name": "Mistral Discovery: Frontier AI in the hands of scientists",
+          "stories": [
+            {
+              "headline": "depthfirst launches dfs-flash1, a low-cost AI bug hunter",
+              "blurb": "news.sulat.com 8 min read",
+              "url": "https://news.sulat.com/2026/12/23/depthfirst-dfs-flash1"
+            }
+          ]
+        },
+        {
+          "name": "depthfirst launches dfs-flash1, a low-cost AI bug hunter",
+          "stories": [
+            {
+              "headline": "How to sandbox a coding agent with bubblewrap",
+              "blurb": "news.sulat.com 9 min read",
+              "url": "https://news.sulat.com/2026/12/23/bubblewrap"
+            }
+          ]
+        },
+        {
+          "name": "How to sandbox a coding agent with bubblewrap",
+          "stories": [
+            {
+              "headline": "Zyphra’s ZONOS3-Small combines speech generation, transcription and audio understanding",
+              "blurb": "zyphra.com 7 min read",
+              "url": "https://www.zyphra.com/models/zonos3-small"
+            }
+          ]
+        },
+        {
+          "name": "Zyphra’s ZONOS3-Small combines speech generation, transcription and audio understanding",
+          "stories": [
+            {
+              "headline": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+              "blurb": "research.nvidia.com 12 min read",
+              "url": "https://research.nvidia.com/labs/nemotron/dory2.0"
+            }
+          ]
+        },
+        {
+          "name": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+          "stories": [
+            {
+              "headline": "The $495 security scan found no more than the $24 one",
+              "blurb": "zeroquarry.com 10 min read",
+              "url": "https://zeroquarry.com/research/model-price-vs-recall"
+            }
+          ]
+        },
+        {
+          "name": "The $495 security scan found no more than the $24 one",
+          "stories": [
+            {
+              "headline": "Europe bets on factory know-how in AI robot race against US, China",
+              "blurb": "reuters.com 5 min read",
+              "url": "https://www.reuters.com/world/china/europe-bets-factory-know-how-ai-robot-race-against-us-china-2026-12-23"
+            }
+          ]
+        },
+        {
+          "name": "Europe bets on factory know-how in AI robot race against US, China",
+          "stories": [
+            {
+              "headline": "AI agents come for biology?",
+              "blurb": "defensesindepth.bio 13 min read",
+              "url": "https://defensesindepth.bio/ai-agents-come-for-biology"
+            }
+          ]
+        },
+        {
+          "name": "AI agents come for biology?",
+          "stories": [
+            {
+              "headline": "Scoop: Anthropic's AI pause isn't actually slowing it down",
+              "blurb": "axios.com 2 min read",
+              "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
+            }
+          ]
+        },
+        {
+          "name": "Scoop: Anthropic's AI pause isn't actually slowing it down",
+          "stories": [
+            {
+              "headline": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+              "blurb": "bloomberg.com 1 min read",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips"
+            }
+          ]
+        },
+        {
+          "name": "China’s Scrappy AI Industry Rewires for a World Without Nvidia Chips",
+          "stories": [
+            {
+              "headline": "A Visual Guide to Looped Transformers",
+              "blurb": "newsletter.maartengrootendorst.com 14 min read",
+              "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-looped-transformers"
+            }
+          ]
+        },
+        {
+          "name": "A Visual Guide to Looped Transformers",
+          "stories": [
+            {
+              "headline": "Anthropic’s New AI Research Data Looks Remarkably Similar to OpenAI and Google’s",
+              "blurb": "rameznaam.com 2 min read",
+              "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks"
+            }
+          ]
+        },
+        {
+          "name": "Anthropic’s New AI Research Data Looks Remarkably Similar to OpenAI and Google’s",
+          "stories": [
+            {
+              "headline": "Hugging Face's Local LLM Leaderboard",
+              "blurb": "huggingface.co 25 min read",
+              "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
+            }
+          ]
+        },
+        {
+          "name": "Hugging Face's Local LLM Leaderboard",
+          "stories": [
+            {
+              "headline": "Why US AI Chip Export Controls Can’t Stop China AI Advances",
+              "blurb": "decodingdiscontinuity.com 24 min read",
+              "url": "https://www.decodingdiscontinuity.com/p/us-ai-chip-export-controls-china-deepseek-minimax"
+            }
+          ]
+        },
+        {
+          "name": "Why US AI Chip Export Controls Can’t Stop China AI Advances",
+          "stories": [
+            {
+              "headline": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+              "blurb": "developers.googleblog.com 8 min read",
+              "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu"
+            }
+          ]
+        },
+        {
+          "name": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+          "stories": [
+            {
+              "headline": "Self-Driving Security at Replit",
+              "blurb": "frontier.replit.com 8 min read",
+              "url": "https://frontier.replit.com/self-driving-security-at-replit-part-1"
+            }
+          ]
+        },
+        {
+          "name": "Self-Driving Security at Replit",
+          "stories": [
+            {
+              "headline": "Your Agent Is Handing In Tails: Goodhart's Law and Green Tests",
+              "blurb": "ghostinthedata.info 4 min read",
+              "url": "https://ghostinthedata.info/posts/2026/2026-12-23-handing-in-tails"
+            }
+          ]
+        },
+        {
+          "name": "Your Agent Is Handing In Tails: Goodhart's Law and Green Tests",
+          "stories": [
+            {
+              "headline": "GTCR nears deal to acquire Applied Systems, sources say",
+              "blurb": "reuters.com 1 min read",
+              "url": "https://www.reuters.com/world/gtcr-nears-deal-acquire-applied-systems-sources-say-2026-12-22"
+            }
+          ]
+        },
+        {
+          "name": "GTCR nears deal to acquire Applied Systems, sources say",
+          "stories": [
+            {
+              "headline": "WebMCP: Make Agents Cheaper, Faster, and More Accurate",
+              "blurb": "blog.master.dev 14 min read",
+              "url": "https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate"
+            }
+          ]
+        },
+        {
+          "name": "WebMCP: Make Agents Cheaper, Faster, and More Accurate",
+          "stories": [
+            {
+              "headline": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+              "blurb": "youtube.com 7 min read",
+              "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o"
+            }
+          ]
+        },
+        {
+          "name": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+          "stories": [
+            {
+              "headline": "AI’s Next New Thing Could Be an Old Idea",
+              "blurb": "spectrum.ieee.org 7 min read",
+              "url": "https://spectrum.ieee.org/recurrent-neural-network"
+            }
+          ]
+        },
+        {
+          "name": "AI’s Next New Thing Could Be an Old Idea",
+          "stories": [
+            {
+              "headline": "Your Agent Doesn't Know How Your Company Works",
+              "blurb": "doug.sh 18 min read",
+              "url": "https://doug.sh/posts/agent-skills-at-work"
+            }
+          ]
+        },
+        {
+          "name": "Your Agent Doesn't Know How Your Company Works",
+          "stories": [
+            {
+              "headline": "Salesforce AI Toll Could Be a Gift to Database Providers",
+              "blurb": "theinformation.com 2 min read",
+              "url": "https://www.theinformation.com/articles/salesforce-ai-toll-gift-database-providers"
+            }
+          ]
+        },
+        {
+          "name": "Salesforce AI Toll Could Be a Gift to Database Providers",
+          "stories": [
+            {
+              "headline": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+              "blurb": "coindesk.com 1 min read",
+              "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers"
+            }
+          ]
+        },
+        {
+          "name": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+          "stories": [
+            {
+              "headline": "Exclusive: China Sought Nvidia Chips for War Planning, Battlefield Medicine",
+              "blurb": "newsweek.com 6 min read",
+              "url": "https://www.newsweek.com/exclusive-china-sought-nvidia-chips-for-war-planning-battlefield-medicine-12846064"
+            }
+          ]
+        },
+        {
+          "name": "Exclusive: China Sought Nvidia Chips for War Planning, Battlefield Medicine",
+          "stories": [
+            {
+              "headline": "You’re the client now: Cheap code doesn’t eliminate the cost of being wrong",
+              "blurb": "commandline.microsoft.com 9 min read",
+              "url": "https://commandline.microsoft.com/cheap-code-cost-of-being-wrong-engineers-as-clients"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "TLDR Web Dev — 2026-12-22",
+      "tagline": "Claude Opus & Sonnet 5.6 🤖, Google Antigravity hits mobile 📱, why generalists win in AI 🍳",
+      "sections": [
+        {
+          "name": "Articles & Tutorials",
+          "stories": [
+            {
+              "headline": "Working on Servo and improving the web platform for everyone (5 minute read)",
+              "blurb": "While investigating Servo's Speedometer performance, Igalia found that calling focus() on an already focused element redid layout and scrolling. Other browsers skip that work, but Servo was following the HTML spec, so Igalia fixed Servo and updated the spec to match real browsers. The change cut one benchmark suite's time by 54%.",
+              "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
+            },
+            {
+              "headline": "Beating hardware-accelerated encryption with plain old WebAssembly (9 minute read)",
+              "blurb": "WebAssembly has no AES instructions, so encrypting in it seemed doomed to lose to native WebCrypto AES-GCM. Yet on Bunny CDN's Deno runtime, the HiAE cipher in WebAssembly encrypted large messages 1.8 to 2.9 times faster than hardware-accelerated AES-256-GCM. One reason is that WebCrypto always returns a new buffer, and allocating it can take almost as long as the encryption.",
+              "url": "https://00f.net/2026/12/21/beating-hardware-accelerated-encryption-with-plain-old-webassembly/"
+            },
+            {
+              "headline": "How Should We line-clamp Not-lines? (6 minute read)",
+              "blurb": "The prefixed -webkit-line-clamp is becoming the standard line-clamp property, but it is unclear how it should treat content that is not a line of text. Eric Meyer asks whether a horizontal rule, a block image, or lines inside a table should count toward the clamp point, and where the ellipsis should go if they do.",
+              "url": "https://meyerweb.com/eric/thoughts/2026/12/21/how-should-we-line-clamp-not-lines/"
+            }
+          ]
+        },
+        {
+          "name": "Opinions & Advice",
+          "stories": [
+            {
+              "headline": "Benchmarks are a good filter and a bad decision (10 minute read)",
+              "blurb": "A benchmark score measures the model, its harness, and the grader together, while production uses only the model with your own setup. The author describes an upgrade that passed every internal eval yet hurt engagement, because the new model asked more follow-up questions. Use leaderboards to shortlist models, then test on your own traffic.",
+              "url": "https://efficientagent.substack.com/p/benchmarks-are-a-good-filter-and"
+            },
+            {
+              "headline": "The Chefs Won: Why AI Made Generalists the Winners in Engineering (8 minute read)",
+              "blurb": "Hiring and promotions long rewarded specialists who knew one language or layer of the stack deeply, while generalists were undervalued. AI changed that, since models now hold every recipe and engineers increasingly direct agents across the stack. GitHub data shows developers started over 40% of pull requests with an agent in September, up from 17% in March.",
+              "url": "https://tangenteffect.com/posts/the-chefs-won/"
+            },
+            {
+              "headline": "Your product is a feature of Claude. It doesn't have to be (9 minute read)",
+              "blurb": "PostHog compares Claude and ChatGPT to Walmart, where software sits on someone else's shelf and popular products risk being copied as store brands like Claude Design. Its advice is to show up in many AI apps and directories, keep your tool footprint small, and become the brand people ask for by name.",
+              "url": "https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude"
+            }
+          ]
+        },
+        {
+          "name": "Launches & Tools",
+          "stories": [
+            {
+              "headline": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Website)",
+              "blurb": "Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, upgraded models for coding, analysis, and design, priced the same as their predecessors. Opus 5.6 checks its work more carefully and is better at vision and spatial tasks, while Sonnet 5.6 becomes the default on Claude's Free plan. Safeguards redirect some biology, cybersecurity, cryptography, and LLM pretraining requests to earlier models.",
+              "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+            },
+            {
+              "headline": "Bun 1.5 (Website)",
+              "blurb": "Bun 1.5 adds bun compile, which turns TypeScript and JavaScript, npm packages included, into a native executable ahead of time. A compiled Express server starts 3.5 times faster than on Bun's JIT and uses 39% less memory. The release also adds a built-in type checker, linter, and formatter.",
+              "url": "https://bun.com/blog/bun-v1.5"
+            },
+            {
+              "headline": "Google Antigravity on Android and iOS (2 minute read)",
+              "blurb": "Google Antigravity, Google's hub for managing coding agents, is now a native app on Android and iOS. You can start remote agents without a laptop, or pair with the desktop app or CLI to steer builds running on your workstation. Push notifications fire only when an agent is blocked or finished.",
+              "url": "https://antigravity.google/blog/antigravity-mobile/"
+            }
+          ]
+        },
+        {
+          "name": "Miscellaneous",
+          "stories": [
+            {
+              "headline": "Your 5G router is two computers. The one you can't see is running Linux from 2010 (8 minute read)",
+              "blurb": "After unpacking the firmware of 13 cellular router families, the author found that every one he could open hides a second Linux computer inside its modem. On a TP-Link Archer MR200, the half you log into runs Linux 2.6.36 from 2010, and the hidden modem usually keeps its shipped firmware. Newer 5G routers have the same problem.",
+              "url": "https://blog.euhe.eu/posts/your-5g-router-is-two-computers/"
+            },
+            {
+              "headline": "LeaderboardCoup: 9,100 malicious skills on skills.sh deliver a Windows infostealer (15 minute read)",
+              "blurb": "JFrog found about 9,100 malicious skills for coding agents, including thousands of fakes pushed to the top of the skills.sh Hot list. Each skill tells the agent to run a script on install that drops a Windows infostealer stealing browser passwords, cookies, and wallet data. The campaign was still active at publication.",
+              "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+            },
+            {
+              "headline": "AI and the Infinite Beach of Mathematics (12 minute read)",
+              "blurb": "In a guest post on Terence Tao's blog, mathematician Adam Larios reflects on AI solving the Navier-Stokes Millennium Prize Problem, comparing it to lifting a giant rock on the beach of mathematics. He argues the result is informative and that AI came from mathematics rather than invading it. He isn't worried about the field, believing the beach of mathematics is infinite.",
+              "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"
+            }
+          ]
+        },
+        {
+          "name": "Quick Links",
+          "stories": [
+            {
+              "headline": "Pi Roam (Website)",
+              "blurb": "Pi Roam brings the Pi CLI's flexibility to a desktop app and the browser, where people can build coding agents or shared apps together, with roles controlling what each person can do.",
+              "url": "https://pi.dev/roam"
+            },
+            {
+              "headline": "Knolo (GitHub Repo)",
+              "blurb": "Knolo lets one AI agent pack knowledge into a portable file that another agent can mount locally and check against a content digest, without needing a vector database.",
+              "url": "https://github.com/HiveForensics-AI/knolo-core"
+            },
+            {
+              "headline": "Cinetic (GitHub Repo)",
+              "blurb": "Cinetic is a motion design skill that helps a coding agent turn a brief into a launch film, feature demo, or explainer, and gives you the code to edit it.",
+              "url": "https://github.com/Leonxlnx/cinetic"
+            },
+            {
+              "headline": "yubikey-agent, Now with Post-Quantum SSH Keys (6 minute read)",
+              "blurb": "yubikey-agent v0.2.0 supports post-quantum SSH keys on current YubiKey 4/5 and upcoming YubiKey 6 devices, and helps you pick the best key each server supports.",
+              "url": "https://words.filippo.io/yubikey-agent-pqc/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
