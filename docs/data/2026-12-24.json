@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-24",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI Industry & Hardware",
+          "stories": [
+            {
+              "headline": "OpenAI's $90B Compute Bill Drives IPO Plans",
+              "blurb": "OpenAI is reportedly considering an initial public offering to help finance its projected $90 billion compute commitments.",
+              "url": "https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand"
+            },
+            {
+              "headline": "Cohere and Aleph Alpha Combine Forces",
+              "blurb": "AI developers Cohere and Aleph Alpha have merged to build a unified sovereign AI powerhouse targeting enterprise and government markets.",
+              "url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination"
+            },
+            {
+              "headline": "China Considers Rare Earth Export Bans Over US Chip Curbs",
+              "blurb": "China is evaluating restrictions on critical rare earth exports in response to tightening U.S. sanctions on advanced AI hardware.",
+              "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+            },
+            {
+              "headline": "OpenAI Plans Retail Outlets for Jony Ive Hardware",
+              "blurb": "OpenAI is developing physical retail spaces to showcase and sell its upcoming consumer hardware device designed in collaboration with Jony Ive.",
+              "url": "https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device"
+            }
+          ]
+        },
+        {
+          "name": "Software & Engineering",
+          "stories": [
+            {
+              "headline": "Beating Optimized CUDA by 18% with Ordinary Rust",
+              "blurb": "A new benchmark shows that high-level Rust code can outperform hand-tuned CUDA kernels by leveraging memory layout optimizations.",
+              "url": "https://vectorware.com/blog/beating-cuda-with-ordinary-rust"
+            },
+            {
+              "headline": "MySQL Writes Data Despite Canceled Go Contexts",
+              "blurb": "An investigation reveals how database drivers can commit transactions after a Go request context times out, causing unexpected state mutations.",
+              "url": "https://skudra.net/blog/go-context-canceled-sql-query"
+            },
+            {
+              "headline": "Cloudflare Unveils TEPD Disaggregation for Multimodal LLMs",
+              "blurb": "Cloudflare introduced an architecture separating prefill and decode stages to dramatically scale processing speeds for open-weight multimodal models.",
+              "url": "https://blog.cloudflare.com/tepd-disaggregation"
+            },
+            {
+              "headline": "Self-Hosting Cloudflare Durable Objects with Lavoratore",
+              "blurb": "Platformatic launched Lavoratore, an open tool allowing developers to run Cloudflare's Durable Objects stateful actor architecture on custom Kubernetes clusters.",
+              "url": "https://blog.platformatic.dev/cloudflare-durable-objects-on-kubernetes-with-lavoratore"
+            }
+          ]
+        },
+        {
+          "name": "Cybersecurity & AI Security",
+          "stories": [
+            {
+              "headline": "Palo Alto Networks Acquires Terra Security",
+              "blurb": "Palo Alto Networks is acquiring Terra Security to integrate autonomous agentic offensive capabilities into defending enterprise environments.",
+              "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic"
+            },
+            {
+              "headline": "Microsoft Reveals Tactics of Autonomous AI Attackers",
+              "blurb": "Analysis of adversarial prompt logs demonstrates how malicious AI agents independently orchestrate multi-stage cyberattacks and adapt to security controls.",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal"
+            },
+            {
+              "headline": "Backdooring Open-Weight Models in a Single Day",
+              "blurb": "Security researchers proved how open-weight models can be rapidly fine-tuned with persistent backdoors without degrading standard performance benchmarks.",
+              "url": "https://quesma.com/blog/backdooring-open-weight-models"
+            },
+            {
+              "headline": "Why Current AI Agent Sandboxing Falls Short",
+              "blurb": "A security analysis argues that modern agent isolation techniques fail because they prioritize file system barriers over strict network-first access controls.",
+              "url": "https://contra.io/blog/agent-sandboxing-network-first"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
