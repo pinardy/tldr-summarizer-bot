@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-25",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Machine Learning",
+          "stories": [
+            {
+              "headline": "Linear-Attention Transformers Formally Proven Turing Complete in Lean 4",
+              "blurb": "Researchers published a machine-checked proof in Lean 4 demonstrating that linear-attention transformers are Turing complete, providing formal theoretical grounding for sub-quadratic architectures.",
+              "url": "https://arxiv.org/abs/2612.39772"
+            },
+            {
+              "headline": "xAI Selects 1.8-Trillion Parameter Looped Architecture for Grok 4.8",
+              "blurb": "Elon Musk announced that xAI chose a 1.8T parameter looped model design for Grok 4.8 to maximize capability while controlling inference compute overhead.",
+              "url": "https://x.com/elonmusk/status/2136222634945790377"
+            },
+            {
+              "headline": "Google Artemis Equips Coding Agents with Native Android Environments",
+              "blurb": "Google introduced Artemis, an environment that gives AI coding agents access to live Android runtimes so they can autonomously test and debug mobile code.",
+              "url": "https://news.sulat.com/2026/12/25/google-artemis"
+            },
+            {
+              "headline": "Major AI Labs Work with White House on Industry Safety Governance",
+              "blurb": "Anthropic and competing frontier labs are partnering with the White House to create self-regulatory governance frameworks and safety rules for advanced AI models.",
+              "url": "https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house"
+            }
+          ]
+        },
+        {
+          "name": "Security & Privacy",
+          "stories": [
+            {
+              "headline": "Critical Unpatched RCE Uncovered in Linux TCP Stack",
+              "blurb": "Security researchers identified an unannounced remote write flaw in Linux TCP code that allows unauthenticated remote code execution via raw network traffic.",
+              "url": "https://v4bel.github.io/linux/2026/12/24/the-tcp-rce.html"
+            },
+            {
+              "headline": "Long-Standing Backdoor Discovered in Upstream Anacron Repository",
+              "blurb": "Maintainers identified a stealthy backdoor embedded in the upstream source of the anacron job scheduler that had gone undetected for a year.",
+              "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+            },
+            {
+              "headline": "Audit Exposes High Security Risks in AI Agent Ephemeral Code Execution",
+              "blurb": "A security analysis highlights how AI coding agents routinely generate and execute transient, unverified software without sufficient sandboxing or auditing.",
+              "url": "https://arxiv.org/abs/2612.41217"
+            },
+            {
+              "headline": "Matrix Proposes Framework for 100% Metadata-Private Messaging",
+              "blurb": "The Matrix project unveiled cryptographic mechanisms designed to hide user identity and traffic patterns across decentralized chat servers.",
+              "url": "https://matrix.org/blog/2026/12/24/metadata-private-matrix"
+            }
+          ]
+        },
+        {
+          "name": "Engineering & Hardware",
+          "stories": [
+            {
+              "headline": "Strassen Matrix Algorithms Accelerate Large Language Model Training",
+              "blurb": "New research applies sub-cubic matrix multiplication techniques to transformer architectures, delivering speed gains during model training and inference.",
+              "url": "https://arxiv.org/abs/2612.40290"
+            },
+            {
+              "headline": "Covert Networks Target Advanced Semiconductor Hardware Bound for China",
+              "blurb": "Reports reveal illicit networks and front companies attempting to circumvent international trade controls to acquire advanced Taiwanese chips and Nvidia hardware for China.",
+              "url": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html"
+            },
+            {
+              "headline": "SoftBank Data Center Expansion Hits Financial Hurdle",
+              "blurb": "SoftBank's ambitious US infrastructure plans face delays after the postponed IPO of SB Energy threatened funding for its $500 billion Ohio data center project.",
+              "url": null
+            },
+            {
+              "headline": "Vercel Releases vgpu Library for Autonomous WebGPU Agents",
+              "blurb": "Vercel introduced vgpu, a client-side WebGPU abstraction engineered to enable autonomous AI agents to execute hardware-accelerated tasks.",
+              "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
