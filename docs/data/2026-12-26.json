@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-26",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Industry",
+          "stories": [
+            {
+              "headline": "OpenAI Projected for $90B Compute Bill in 2027",
+              "blurb": "Reports indicate OpenAI faces an enormous $90 billion compute bill by 2027 as model scaling demands unprecedented infrastructure investments.",
+              "url": "https://thenextweb.com/news/openai-compute-bill-90-billion-2027-ipo"
+            },
+            {
+              "headline": "Cohere Merges With Aleph Alpha to Form Sovereign AI Powerhouse",
+              "blurb": "Enterprise AI provider Cohere has combined operations with European developer Aleph Alpha to create a global powerhouse focused on sovereign AI infrastructure.",
+              "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+            },
+            {
+              "headline": "SpaceX Trains 3.6-Trillion Parameter Model in 20 Days",
+              "blurb": "SpaceX revealed that its custom hardware and software stack can train a massive 3.6-trillion parameter model in less than three weeks.",
+              "url": "https://x.com/elonmusk/status/2136508265571721228"
+            }
+          ]
+        },
+        {
+          "name": "Cybersecurity",
+          "stories": [
+            {
+              "headline": "North Korean Hackers Leverage US AI Tools for Cyberattacks",
+              "blurb": "Threat actors associated with North Korea used American artificial intelligence models to extract biometric data, sensitive files, and cryptocurrency assets.",
+              "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+            },
+            {
+              "headline": "Upstream Anacron Repository Discovered to House Year-Long Backdoor",
+              "blurb": "Security researchers uncovered a hidden backdoor residing inside the upstream Linux cron scheduler anacron that had gone unnoticed since late 2025.",
+              "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+            },
+            {
+              "headline": "Critical Linux TCP Remote Code Execution Vulnerability Discovered",
+              "blurb": "A deep security analysis revealed an unmentioned remote write primitive within the Linux TCP stack that was omitted from official security patch documentation.",
+              "url": "https://v4bel.github.io/linux/2026/12/24/the-tcp-rce.html"
+            },
+            {
+              "headline": "Palo Alto Networks Acquires Terra Security for Agentic Red Teaming",
+              "blurb": "Palo Alto Networks is acquiring Terra Security to integrate autonomous agentic offensive security tools directly into enterprise defender suites.",
+              "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-acquire-terra-security-bringing-agentic"
+            }
+          ]
+        },
+        {
+          "name": "Software Engineering & Infrastructure",
+          "stories": [
+            {
+              "headline": "Cloudflare Introduces TEPD Disaggregation for Multimodal Inference",
+              "blurb": "Cloudflare detailed TEPD disaggregation, an architectural evolution beyond traditional prefill-decode splitting designed to dramatically improve open-weight multimodal model inference efficiency.",
+              "url": "https://blog.cloudflare.com/tepd-disaggregation"
+            },
+            {
+              "headline": "Sandboxing Architectures for Running Untrusted Code via AI Agents",
+              "blurb": "A detailed technical guide outlines architectural patterns for isolating autonomous agents that dynamically execute untrusted code safely.",
+              "url": "https://www.dewanahmed.com/agent-sandboxing-architecture"
+            },
+            {
+              "headline": "Custom Metal Driver Enables AMD RDNA3 GPUs on Arm Hackintosh",
+              "blurb": "Hardware engineers successfully brought macOS to an Arm-based workstation featuring custom Metal drivers for modern AMD graphics cards.",
+              "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu"
+            },
+            {
+              "headline": "Google Artemis Connects AI Coding Agents Directly to Android Hardware",
+              "blurb": "Google's Artemis framework provides autonomous coding agents direct interaction capabilities with Android device hardware for automated app development.",
+              "url": "https://news.sulat.com/2026/12/25/google-artemis"
+            },
+            {
+              "headline": "Optimizing LLM KV Caches for Single Consumer GPUs",
+              "blurb": "A step-by-step engineering tutorial demonstrates how to build an efficient key-value cache implementation from scratch to fit high-context inference onto single consumer GPUs.",
+              "url": "https://redreamality.com/blog/kv-cache-step-by-step"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
