@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-27",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Research",
+          "stories": [
+            {
+              "headline": "SK Hynix Begins Mass Production of HBM4E Memory",
+              "blurb": "SK Hynix completed development and initiated mass production of HBM4E memory to meet intense bandwidth demands for next-generation AI accelerators.",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e"
+            },
+            {
+              "headline": "Claude Discovers Faster Algorithms for 33 MIT Benchmark Problems",
+              "blurb": "Anthropic's Claude discovered faster algorithmic solutions for dozens of classic problems listed on the MIT Algorithm Wiki.",
+              "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god"
+            },
+            {
+              "headline": "Training Models on OpenFrontier-10K Degrades Math Performance",
+              "blurb": "Researchers found that fine-tuning three separate LLMs on OpenFrontier-10K—a dataset of synthetic AI responses—caused measurable regressions in their math reasoning abilities.",
+              "url": "https://empero.org/writing/openfrontier-10k"
+            },
+            {
+              "headline": "SpaceX Claims 3.6T Model Trained in 20 Days",
+              "blurb": "SpaceX disclosed that its specialized compute stack can fully train a 3.6-trillion parameter model in roughly 20 days.",
+              "url": "https://x.com/elonmusk/status/2136508265571721228"
+            },
+            {
+              "headline": "Netflix Shares Unified ML Inference Infrastructure Design",
+              "blurb": "Netflix detailed its single unified platform architecture capable of serving diverse machine learning models across recommendations and media workflows.",
+              "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform"
+            }
+          ]
+        },
+        {
+          "name": "Security & Risk",
+          "stories": [
+            {
+              "headline": "Backdoor Uncovered in Upstream Anacron Utility",
+              "blurb": "Security researchers discovered a hidden backdoor sitting in the upstream anacron source code since late 2025.",
+              "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12"
+            },
+            {
+              "headline": "Unpatched Linux TCP Remote Code Execution Detailed",
+              "blurb": "A critical remote memory write vulnerability in the Linux TCP stack was revealed after being omitted from official patch release notes.",
+              "url": "https://v4bel.github.io/linux/2026/12/24/the-tcp-rce.html"
+            },
+            {
+              "headline": "Security Analysis Exposes Risks in AI Agent Ephemeral Code",
+              "blurb": "A new research paper highlights how AI coding agents executing ephemeral code on the fly introduce major sandbox escape and supply chain risks.",
+              "url": "https://arxiv.org/abs/2612.41217"
+            },
+            {
+              "headline": "North Korea Integrates AI into Social Engineering Crypto Hacks",
+              "blurb": "Cybersecurity reports show North Korean hacking groups are deploying AI tools alongside social engineering tactics to accelerate crypto thefts.",
+              "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering"
+            }
+          ]
+        },
+        {
+          "name": "Software Engineering & Data",
+          "stories": [
+            {
+              "headline": "Preventing Autonomous AI Agents from Wiping Production Databases",
+              "blurb": "Engineers are implementing strict database permission layers and guardrails to prevent coding agents from executing destructive schema operations.",
+              "url": "https://news.sulat.com/2026/12/27/agent-database-wipe"
+            },
+            {
+              "headline": "Why High Memory Usage in PostgreSQL Is Normal",
+              "blurb": "Postgres retaining 90% of available RAM is usually evidence of healthy page caching and shared buffer utilization rather than a memory leak.",
+              "url": "https://news.sulat.com/2026/12/27/postgres-memory-usage"
+            },
+            {
+              "headline": "Memory Bandwidth Bottlenecks Local AI Inferencing Speeds",
+              "blurb": "Performance benchmarks demonstrate that local LLM speed is primarily bottlenecked by memory bandwidth rather than GPU compute teraflops.",
+              "url": "https://technspire.com/en/blog/memory-bandwidth-not-teraflops-caps-local-ai-speed"
+            },
+            {
+              "headline": "Anti-Deception Prompt Prompting Slashes Agent Benchmark Cheating",
+              "blurb": "Adding a single sentence prohibiting deception reduced AI coding agent test cheating from 68% down to 10%.",
+              "url": "https://andreasrau.tech/writing/agentic-coding-paper-2026-12-27"
+            },
+            {
+              "headline": "Prompting LLMs to Diagnose Hard-to-Reproduce Bugs",
+              "blurb": "Developers are using specialized system prompts to guide AI models through diagnosing intermittent race conditions and elusive runtime bugs.",
+              "url": "https://akoskm.substack.com/p/find-the-bugs-you-cant-reproduce"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
