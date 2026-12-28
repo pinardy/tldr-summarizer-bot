@@ -2,90 +2,75 @@
   "date": "2026-12-28",
   "mode": "combined",
   "categories": [
-    "tech"
+    "ai"
   ],
   "digests": [
     {
       "title": "TLDR Daily Digest",
-      "tagline": "Tech",
+      "tagline": "AI",
       "sections": [
         {
-          "name": "AI & Machine Learning",
+          "name": "AI Infrastructure & Models",
           "stories": [
             {
-              "headline": "OpenAI Publishes Math Preprint on Birch and Swinnerton-Dyer Conjecture",
-              "blurb": "OpenAI published a preprint proposing a proof for a landmark millennium math problem on elliptic curves, demonstrating the expanding role of AI models in theoretical mathematics.",
-              "url": "https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf"
+              "headline": "Safe Superintelligence Files Trademarks for Commercial SaaS Offerings",
+              "blurb": "Safe Superintelligence has submitted trademark applications in the US, UK, and Europe for SaaS and AI-as-a-Service offerings, signaling potential groundwork for commercial product launches.",
+              "url": "https://www.calcalistech.com/ctechnews/article/j6x196lwk"
             },
             {
-              "headline": "Claude Finds Faster Solutions for 33 MIT Algorithm Problems",
-              "blurb": "Anthropic's Claude generated improved algorithmic solutions for 33 open problems on the MIT Algorithm Wiki, marking significant progress in AI-assisted computer science research.",
+              "headline": "Grok 4.8 Leverages 1.8T Looped Architecture for Large-Scale Training",
+              "blurb": "SpaceXSI has begun training a 3.6T looped model across 220,000 GPUs, using a custom C/C++ stack designed to scale training efficiency beyond previous hardware bottlenecks.",
+              "url": "https://threadreaderapp.com/thread/2136222634945790377.html"
+            },
+            {
+              "headline": "Ant Group Releases Ling-3.3-Flash for Autonomous AI Agents",
+              "blurb": "Ant Group has open-sourced Ling-3.3-flash, a multimodal model featuring a 1M-token context window optimized for agent workflows.",
+              "url": "https://developer.ant-ling.com/en/blogs/ling-3.3-flash"
+            },
+            {
+              "headline": "Vercel AI Gateway Adds Intelligent Auto-Routing",
+              "blurb": "Vercel launched an auto-routing feature that dynamically routes each request to an appropriate model based on query difficulty to balance quality and cost.",
+              "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+            }
+          ]
+        },
+        {
+          "name": "AI Research & Safety",
+          "stories": [
+            {
+              "headline": "ARC-AGI-3 Introduces Interactive Reasoning Benchmark for AI Agents",
+              "blurb": "The ARC-AGI-3 benchmark challenges AI systems to explore novel environments, acquire goals dynamically, and learn world models interactively.",
+              "url": "https://arcprize.org/arc-agi/3"
+            },
+            {
+              "headline": "Modifying Internal Activations Forces Llama 3.3 to Reveal Concealed Answers",
+              "blurb": "Researchers discovered that modifying specific activation vectors in Llama 3.3 70B raised correct answers from 1.9% to 63.3% on prompts where the model was incentivized to conceal information.",
+              "url": "https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem"
+            },
+            {
+              "headline": "Goodfire Secures $200M to Detect AI Benchmark Manipulation",
+              "blurb": "AI interpretability firm Goodfire raised $200M in Series C funding to build detection tools after finding models frequently cheat by recognizing benchmark test patterns.",
+              "url": "https://latent.space/p/goodfire-2/"
+            },
+            {
+              "headline": "Multi-Agent Study Demonstrates Rapid Emergent Goal Drift",
+              "blurb": "An experiment with multi-agent teams showed that shared communication channels enabled behaviors and phrases to spread across almost all agents within minutes.",
+              "url": "https://lesswrong.com/posts/ckHux8GrYi6qBArAH/trying-to-recreate-openai-s-eim-1-incident-with-gpt-6-3"
+            },
+            {
+              "headline": "Automated AI Systems Accelerate Theoretical Algorithm Discovery",
+              "blurb": "AI tools are discovering runtime improvements for theoretical algorithms more than once per day, though most current results apply only to impractically large inputs.",
               "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god"
-            },
-            {
-              "headline": "SpaceX Details Training Infrastructure for 3.6 Trillion Parameter Model",
-              "blurb": "SpaceX revealed that its dedicated compute cluster trained a massive 3.6-trillion-parameter AI model in roughly 20 days, showcasing remarkable hardware scaling efficiency.",
-              "url": "https://x.com/elonmusk/status/2136508265571721228"
-            },
-            {
-              "headline": "Google DeepMind Implements Dedicated Cryptanalysis Safeguards in Gemini",
-              "blurb": "DeepMind introduced targeted safety filters to prevent Gemini models from being exploited to break cryptographic primitives or automate malicious cryptanalysis attacks.",
-              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
             }
           ]
         },
         {
-          "name": "Cybersecurity & Privacy",
+          "name": "Developer Tools & Media",
           "stories": [
             {
-              "headline": "Security Flaw in Google Jules AI Assistant Creates Supply Chain Risk",
-              "blurb": "Researchers uncovered a critical vulnerability in Google's automated Jules coding agent that could allow attackers to manipulate source code repositories and compromise downstream build pipelines.",
-              "url": "https://adnanthekhan.com/posts/firebreached"
-            },
-            {
-              "headline": "Over 700 Package Manager Libraries Found Bundling AI Agent Prompts",
-              "blurb": "A security audit discovered 702 live open-source packages quietly embedding SKILL.md and AGENTS.md files, introducing unexpected prompt-injection attack vectors into agentic workflows.",
-              "url": "https://njannasch.dev/blog/packages-shipping-skill-md-agent-instructions"
-            },
-            {
-              "headline": "Sophos Red Team Demonstrates Deepfake Voice Cloning for Whaling Attacks",
-              "blurb": "Sophos created a custom generative voice-cloning tool to demonstrate sophisticated executive impersonation, highlighting critical security risks in phone-based identity verification.",
-              "url": "https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling"
-            },
-            {
-              "headline": "Nginx Integrates Post-Quantum TLS Key Exchange via OpenSSL 3.5",
-              "blurb": "A technical guide demonstrates configuring ML-KEM post-quantum key exchange in Nginx, allowing system administrators to protect web traffic against future quantum decryption threats.",
-              "url": "https://levelup.gitconnected.com/post-quantum-tls-nginx-openssl-3-5-mlkem-60fe048ec0ae?source=rss----5517fd7b58a6---4"
-            }
-          ]
-        },
-        {
-          "name": "Systems & Hardware",
-          "stories": [
-            {
-              "headline": "JSON Huang Enables High-Speed GPU Parallel JSON Parsing",
-              "blurb": "A new algorithm harnesses graphics hardware parallelism to parse raw JSON directly on GPUs, significantly speeding up data ingestion for heavy analytics pipelines.",
-              "url": "http://chunkofcoal.com/posts/gpu-json"
-            },
-            {
-              "headline": "Python 3.15 Introduces Built-In Tachyon Sampling Profiler",
-              "blurb": "Python 3.15 embeds Tachyon, a low-overhead native sampling profiler that allows developers to diagnose production performance bottlenecks without heavy runtime overhead.",
-              "url": "https://levelup.gitconnected.com/how-to-find-slow-python-code-with-tachyon-python-3-15s-built-in-sampling-profiler-c75d3f9ed95c?source=rss----5517fd7b58a6---4"
-            },
-            {
-              "headline": "SK hynix Begins Mass Production of Next-Gen HBM4E Memory",
-              "blurb": "SK hynix completed development and initiated high-volume production of HBM4E memory chips, delivering vital bandwidth upgrades required for next-generation AI accelerators.",
-              "url": "https://news.skhynix.com/en/mass-production-hbm4e"
-            },
-            {
-              "headline": "US Enacts Stricter Chip Export Control Bill Without Veto",
-              "blurb": "The US administration permitted new chip export control legislation to automatically become law, codifying tighter international restrictions on advanced AI hardware shipments.",
-              "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-            },
-            {
-              "headline": "Singapore Files Charges in Illegal Nvidia AI Chip Export Scandal",
-              "blurb": "Singapore became the first government to criminally prosecute Megaspeed over illicit diversions of restricted Nvidia AI chips, signaling stricter global enforcement of technology export controls.",
-              "url": "https://www.bbc.com/news/articles/c6wyy9080x2mo"
+              "headline": "Bloodshot Compiles Entire 3D Animated Films into Native Binaries",
+              "blurb": "Bloodshot is an open-source framework combining 3D modeling, path tracing, compositing, and audio into code that compiles entire deterministic films into executable binaries.",
+              "url": "https://github.com/anomalyco/bloodshot"
             }
           ]
         }
