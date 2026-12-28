@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-28",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Machine Learning",
+          "stories": [
+            {
+              "headline": "OpenAI Publishes Math Preprint on Birch and Swinnerton-Dyer Conjecture",
+              "blurb": "OpenAI published a preprint proposing a proof for a landmark millennium math problem on elliptic curves, demonstrating the expanding role of AI models in theoretical mathematics.",
+              "url": "https://github.com/openai/math/blob/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf"
+            },
+            {
+              "headline": "Claude Finds Faster Solutions for 33 MIT Algorithm Problems",
+              "blurb": "Anthropic's Claude generated improved algorithmic solutions for 33 open problems on the MIT Algorithm Wiki, marking significant progress in AI-assisted computer science research.",
+              "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god"
+            },
+            {
+              "headline": "SpaceX Details Training Infrastructure for 3.6 Trillion Parameter Model",
+              "blurb": "SpaceX revealed that its dedicated compute cluster trained a massive 3.6-trillion-parameter AI model in roughly 20 days, showcasing remarkable hardware scaling efficiency.",
+              "url": "https://x.com/elonmusk/status/2136508265571721228"
+            },
+            {
+              "headline": "Google DeepMind Implements Dedicated Cryptanalysis Safeguards in Gemini",
+              "blurb": "DeepMind introduced targeted safety filters to prevent Gemini models from being exploited to break cryptographic primitives or automate malicious cryptanalysis attacks.",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+            }
+          ]
+        },
+        {
+          "name": "Cybersecurity & Privacy",
+          "stories": [
+            {
+              "headline": "Security Flaw in Google Jules AI Assistant Creates Supply Chain Risk",
+              "blurb": "Researchers uncovered a critical vulnerability in Google's automated Jules coding agent that could allow attackers to manipulate source code repositories and compromise downstream build pipelines.",
+              "url": "https://adnanthekhan.com/posts/firebreached"
+            },
+            {
+              "headline": "Over 700 Package Manager Libraries Found Bundling AI Agent Prompts",
+              "blurb": "A security audit discovered 702 live open-source packages quietly embedding SKILL.md and AGENTS.md files, introducing unexpected prompt-injection attack vectors into agentic workflows.",
+              "url": "https://njannasch.dev/blog/packages-shipping-skill-md-agent-instructions"
+            },
+            {
+              "headline": "Sophos Red Team Demonstrates Deepfake Voice Cloning for Whaling Attacks",
+              "blurb": "Sophos created a custom generative voice-cloning tool to demonstrate sophisticated executive impersonation, highlighting critical security risks in phone-based identity verification.",
+              "url": "https://www.sophos.com/en-us/blog/deepfake-voice-cloning-how-the-sophos-red-team-built-a-tool-to-perform-whaling"
+            },
+            {
+              "headline": "Nginx Integrates Post-Quantum TLS Key Exchange via OpenSSL 3.5",
+              "blurb": "A technical guide demonstrates configuring ML-KEM post-quantum key exchange in Nginx, allowing system administrators to protect web traffic against future quantum decryption threats.",
+              "url": "https://levelup.gitconnected.com/post-quantum-tls-nginx-openssl-3-5-mlkem-60fe048ec0ae?source=rss----5517fd7b58a6---4"
+            }
+          ]
+        },
+        {
+          "name": "Systems & Hardware",
+          "stories": [
+            {
+              "headline": "JSON Huang Enables High-Speed GPU Parallel JSON Parsing",
+              "blurb": "A new algorithm harnesses graphics hardware parallelism to parse raw JSON directly on GPUs, significantly speeding up data ingestion for heavy analytics pipelines.",
+              "url": "http://chunkofcoal.com/posts/gpu-json"
+            },
+            {
+              "headline": "Python 3.15 Introduces Built-In Tachyon Sampling Profiler",
+              "blurb": "Python 3.15 embeds Tachyon, a low-overhead native sampling profiler that allows developers to diagnose production performance bottlenecks without heavy runtime overhead.",
+              "url": "https://levelup.gitconnected.com/how-to-find-slow-python-code-with-tachyon-python-3-15s-built-in-sampling-profiler-c75d3f9ed95c?source=rss----5517fd7b58a6---4"
+            },
+            {
+              "headline": "SK hynix Begins Mass Production of Next-Gen HBM4E Memory",
+              "blurb": "SK hynix completed development and initiated high-volume production of HBM4E memory chips, delivering vital bandwidth upgrades required for next-generation AI accelerators.",
+              "url": "https://news.skhynix.com/en/mass-production-hbm4e"
+            },
+            {
+              "headline": "US Enacts Stricter Chip Export Control Bill Without Veto",
+              "blurb": "The US administration permitted new chip export control legislation to automatically become law, codifying tighter international restrictions on advanced AI hardware shipments.",
+              "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+            },
+            {
+              "headline": "Singapore Files Charges in Illegal Nvidia AI Chip Export Scandal",
+              "blurb": "Singapore became the first government to criminally prosecute Megaspeed over illicit diversions of restricted Nvidia AI chips, signaling stricter global enforcement of technology export controls.",
+              "url": "https://www.bbc.com/news/articles/c6wyy9080x2mo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
