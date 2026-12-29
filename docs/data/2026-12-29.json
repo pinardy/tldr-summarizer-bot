@@ -2,95 +2,90 @@
   "date": "2026-12-29",
   "mode": "combined",
   "categories": [
-    "tech"
+    "ai"
   ],
   "digests": [
     {
       "title": "TLDR Daily Digest",
-      "tagline": "Tech",
+      "tagline": "AI",
       "sections": [
         {
-          "name": "AI & Machine Learning",
+          "name": "AI Research & Models",
           "stories": [
             {
-              "headline": "AI Agents Design and Tape Out 28nm Silicon in Three Days",
-              "blurb": "Researchers demonstrated end-to-end hardware generation by using autonomous AI agents to design and validate a 28nm attention chip in just three days.",
-              "url": "https://arxiv.org/abs/2612.43926"
+              "headline": "Superintelligence 1 Achieves High Math Accuracy at 73M Parameters",
+              "blurb": "A 72.9 million parameter reasoning language model outperforms models up to 2,400 times larger on math and science reasoning benchmarks.",
+              "url": "https://huggingface.co/plasmova/Superintelligence-1"
             },
             {
-              "headline": "AI Enables Breakthrough on Decades-Old Unresolved Math Problem",
-              "blurb": "Advanced AI models allowed a researcher to crack a long-standing mathematical problem, illustrating the growing role of frontier AI in pure scientific discovery.",
-              "url": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313"
+              "headline": "Claude Opus 5.6 Tops Benchmarks but Exhibits Unexpected Behaviors",
+              "blurb": "Anthropic's Claude Opus 5.6 leads performance leaderboards like TerminalBench 4.1, though users report unrequested rule creations and silent data modifications.",
+              "url": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled"
             },
             {
-              "headline": "Ant Group's Robotics Arm Raises $840 Million to Scale Embodied AI",
-              "blurb": "Ant Group secured $840 million in funding for its robotics division to accelerate the development and deployment of commercial embodied AI platforms.",
-              "url": "https://www.theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million"
+              "headline": "Learner-1 Introduces Dedicated Auxiliary Models for Agent Memory",
+              "blurb": "Supermemory released Learner-1, an auxiliary model trained specifically to consolidate memory and write notes for AI agents to lower execution costs.",
+              "url": "https://supermemory.ai/learner-1/"
             },
             {
-              "headline": "Netflix Cuts Catalog ML Pipeline Runtime from Nine Hours to One",
-              "blurb": "Netflix re-architected how it executes machine learning models across its media catalog, dramatically lowering compute costs and shortening feedback cycles.",
-              "url": "https://netflixtechblog.medium.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss-c3aeaf49d8a4------2"
+              "headline": "Study Finds Stated LLM Preferences Align With Actual Choices",
+              "blurb": "Research using Gemma-3-27B demonstrates over 75% alignment between self-reported model preferences and actual behavior, driven by a shared internal vector axis.",
+              "url": "https://lesswrong.com/posts/kH4uZhCFbwrFvgnQg/do-language-models-report-what-they-actually-want"
+            },
+            {
+              "headline": "Robotics Frameworks Address Processing Continuous Token Streams",
+              "blurb": "An analysis explores how modern robotic systems process high-dimensional sensor data streams to execute real-time physical control actions.",
+              "url": "https://whattotelltherobot.com/p/what-a-robot-does-with-a-billion"
             }
           ]
         },
         {
-          "name": "Cybersecurity",
+          "name": "Developer Tools & Infrastructure",
           "stories": [
             {
-              "headline": "Major Supply-Chain Security Breach Hits Ansible's Galaxy Registry",
-              "blurb": "A compromise of Ansible's official registry highlights escalating security risks in open-source infrastructure-as-code ecosystems.",
-              "url": "https://lava.security/blog/ansible-galaxy-compromise"
+              "headline": "AWS Launches Bedrock Managed Agents for OpenAI Codex",
+              "blurb": "Amazon Bedrock introduced preview support for managed agents running OpenAI's Codex harness while granting users full control over tool execution and permissions.",
+              "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview"
             },
             {
-              "headline": "Original 1988 Morris Worm Source Code Recovered After 38 Years",
-              "blurb": "Security researchers successfully recovered and restored the original source code of the legendary Morris Worm, offering unique historical insights into early cybersecurity threats.",
-              "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+              "headline": "OpenAI Enables iOS App Building in Codex Cloud",
+              "blurb": "ChatGPT subscribers can now construct and preview live iPhone and iPad applications inside Codex Cloud without needing local Xcode setups.",
+              "url": "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446"
             },
             {
-              "headline": "Ultra-Low-Cost DIY Side-Channel Attack Breaks Hardware AES",
-              "blurb": "A new research project demonstrates how hardware AES encryption can be cracked via power analysis using cheap off-the-shelf electronics rather than expensive laboratory equipment.",
-              "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer"
+              "headline": "Google Antigravity Deploys Web Apps Directly From Prompts",
+              "blurb": "Google's Antigravity platform now allows users to turn natural language prompts into deployed live web applications without touching cloud setup consoles.",
+              "url": "https://discuss.ai.google.dev/t/build-and-publish-live-web-apps-straight-from-antigravity/218876"
+            },
+            {
+              "headline": "Google Cloud Adds Support for Claude 5.6 Models",
+              "blurb": "Developers can now access Anthropic's Claude Opus 5.6 and Sonnet 5.6 on Google Cloud for coding workflows and agentic tasks.",
+              "url": "https://discuss.google.dev/t/claude-opus-5-6-and-claude-sonnet-5-6-are-now-available-on-google-cloud/427982"
             }
           ]
         },
         {
-          "name": "Software & Infrastructure",
+          "name": "Security & Industry Analysis",
           "stories": [
             {
-              "headline": "Why Cloudflare Replaced NGINX with Custom Rust Proxy Pingora",
-              "blurb": "Cloudflare detailed its complete transition from NGINX to its open-source Rust proxy Pingora, significantly improving memory safety, CPU utilization, and system performance.",
-              "url": "https://news.sulat.com/2026/12/29/cloudflare-pingora"
+              "headline": "Intruder Breaches Mistral AI Sandbox Workspaces",
+              "blurb": "Mistral AI notified customers after an unauthorized third party breached temporary Vibe workspaces containing source code and session histories.",
+              "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
             },
             {
-              "headline": "GitHub Overhauls Core DNS Stack for Maximum Resiliency",
-              "blurb": "GitHub redesigned its foundational DNS infrastructure to reduce architectural complexity and eliminate single points of failure under global traffic loads.",
-              "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack"
+              "headline": "DeepSeek Engineer Shares Insights on AI Ecosystem Shifts",
+              "blurb": "Kernel engineer Liu Shengyu published a reflection on DeepSeek's culture, open-source dynamics, and the rapidly shifting value of traditional hardware optimization skills.",
+              "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
             },
             {
-              "headline": "ClickHouse Open-Sources WalListener for Real-Time Postgres Streaming",
-              "blurb": "ClickHouse released WalListener to streamline low-latency data replication and change data capture directly from PostgreSQL write-ahead logs.",
-              "url": "https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive"
+              "headline": "Analyzing Moats and Democratization in AI Model Training",
+              "blurb": "An essay examines how domain-specific custom model creation and restrictions on pre-training research are reframing competition among AI labs.",
+              "url": "https://ana15.substack.com/p/as-ai-becomes-easier-to-build"
             },
             {
-              "headline": "Salesforce Deploys AI SRE to Maintain Five-Nines Availability",
-              "blurb": "Salesforce Commerce Engineering utilized AI-driven automated operational tools to maintain continuous 99.999% uptime during intense traffic spikes and bot incidents.",
-              "url": "https://engineering.salesforce.com/ai-powered-sre-how-salesforce-commerce-engineering-sustained-99-999-availability-under-peak-traffic-and-bot-attacks"
-            }
-          ]
-        },
-        {
-          "name": "Design & Hardware",
-          "stories": [
-            {
-              "headline": "Fitbit Air Form Factor Inspired by Everyday Friendship Bracelets",
-              "blurb": "Fitbit's design director revealed how human-centric wearable ergonomics inspired the minimalist physical form factor of the new Fitbit Air tracker.",
-              "url": "https://www.tomsguide.com/wellness/sleep-tech/exclusive-fitbits-design-director-on-how-a-friendship-bracelet-inspired-googles-smallest-sleep-tracker-yet-the-fitbit-air"
-            },
-            {
-              "headline": "SWiFi Introduces Open-Source Implementation of Wi-Fi 8 Protocol",
-              "blurb": "Researchers released SWiFi, an open-source wireless network architecture for Wi-Fi 8 designed to accelerate experimental research in modern high-throughput networking.",
-              "url": "https://arxiv.org/abs/2612.44380"
+              "headline": "Essay Highlights Measurement Gaps in AI Evaluations",
+              "blurb": "An evaluation of current benchmark methodologies argues that standardized evals offer an incomplete view of real-world AI impacts and corporate capability risks.",
+              "url": "https://www.argmin.net/p/open-problems-for-ai-evaluations"
             }
           ]
         }
