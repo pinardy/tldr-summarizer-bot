@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-29",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Machine Learning",
+          "stories": [
+            {
+              "headline": "AI Agents Design and Tape Out 28nm Silicon in Three Days",
+              "blurb": "Researchers demonstrated end-to-end hardware generation by using autonomous AI agents to design and validate a 28nm attention chip in just three days.",
+              "url": "https://arxiv.org/abs/2612.43926"
+            },
+            {
+              "headline": "AI Enables Breakthrough on Decades-Old Unresolved Math Problem",
+              "blurb": "Advanced AI models allowed a researcher to crack a long-standing mathematical problem, illustrating the growing role of frontier AI in pure scientific discovery.",
+              "url": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313"
+            },
+            {
+              "headline": "Ant Group's Robotics Arm Raises $840 Million to Scale Embodied AI",
+              "blurb": "Ant Group secured $840 million in funding for its robotics division to accelerate the development and deployment of commercial embodied AI platforms.",
+              "url": "https://www.theinformation.com/briefings/ant-groups-robotics-arm-raises-840-million"
+            },
+            {
+              "headline": "Netflix Cuts Catalog ML Pipeline Runtime from Nine Hours to One",
+              "blurb": "Netflix re-architected how it executes machine learning models across its media catalog, dramatically lowering compute costs and shortening feedback cycles.",
+              "url": "https://netflixtechblog.medium.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss-c3aeaf49d8a4------2"
+            }
+          ]
+        },
+        {
+          "name": "Cybersecurity",
+          "stories": [
+            {
+              "headline": "Major Supply-Chain Security Breach Hits Ansible's Galaxy Registry",
+              "blurb": "A compromise of Ansible's official registry highlights escalating security risks in open-source infrastructure-as-code ecosystems.",
+              "url": "https://lava.security/blog/ansible-galaxy-compromise"
+            },
+            {
+              "headline": "Original 1988 Morris Worm Source Code Recovered After 38 Years",
+              "blurb": "Security researchers successfully recovered and restored the original source code of the legendary Morris Worm, offering unique historical insights into early cybersecurity threats.",
+              "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm"
+            },
+            {
+              "headline": "Ultra-Low-Cost DIY Side-Channel Attack Breaks Hardware AES",
+              "blurb": "A new research project demonstrates how hardware AES encryption can be cracked via power analysis using cheap off-the-shelf electronics rather than expensive laboratory equipment.",
+              "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer"
+            }
+          ]
+        },
+        {
+          "name": "Software & Infrastructure",
+          "stories": [
+            {
+              "headline": "Why Cloudflare Replaced NGINX with Custom Rust Proxy Pingora",
+              "blurb": "Cloudflare detailed its complete transition from NGINX to its open-source Rust proxy Pingora, significantly improving memory safety, CPU utilization, and system performance.",
+              "url": "https://news.sulat.com/2026/12/29/cloudflare-pingora"
+            },
+            {
+              "headline": "GitHub Overhauls Core DNS Stack for Maximum Resiliency",
+              "blurb": "GitHub redesigned its foundational DNS infrastructure to reduce architectural complexity and eliminate single points of failure under global traffic loads.",
+              "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack"
+            },
+            {
+              "headline": "ClickHouse Open-Sources WalListener for Real-Time Postgres Streaming",
+              "blurb": "ClickHouse released WalListener to streamline low-latency data replication and change data capture directly from PostgreSQL write-ahead logs.",
+              "url": "https://clickhouse.com/blog/inside-wallistener-open-source-technical-deep-dive"
+            },
+            {
+              "headline": "Salesforce Deploys AI SRE to Maintain Five-Nines Availability",
+              "blurb": "Salesforce Commerce Engineering utilized AI-driven automated operational tools to maintain continuous 99.999% uptime during intense traffic spikes and bot incidents.",
+              "url": "https://engineering.salesforce.com/ai-powered-sre-how-salesforce-commerce-engineering-sustained-99-999-availability-under-peak-traffic-and-bot-attacks"
+            }
+          ]
+        },
+        {
+          "name": "Design & Hardware",
+          "stories": [
+            {
+              "headline": "Fitbit Air Form Factor Inspired by Everyday Friendship Bracelets",
+              "blurb": "Fitbit's design director revealed how human-centric wearable ergonomics inspired the minimalist physical form factor of the new Fitbit Air tracker.",
+              "url": "https://www.tomsguide.com/wellness/sleep-tech/exclusive-fitbits-design-director-on-how-a-friendship-bracelet-inspired-googles-smallest-sleep-tracker-yet-the-fitbit-air"
+            },
+            {
+              "headline": "SWiFi Introduces Open-Source Implementation of Wi-Fi 8 Protocol",
+              "blurb": "Researchers released SWiFi, an open-source wireless network architecture for Wi-Fi 8 designed to accelerate experimental research in modern high-throughput networking.",
+              "url": "https://arxiv.org/abs/2612.44380"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
