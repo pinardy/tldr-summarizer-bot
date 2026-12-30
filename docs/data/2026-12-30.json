@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-30",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI & Machine Learning",
+          "stories": [
+            {
+              "headline": "Oracle Lines Up $15.7B for OpenAI Chips",
+              "blurb": "Oracle is reportedly securing up to $15.7 billion in financing from Broadcom to acquire custom chips for OpenAI, underscoring the massive capital scale required for next-gen AI infrastructure.",
+              "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+            },
+            {
+              "headline": "AI-Assisted Proof Advances Langlands Program",
+              "blurb": "Researchers published an AI-assisted mathematical proof addressing a key component of the Langlands program, demonstrating the growing capability of machine learning in solving pure math problems.",
+              "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program"
+            },
+            {
+              "headline": "Meta's Billion-Dollar Book Digitization Push",
+              "blurb": "Meta is heavily investing in scanning millions of published books to build vast high-quality text corpora for training its next-generation foundation models.",
+              "url": "https://www.wsj.com/tech/ai/meta-book-scanning-piracy-ai-models-5c354cc4"
+            },
+            {
+              "headline": "ZeroLattice Runs 95B Model on a Single GPU",
+              "blurb": "A new research paper introduces ZeroLattice, enabling a 95-billion parameter model with a 2-million token context window to run locally on a single 32 GB RTX 5090.",
+              "url": "https://arxiv.org/abs/2612.47041"
+            }
+          ]
+        },
+        {
+          "name": "Security & Systems",
+          "stories": [
+            {
+              "headline": "glibc Vulnerability Enables Local Root Escalation",
+              "blurb": "A newly disclosed privilege escalation flaw in glibc (CVE-2026-136270) allows local unprivileged users to obtain root access on vulnerable Linux systems.",
+              "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+            },
+            {
+              "headline": "ConfusedTCP Flaw Threatens Network Stacks",
+              "blurb": "Security researchers detailed ConfusedTCP (CVE-2026-157840), a protocol-level vulnerability in network state handling that leaves connections susceptible to hijacking.",
+              "url": "https://agus.red/ConfusedTCP"
+            },
+            {
+              "headline": "Extracting AI Model Weights directly from VRAM",
+              "blurb": "A technical deep dive demonstrates methods for reconstructing full model weights from system RAM and GPU memory dumps, highlighting intellectual property risks in cloud environments.",
+              "url": "https://www.msuiche.com/posts/dumpit-gpu-model-extraction"
+            },
+            {
+              "headline": "Android Upgrades to Post-Quantum Cryptography",
+              "blurb": "Google announced updates to Android's default networking libraries to integrate post-quantum encryption and safeguard mobile traffic against future decryption capabilities.",
+              "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+            }
+          ]
+        },
+        {
+          "name": "Software Engineering & Infrastructure",
+          "stories": [
+            {
+              "headline": "natemu Delivers Fast x86-64 Emulation on Apple Silicon",
+              "blurb": "An open-source emulator named natemu provides near-native performance for running full x86-64 operating systems on Apple Silicon Macs.",
+              "url": "https://github.com/ArArgon/natemu"
+            },
+            {
+              "headline": "Building a Custom Python JIT Compiler",
+              "blurb": "A new technical guide explores the implementation details and performance trade-offs involved in designing a custom just-in-time compiler for Python.",
+              "url": "https://rjp.io/blog/2026-12-19-building-a-python-jit"
+            },
+            {
+              "headline": "SpaceX Unveils 605-Satellite Lunarlink Constellation",
+              "blurb": "SpaceX revealed plans for Lunarlink, a 605-satellite network designed to supply high-bandwidth communications and positioning services across cislunar space.",
+              "url": "https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space"
+            },
+            {
+              "headline": "Microsoft Azure Adds AMD EPYC 9006 Nodes",
+              "blurb": "Microsoft expanded its Azure HDv2 cloud infrastructure with AMD EPYC 9006 Venice processors to deliver higher core density for demanding enterprise workloads.",
+              "url": "https://www.servethehome.com/microsoft-azure-hdv2-hardware-amd-epyc-9006-venice-node"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
