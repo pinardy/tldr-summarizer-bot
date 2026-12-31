@@ -56,6 +56,8 @@
     }
   }
   * { box-sizing: border-box; }
+  /* Stop iOS from inflating text in landscape; sizes below are deliberate. */
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
   body {
     margin: 0;
     background: var(--paper);
@@ -129,6 +131,8 @@
   }
   .day-nav button:hover:not(:disabled) { border-color: var(--accent); }
   .day-nav button:disabled { opacity: 0.35; cursor: default; }
+  /* Mobile-only shortcut to the dates list, which sits below the digest. */
+  .day-nav #jump-dates { display: none; font-size: 0.8rem; padding: 0 10px; color: var(--muted); }
   /* Newsletter cards are collapsible; on fallback days they start closed so
      the page opens as a short list instead of ~100 stories. */
   details.digest {
@@ -152,18 +156,24 @@
   /* Stories are <details>: the chevron signals tap-to-expand and the summary
      is keyboard-focusable for free. */
   details.story { margin: 0 0 10px; }
-  details.story > summary { cursor: pointer; list-style: none; }
+  /* Hanging indent: wrapped headline lines align with the first line rather
+     than running back under the chevron, and the whole left gutter (part of
+     the summary) is the expand target next to the headline link. */
+  details.story > summary {
+    cursor: pointer; list-style: none;
+    position: relative; padding-left: 22px;
+    overflow-wrap: anywhere;
+  }
   details.story > summary::-webkit-details-marker { display: none; }
   details.story > summary::before {
     content: "▸"; color: var(--muted); font-size: 0.75em;
-    /* A padded chevron is an easier expand target next to the headline link. */
-    padding: 4px 10px 4px 2px; margin-right: 1px;
+    position: absolute; left: 2px; top: 0.3em;
   }
   details.story[open] > summary::before { content: "▾"; }
   .story a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--accent); }
   .story a:hover { color: var(--accent); }
   .story .headline { font-weight: bold; }
-  .story .blurb { margin: 2px 0 0 18px; color: var(--blurb); font-size: 0.95rem; }
+  .story .blurb { margin: 2px 0 0 22px; color: var(--blurb); font-size: 0.95rem; overflow-wrap: anywhere; }
   .controls { display: flex; align-items: baseline; gap: 12px; margin-bottom: 16px; }
   .controls .meta { flex: 1; margin: 0; }
   #blurb-toggle {
@@ -188,6 +198,42 @@
     .collapse-card:hover { border-color: var(--accent); color: var(--ink); }
   }
   .meta { color: var(--muted); font-size: 0.85rem; margin-bottom: 16px; }
+  /* Mobile reading layout. Kept last so it overrides the base rules above. */
+  @media (max-width: 640px) {
+    /* Slimmer masthead: the first story should be on the first screen. */
+    header { padding: 10px 12px 0; }
+    header img { max-height: 72px; }
+    #theme-toggle { top: 26px; right: 22px; }
+    h1 { font-size: 1.15rem; margin: 6px 0 4px; }
+    .subtitle { display: none; }
+    .layout { padding: 0 12px 32px; gap: 16px; }
+    /* The date switcher follows the reader down the page, so changing days
+       never means scrolling back up through a long digest. */
+    .day-nav {
+      position: sticky; top: 0; z-index: 5;
+      background: var(--paper);
+      margin: 0 -12px 10px; padding: 8px 12px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .day-nav h2 { border-bottom: none; padding-bottom: 0; }
+    .day-nav #jump-dates { display: block; }
+    /* Narrow screens can't spare 24px gutters on both sides of the text. */
+    details.digest { padding: 14px; margin-bottom: 12px; scroll-margin-top: 68px; }
+    details.digest > summary h3 { font-size: 1.1rem; }
+    .tagline { margin: 4px 0 10px; }
+    details.story { margin-bottom: 14px; }
+    .story .blurb { font-size: 1rem; line-height: 1.55; margin-top: 4px; }
+    .controls { align-items: center; margin-bottom: 12px; }
+    #blurb-toggle { padding: 8px 12px; }
+    /* Dates as a compact grid instead of one long column. */
+    nav { scroll-margin-top: 68px; }
+    nav details ul {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+      padding-left: 0;
+    }
+    nav a { border-left: none; border-bottom: 3px solid transparent; text-align: center; border-radius: 6px 6px 0 0; }
+    nav a.active { border-bottom-color: var(--accent); }
+  }
   .empty { color: var(--muted); font-style: italic; padding: 40px 0; text-align: center; }
   footer { text-align: center; color: var(--muted); font-size: 0.8rem; padding-bottom: 32px; }
   footer a { color: var(--muted); }
@@ -210,6 +256,7 @@
     <div class="day-nav">
       <button id="prev-day" aria-label="Older digest" title="Older digest" disabled>‹</button>
       <h2 id="current-date">&nbsp;</h2>
+      <button id="jump-dates" aria-label="Jump to the list of dates">Dates ↓</button>
       <button id="next-day" aria-label="Newer digest" title="Newer digest" disabled>›</button>
     </div>
     <div id="content"><p class="empty">Loading…</p></div>
@@ -411,7 +458,17 @@
     const hash = location.hash.slice(1);
     return dates.includes(hash) ? hash : dates[0];
   }
-  window.addEventListener("hashchange", () => showDate(currentTarget(), dates));
+  document.getElementById("jump-dates").addEventListener("click", () => {
+    document.querySelector("nav").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  const mainEl = document.querySelector("main");
+  window.addEventListener("hashchange", () => {
+    // A new day should start at its top, not at the old scroll position deep
+    // in the previous digest (or down in the dates list on mobile).
+    if (mainEl.getBoundingClientRect().top < 0) mainEl.scrollIntoView({ block: "start" });
+    showDate(currentTarget(), dates);
+  });
   await showDate(currentTarget(), dates);
 })();
 
