@@ -1,0 +1,90 @@
+{
+  "date": "2027-01-02",
+  "mode": "combined",
+  "categories": [
+    "tech"
+  ],
+  "digests": [
+    {
+      "title": "TLDR Daily Digest",
+      "tagline": "Tech",
+      "sections": [
+        {
+          "name": "AI Trends & Agent Engineering",
+          "stories": [
+            {
+              "headline": "Simon Willison Reflects on the Year of Tool-Driven LLM Loops",
+              "blurb": "Simon Willison analyzes how tool integration and iterative execution loops defined LLM capabilities throughout 2026, shifting focus from raw parameters to agent orchestration.",
+              "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms"
+            },
+            {
+              "headline": "Developers Take 19% Longer to Complete Tasks When Using AI Assistants",
+              "blurb": "A developer productivity study reveals that programmers took nearly one-fifth longer to complete tasks with AI enabled, largely due to time spent reviewing and debugging generated code.",
+              "url": "https://sotaaz.com/post/ai-coding-time-en"
+            },
+            {
+              "headline": "Reframing Agent Hallucinations as Tool Verification Failures",
+              "blurb": "Armin Ronacher argues that autonomous agent failures are rarely traditional model hallucinations, but rather breakdown events in environment feedback loops and verification checks.",
+              "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate"
+            },
+            {
+              "headline": "Grok 5 Launch Expands Frontier Multimodal Capabilities",
+              "blurb": "The release of Grok 5 introduces upgraded multi-step reasoning capabilities and scalable context handling targeted at heavy enterprise workloads.",
+              "url": "https://spacexsi.com/news/grok-5"
+            }
+          ]
+        },
+        {
+          "name": "Security & Vulnerability Management",
+          "stories": [
+            {
+              "headline": "Transitioning Infrastructure to Post-Quantum SSH Key Standards",
+              "blurb": "A practical guide details how engineering teams can migrate production infrastructure to hybrid quantum-safe SSH keys to prepare for future cryptographic decryption risks.",
+              "url": "https://news.sulat.com/2027/01/02/quantum-safe-ssh-keys"
+            },
+            {
+              "headline": "Agentic Offensive Frameworks Learn to Detect Security Honeypots",
+              "blurb": "Autonomous AI attack tools are adopting advanced reasoning patterns to spot artificial latency and honeypot signatures, rendering legacy deception traps ineffective.",
+              "url": "https://detect.fyi/how-agentic-offensive-frameworks-aofs-spot-your-honeypots-5386127f4db8?source=rss----d5fd8f494f6a---4"
+            },
+            {
+              "headline": "Safeguarding Infrastructure Against Model Context Protocol Rug Pulls",
+              "blurb": "Security researchers outline tactics to sandbox dynamic tool invocations and mitigate risks stemming from unverified Model Context Protocol extensions.",
+              "url": "https://news.sulat.com/2027/01/02/mcp-rug-pulls"
+            }
+          ]
+        },
+        {
+          "name": "Systems & Hardware Architecture",
+          "stories": [
+            {
+              "headline": "Tech Industry Explores Orbital Satellite Data Centers to Bypass Power Grid Constraints",
+              "blurb": "Commercial and aerospace firms are launching experimental satellite data centers to tap direct solar energy and avoid terrestrial power grid bottlenecks.",
+              "url": "https://www.abc.net.au/news/2027-01-02/space-orbital-satellite-data-centres-google-spacex/107400488"
+            },
+            {
+              "headline": "Live-Migrating k3s Kubernetes Clusters on Unrooted Android Hardware",
+              "blurb": "Engineers successfully demonstrated running containerized workloads with 3-second live migrations of k3s clusters on unrooted Android devices, unlocking lightweight edge computing possibilities.",
+              "url": "https://njannasch.dev/blog/podman-docker-k3s-unrooted-android"
+            },
+            {
+              "headline": "DINO.mp4 Encodes Vision Model Weights Directly into H.264 Streams",
+              "blurb": "An experimental compiler embeds tiny vision neural networks into H.264 video structures, enabling real-time inference during standard video decoding.",
+              "url": "https://github.com/dimentary/dino-mp4"
+            },
+            {
+              "headline": "Compiling RP2040 PIO Microcode to SystemVerilog for Low-Cost FPGAs",
+              "blurb": "A new toolchain translates Raspberry Pi RP2040/RP2350 Programmable I/O routines directly into SystemVerilog hardware modules for $20 FPGAs.",
+              "url": "https://allthingsembedded.blogspot.com/2027/01/compiling-rp2040rp2350-pio-programs-to.html"
+            },
+            {
+              "headline": "Deep Dive into Qualcomm's Scalable Matrix Extension Architecture",
+              "blurb": "Silicon analysis reveals how Qualcomm implemented ARM's Scalable Matrix Extension (SME) to drastically boost local AI matrix operations on mobile processors.",
+              "url": "https://chipsandcheese.com/p/qualcomms-sme-implementation"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
